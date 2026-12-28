@@ -289,23 +289,32 @@ export function Settings({
           </div>
           <div className="setting">
             <h3>Answer generation</h3>
-            <div className="segments">
-              {(["local", "cloud"] as const).map((t) => (
-                <button
-                  key={t}
-                  disabled={busy}
-                  aria-pressed={user.inference === t}
-                  onClick={() => save({ inference: t })}
-                >
-                  {t === "local" ? "Local only" : "Review cloud requests"}
-                </button>
-              ))}
-            </div>
-            <small>
-              {user.inference === "local"
-                ? "Your questions and sources stay on this server."
-                : "You’ll see the provider, question and passages before each cloud request. Regenerating a saved reply always runs locally."}
-            </small>
+            {!user.cloud_available ? (
+              <p>
+                Local only. Your questions and documents stay on this server. No
+                cloud provider is connected.
+              </p>
+            ) : (
+              <>
+                <div className="segments">
+                  {(["local", "cloud"] as const).map((t) => (
+                    <button
+                      key={t}
+                      disabled={busy}
+                      aria-pressed={user.inference === t}
+                      onClick={() => save({ inference: t })}
+                    >
+                      {t === "local" ? "Local only" : "Review cloud requests"}
+                    </button>
+                  ))}
+                </div>
+                <small>
+                  {user.inference === "local"
+                    ? "Your questions and sources stay on this server."
+                    : "You’ll see the provider, question and passages before each cloud request. Provider charges may apply. Regeneration runs locally."}
+                </small>
+              </>
+            )}
           </div>
           <div className="setting">
             <button

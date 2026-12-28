@@ -3,6 +3,7 @@ export type User = {
   email: string;
   theme: "system" | "light" | "dark";
   inference: "local" | "cloud";
+  cloud_available: boolean;
 };
 export type Source = {
   id: string;

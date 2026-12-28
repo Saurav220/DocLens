@@ -621,7 +621,7 @@ export default function Workspace({ user, onChange, exit }: Props) {
           <p>
             Send this question and the following passages to{" "}
             <strong>{review.provider}</strong> using {review.model}? The
-            provider’s data policy will apply. DocLens may retry once if the
+            provider’s data policy and pricing will apply. DocLens may retry once if the
             reply cannot be verified. This approval expires in five minutes.
           </p>
           <pre className="packet" tabIndex={0}>

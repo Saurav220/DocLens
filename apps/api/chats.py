@@ -239,6 +239,8 @@ def cloud_preview(body: Question, request: Request, db: DB) -> Row:
         != "cloud"
     ):
         raise HTTPException(403, "Enable optional cloud inference in settings first")
+    if not settings.cloud_available:
+        raise HTTPException(409, "Cloud inference is not configured")
     docs, previous = context(body, db, owner)
     packet = answers.prepare(
         search.retrieve(db, owner, body.question, docs, body.pipeline, previous)

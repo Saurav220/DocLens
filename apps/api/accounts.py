@@ -35,6 +35,14 @@ class Preferences(BaseModel):
     inference: Literal["local", "cloud"] | None = None
 
 
+class Profile(BaseModel):
+    id: UUID
+    email: str
+    theme: Literal["system", "light", "dark"]
+    inference: Literal["local", "cloud"]
+    cloud_available: bool
+
+
 def throttle(request: Request) -> None:
     address = request.client.host if request.client else "unknown"
     key = "auth-rate:" + sessions.digest(address + request.url.path)
@@ -117,8 +125,8 @@ def login(body: Credentials, db: DB, response: Response) -> dict[str, str]:
 
 
 @router.get("/users/me")
-def profile(owner: Owner, db: DB) -> dict[str, object]:
-    return dict(
+def profile(owner: Owner, db: DB) -> Profile:
+    user = dict(
         db.execute(
             text("""SELECT id,email,theme,inference FROM users JOIN
       user_preferences ON users.id=owner_id WHERE id=:id"""),
@@ -127,10 +135,15 @@ def profile(owner: Owner, db: DB) -> dict[str, object]:
         .mappings()
         .one()
     )
+    if not settings.cloud_available:
+        user["inference"] = "local"
+    return Profile.model_validate({**user, "cloud_available": settings.cloud_available})
 
 
 @router.patch("/users/me")
-def preferences(body: Preferences, owner: Owner, db: DB) -> dict[str, object]:
+def preferences(body: Preferences, owner: Owner, db: DB) -> Profile:
+    if body.inference == "cloud" and not settings.cloud_available:
+        raise HTTPException(409, "Cloud inference is not configured")
     db.execute(
         text("""UPDATE user_preferences SET theme=coalesce(:theme,theme),
       inference=coalesce(:inference,inference) WHERE owner_id=:id"""),

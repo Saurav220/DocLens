@@ -60,6 +60,15 @@ class Settings(BaseSettings):
     cloud_model: str = ""
     cloud_key: SecretStr | None = None
 
+    @property
+    def cloud_available(self) -> bool:
+        return bool(
+            self.cloud_endpoint
+            and self.cloud_model.strip()
+            and self.cloud_key
+            and self.cloud_key.get_secret_value().strip()
+        )
+
     @field_validator("cloud_endpoint", "metrics_token", "cloud_key", mode="before")
     @classmethod
     def empty_optional(cls, value: object) -> object:
