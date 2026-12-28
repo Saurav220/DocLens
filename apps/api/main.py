@@ -48,7 +48,7 @@ async def lifetime(_: FastAPI) -> AsyncIterator[None]:
 
 app = Service(
     title="DocLens",
-    version="0.9.0",
+    version="1.0.0",
     lifespan=lifetime,
     description="Private document libraries, local retrieval, answers with versioned citations and evaluation.",
 )

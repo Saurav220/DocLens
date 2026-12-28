@@ -27,6 +27,8 @@ jobs:
       - run: uv run ruff check .
       - run: uv run mypy
       - run: uv run python -m scripts.openapi --check
+      - run: uv run python -m scripts.release --candidate
+      - run: uv run python -m scripts.review --check
       - run: uv run python -m pytest
 
   web:
@@ -72,6 +74,7 @@ jobs:
           curl -fsS http://localhost:8000/health/live
           curl -fsS http://localhost:8000/health/ready
           docker compose exec -T api python scripts/demo_accounts.py
+          docker compose exec -T api python -m scripts.profile_check standard
           curl -fsS http://localhost:3000/status | grep -F 'Core services are ready.'
           curl -fsS http://localhost:8025/ -o /dev/null
           docker compose exec -T db psql -U doclens -d doclens -c "SELECT '[1,2,3]'::vector"

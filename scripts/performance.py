@@ -153,9 +153,9 @@ def measure(client: httpx.Client, doc: str, question: str) -> Row:
 
 
 def run(runs: int, unload: bool) -> Row:
+    if settings.ollama_url.host not in ("127.0.0.1", "localhost", "::1"):
+        raise RuntimeError("Performance checks require a dedicated local model server")
     if unload:
-        if settings.ollama_url.host not in ("127.0.0.1", "localhost"):
-            raise RuntimeError("Cold starts require a dedicated loopback model server")
         with httpx.Client(base_url=str(settings.ollama_url), timeout=60, trust_env=False) as local:
             local.post(
                 "/api/generate",
@@ -183,10 +183,18 @@ def run(runs: int, unload: bool) -> Row:
                 measure(client, files[0]["document"], QUESTIONS[i % len(QUESTIONS)])
                 for i in range(runs + 1)
             ]
+            with httpx.Client(base_url=str(settings.ollama_url), trust_env=False) as local:
+                version = local.get("/api/version").raise_for_status().json()["version"]
+                loaded = local.get("/api/ps").raise_for_status().json()["models"]
+                model = next(m for m in loaded if m["name"] == settings.ollama_model)
             return {
                 "timestamp": datetime.now(UTC).isoformat(),
                 "platform": platform.system(),
                 "logical_cpus": psutil.cpu_count(),
+                "profile": settings.profile,
+                "ollama_version": version,
+                "ollama_digest": model["digest"],
+                "model_vram_mib": round(model.get("size_vram", 0) / 2**20),
                 "pipeline": settings.pipeline_version,
                 "configuration": configuration(),
                 "cold_start": unload,

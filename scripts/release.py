@@ -1,6 +1,7 @@
 """Validate frozen local evaluation evidence without network access or a live model."""
 
 import argparse
+import csv
 import hashlib
 import json
 import math
@@ -152,6 +153,45 @@ def fingerprint(report: Row) -> str:
     return hashlib.sha256(json.dumps(report, sort_keys=True).encode()).hexdigest()
 
 
+def check_operations(folder: Path, frozen: Row) -> None:
+    from scripts.performance import stats
+
+    timing = read(folder / "performance.json")
+    require(
+        timing["configuration"] == frozen["configuration"]
+        and timing["ollama_digest"] == frozen["ollama_digest"]
+        and timing["pipeline"] == 4
+        and timing["cold_start"] is True,
+        "Timing report differs from the evaluated model or pipeline",
+    )
+    samples = timing["warm_samples"]
+    require(len(samples) >= 15 and timing["warm"] == stats(samples), "Invalid warm samples")
+    for sample in [timing["first_answer"], *samples]:
+        require(
+            sample["references"] > 0
+            and "validating" in sample["stages"]
+            and 0 < sample["first_text_ms"] <= sample["total_ms"],
+            "Missing validated text or source",
+        )
+    # Local regression budgets for the documented sample workload.
+    require(timing["first_answer"]["total_ms"] <= 10000, "Cold answer exceeds 10 s")
+    require(timing["warm"]["total_ms"]["p95"] <= 2000, "Warm P95 exceeds 2 s")
+    require(timing["warm_uploads"]["to_ready_ms"]["p95"] <= 1000, "Warm indexing P95 exceeds 1 s")
+    with (folder / "load.csv").open(encoding="utf8", newline="") as source:
+        rows = list(csv.DictReader(source))
+    counts = {(r["Type"], r["Name"]): int(r["Request Count"]) for r in rows}
+    require(
+        all(int(r["Failure Count"]) == 0 for r in rows)
+        and counts.get(("POST", "/api/v1/search"), 0) > 0
+        and counts.get(("POST", "/api/v1/auth/register"), 0) >= 4
+        and counts.get(("DELETE", "/api/v1/users/me"))
+        == counts.get(("POST", "/api/v1/auth/register"))
+        and counts.get(("", "Aggregated")) == sum(n for (method, _), n in counts.items() if method),
+        "Failed or incomplete load test",
+    )
+    print("Verified local performance and account-isolated load results")
+
+
 def check_review(report: Row, review: Path) -> None:
     require(review.is_file(), "Human review is outstanding. See docs/REVIEW.md")
     record = read(review)
@@ -174,6 +214,7 @@ def main() -> None:
         version = tomllib.loads(Path("pyproject.toml").read_text())["project"]["version"]
         require(version == read(Path("apps/web/package.json"))["version"], "Version mismatch")
         final = check_reports(args.reports)
+        check_operations(args.reports, final)
         if not args.candidate:
             check_review(final, args.review)
         print(

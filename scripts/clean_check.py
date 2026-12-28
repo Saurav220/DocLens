@@ -34,6 +34,12 @@ def main() -> None:
             "MODEL_DIR",
             "REDIS_URL",
             "LOG_DIR",
+            "CLOUD_ENDPOINT",
+            "CLOUD_MODEL",
+            "CLOUD_KEY",
+            "OLLAMA_URL",
+            "API_URL",
+            "PRODUCTION",
             "PROFILE",
         }
     }
@@ -51,7 +57,7 @@ def main() -> None:
             rel = Path(os.fsdecode(name))
             if (
                 rel.parts[0] in {"data", ".tools", ".venv", ".git"}
-                or rel.name == ".env"
+                or (rel.name.startswith(".env") and rel.name != ".env.example")
                 or (ROOT / rel).is_symlink()
                 or not (ROOT / rel).resolve().is_relative_to(ROOT)
             ):
@@ -71,6 +77,8 @@ def main() -> None:
         run("uv", "run", "--frozen", "python", "scripts/bootstrap.py")
         run("uv", "run", "--frozen", "python", "scripts/models.py")
         run("uv", "run", "--frozen", "python", "-m", "scripts.openapi", "--check")
+        run("uv", "run", "--frozen", "python", "-m", "scripts.release", "--candidate")
+        run("uv", "run", "--frozen", "python", "-m", "scripts.review", "--check")
         run("uv", "run", "--frozen", "python", "scripts/test_native.py", "-q", "--tb=short")
         run("pnpm", "install", "--frozen-lockfile")
         run("pnpm", "test")
