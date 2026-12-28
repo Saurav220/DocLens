@@ -41,7 +41,7 @@ def mailpit(monkeypatch: pytest.MonkeyPatch) -> Iterator[str]:
             "--listen",
             f"127.0.0.1:{web}",
         ],
-        creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0,
+        creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
         env={k: v for k, v in os.environ.items() if not k.startswith("MP_")},
     ) as process:
         try:

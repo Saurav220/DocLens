@@ -3,7 +3,6 @@
 import os
 import shutil
 import subprocess
-import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
@@ -43,7 +42,7 @@ def main() -> None:
         str(Path(executable(cmd)).parent) for cmd in ("initdb", "pg_ctl", "redis-server", "mailpit")
     ]
     env["PATH"] = os.pathsep.join([*programs, env["PATH"]])
-    flags = subprocess.CREATE_NO_WINDOW if sys.platform == "win32" else 0
+    flags = getattr(subprocess, "CREATE_NO_WINDOW", 0)
     with TemporaryDirectory(prefix="doclens-check-") as folder:
         target = Path(folder)
         for name in sources:

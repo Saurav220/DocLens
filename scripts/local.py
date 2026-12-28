@@ -25,7 +25,7 @@ from scripts.test_native import executable
 ROOT = Path(__file__).resolve().parents[1]
 STATE = ROOT / "data/native"
 STOP = STATE / "stop"
-FLAGS = subprocess.CREATE_NO_WINDOW if sys.platform == "win32" else 0
+FLAGS = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 HOST = "127.0.0.1"
 
 

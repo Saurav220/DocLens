@@ -36,7 +36,7 @@ def extract(path: Path, kind: str) -> list[str]:
             for k, v in os.environ.items()
             if k.upper() in {"SYSTEMROOT", "TEMP", "TMP", "WINDIR", "PATH"}
         },
-        creationflags=subprocess.CREATE_NO_WINDOW if sys.platform == "win32" else 0,
+        creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
     )
     if child.returncode:
         raise ValueError("parser_limit")

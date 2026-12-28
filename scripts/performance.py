@@ -6,7 +6,6 @@ import platform
 import secrets
 import shutil
 import subprocess
-import sys
 import time
 from datetime import UTC, datetime
 from pathlib import Path
@@ -70,7 +69,7 @@ def memory() -> Row:
         try:
             line = subprocess.check_output(
                 [gpu, "--query-gpu=name,memory.used,memory.total", "--format=csv,noheader,nounits"],
-                creationflags=subprocess.CREATE_NO_WINDOW if sys.platform == "win32" else 0,
+                creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
                 timeout=5,
                 text=True,
             ).splitlines()[0]

@@ -76,6 +76,7 @@ jobs:
           curl -fsS http://localhost:8025/ -o /dev/null
           docker compose exec -T db psql -U doclens -d doclens -c "SELECT '[1,2,3]'::vector"
           docker compose exec -T worker celery -A workers.app:app inspect ping --timeout=5
+          docker compose exec -T worker python -c "from packages.rag.models import embed, rerank; assert len(embed(['check'])[0]) == 384 and len(rerank('check', ['check'])) == 1"
           curl -fsS http://127.0.0.1:8000/metrics | grep -F doclens_requests_total
       - name: Verify the provisioned monitoring dashboard and a successful scrape
         run: |
@@ -94,6 +95,8 @@ jobs:
       - name: Exercise the evaluation profile without generation
         run: docker compose --profile evaluation run --rm --no-deps benchmark python -m evaluations.run --pipelines 1 --output data/results
       - if: failure()
-        run: docker compose --profile '*' ps --all
+        run: |
+          docker compose --profile '*' ps --all
+          docker compose exec -T db psql -U doclens -d doclens -c "SELECT stage, failure_code, count(*) FROM ingestion_jobs GROUP BY stage, failure_code"
       - if: always()
         run: docker compose --profile '*' down --volumes

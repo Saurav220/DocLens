@@ -33,7 +33,7 @@ def run(root: Path) -> int:
     pwfile = root / "admin"
     pwfile.write_text(password + "\n", encoding="ascii")
     data = root / "db"
-    flags = subprocess.CREATE_NO_WINDOW if sys.platform == "win32" else 0
+    flags = getattr(subprocess, "CREATE_NO_WINDOW", 0)
     subprocess.run(
         [
             init,
