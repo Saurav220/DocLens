@@ -1,0 +1,56 @@
+[project]
+name = "doclens"
+version = "0.9.0"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "alembic==1.20.1",
+    "argon2-cffi==25.1.0",
+    "celery[redis]==5.7.0",
+    "defusedxml==0.7.1",
+    "email-validator==2.4.0",
+    "fastapi==0.169.0",
+    "httpx==0.29.0",
+    "numpy==2.5.5",
+    "onnxruntime==1.32.0",
+    "prometheus-client==0.27.0",
+    "psycopg[binary]==3.3.11",
+    "pydantic-settings==2.16.4",
+    "pypdf==7.4.2",
+    "python-docx==1.2.0",
+    "python-multipart==0.0.37",
+    "redis==8.2.1",
+    "sqlalchemy==2.1.10",
+    "tokenizers==0.22.2",
+    "uvicorn==0.58.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=apps.api --cov=workers --cov=packages.rag --cov-report=term-missing --cov-fail-under=80"
+
+[tool.mypy]
+strict = true
+plugins = ["pydantic.mypy"]
+files = ["apps/api", "packages", "workers", "tests", "scripts", "evaluations"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+extend-select = ["I", "UP"]
+
+[dependency-groups]
+dev = [
+    "locust==2.48.0",
+    "mypy==2.5.0",
+    "playwright==1.66.1",
+    "psutil==7.2.2",
+    "pytest==9.2.0",
+    "pytest-cov==7.1.0",
+    "reportlab==5.2.0",
+    "ruff==0.17.8",
+    "testcontainers[postgres,redis]==4.16.0",
+    "types-defusedxml==0.7.0.20261226",
+    "types-psutil==7.2.2.20261223",
+]

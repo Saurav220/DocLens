@@ -1,0 +1,364 @@
+.content {
+  width: min(90%, 1000px);
+  margin: 0 auto;
+  padding: clamp(34px, 6vh, 68px) 0 75px;
+}
+.section-heading,
+.filters,
+.find,
+.drop,
+.doc-row,
+.state,
+.doc-actions,
+.pick,
+.preview header span {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+.section-heading {
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+.section-heading p {
+  margin-top: 7px;
+  font-size: 14px;
+}
+.drop {
+  width: 100%;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  border-radius: 15px;
+  border: 1.5px dashed color-mix(in srgb, var(--accent) 40%, var(--edge));
+  background: var(--wash);
+  padding: 28px 12px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.drop:hover,
+.drop.drag {
+  border-color: var(--accent);
+  background: var(--active);
+}
+.drop > svg.lucide {
+  width: 29px;
+  height: 29px;
+  color: var(--accent);
+  margin-bottom: 7px;
+}
+.drop strong {
+  font-size: 15px;
+}
+.filters {
+  justify-content: space-between;
+  margin: 32px 0 15px;
+}
+.find {
+  position: relative;
+  flex: 1;
+  max-width: 355px;
+}
+.find > svg {
+  position: absolute;
+  left: 13px;
+  pointer-events: none;
+  color: var(--quiet);
+  width: 17px;
+  height: 17px;
+}
+.find input:not([type="checkbox"], [type="file"]) {
+  padding: 10px 13px 10px 39px;
+  font-size: 14px;
+}
+.doc-table,
+.runs {
+  border: 1px solid var(--edge);
+  border-radius: 14px;
+  background: var(--paper);
+}
+.doc-row {
+  padding: 17px 19px;
+  gap: 15px;
+  font-size: 14px;
+}
+.doc-row + .doc-row {
+  border-top: 1px solid var(--edge);
+}
+.file-icon {
+  width: 34px;
+  height: 41px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  color: var(--accent);
+  flex: none;
+}
+.file-icon svg.lucide {
+  width: 32px;
+  height: 38px;
+}
+.file-icon span {
+  position: absolute;
+  bottom: 1px;
+  left: 0;
+  background: var(--blue);
+  color: #fff;
+  padding: 2px 4px;
+  font: 700 9px/1.25 var(--sans);
+  letter-spacing: 0.4px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+.file-icon.pdf span {
+  background: #b13139;
+}
+.file-icon.md span {
+  background: #14755f;
+}
+.file-icon.txt span {
+  background: #586781;
+}
+.doc-name {
+  flex: 1;
+  min-width: 0;
+  font-size: 14px;
+}
+.doc-name button,
+.doc-name strong,
+.pick > span:not(.file-icon) {
+  display: block;
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+  font-weight: 710;
+}
+.doc-name button:hover {
+  text-decoration: underline;
+  color: var(--accent);
+}
+.doc-name small {
+  margin-top: 3px;
+}
+.state {
+  display: inline-flex;
+  text-transform: capitalize;
+  font-size: 12px;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: 7px;
+  background: var(--tint);
+  color: var(--accent);
+  font-weight: 700;
+}
+.state svg.lucide {
+  width: 14px;
+  height: 14px;
+}
+.state.ready {
+  color: var(--success);
+  background: color-mix(in srgb, var(--success) 9%, var(--paper));
+}
+.state.failed {
+  color: var(--danger);
+  background: color-mix(in srgb, var(--danger) 8%, var(--paper));
+}
+.state.cancelled {
+  color: var(--muted);
+}
+.doc-actions {
+  gap: 1px;
+}
+.doc-actions .bare {
+  color: var(--accent);
+  gap: 2px;
+  font-size: 13px;
+}
+.doc-actions .icon-btn svg,
+.doc-actions .bare svg {
+  width: 17px;
+  height: 17px;
+}
+.empty {
+  text-align: center;
+  padding: 42px 14px;
+  font-size: 14px;
+}
+.modal .find {
+  max-width: none;
+  margin: 17px 0;
+}
+.pick {
+  width: 100%;
+  color: var(--ink);
+  padding: 11px 12px;
+  background: var(--paper);
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 650;
+  margin-block: 4px;
+}
+.pick:hover:enabled {
+  background: var(--wash);
+}
+.pick[aria-pressed="true"] {
+  background: var(--active);
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 25%, var(--edge));
+}
+.pick > svg:last-child {
+  margin-left: auto;
+}
+.pick-list {
+  max-height: 42dvh;
+  overflow: auto;
+  padding: 4px;
+}
+.pick-list .file-icon {
+  transform: scale(0.85);
+}
+.pick-list .pick {
+  padding-block: 3px;
+}
+.source-panel {
+  width: clamp(360px, 31vw, 640px);
+  border-left: 1px solid var(--edge);
+  flex: none;
+}
+.preview {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  flex: 1;
+}
+.preview header {
+  height: 73px;
+  flex: none;
+  border-bottom: 1px solid var(--edge);
+  padding: 0 20px 0 24px;
+  font-size: 15px;
+  font-weight: 700;
+}
+.preview header span {
+  gap: 9px;
+}
+.preview .doc-row {
+  padding: 20px;
+  align-items: center;
+  border-bottom: 1px solid var(--edge);
+}
+.preview .doc-name strong {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.preview .bare {
+  margin: 8px 15px;
+  align-self: flex-start;
+}
+.preview blockquote,
+.diagnostics blockquote {
+  margin: 14px 22px;
+  padding-left: 14px;
+  border-left: 2px solid var(--accent);
+  font: 450 16px/1.65 var(--serif);
+  max-height: 20dvh;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.preview .warn {
+  margin: 20px;
+}
+.reader,
+.preview iframe {
+  overflow: auto;
+  min-height: 0;
+  flex: 1;
+  width: 100%;
+  background: var(--wash);
+}
+.reader {
+  font: 430 17px/1.78 var(--serif);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 30px 26px 50px;
+  color: var(--ink);
+}
+.reader:focus-visible {
+  outline-offset: -4px;
+}
+.reader h2,
+.reader h3 {
+  font-family: var(--serif);
+  line-height: 1.25;
+  font-weight: 600;
+}
+.reader h2 {
+  font-size: 30px;
+  letter-spacing: -0.045em;
+}
+.reader h3 {
+  font-size: 20px;
+  margin-top: 3px;
+  letter-spacing: -0.025em;
+}
+.reader mark {
+  scroll-margin-top: 60px;
+  padding-block: 2px;
+}
+.drawer .preview header {
+  display: none;
+}
+@media (max-width: 1160px) {
+  .with-source .doc-row:not(.preview .doc-row) {
+    flex-wrap: wrap;
+  }
+  .with-source .doc-row .doc-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
+@media (max-width: 840px) {
+  .content {
+    width: 92%;
+    padding-top: 26px;
+  }
+  .content .section-heading {
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+  .doc-row {
+    gap: 9px;
+    padding: 13px 12px;
+    flex-wrap: wrap;
+  }
+  .doc-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+  .doc-actions .bare {
+    margin-right: auto;
+  }
+  .filters {
+    margin: 18px 0 12px;
+    gap: 8px;
+  }
+  .filters select {
+    max-width: 135px;
+    padding-right: 12px;
+  }
+  .filters .find {
+    max-width: none;
+  }
+  .drop {
+    padding: 20px 10px;
+    font-size: 12px;
+  }
+  .scroll {
+    scrollbar-gutter: auto;
+  }
+}

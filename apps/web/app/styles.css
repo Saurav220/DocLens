@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@import "./theme.css";
+@import "./auth.css";
+@import "./workspace.css";
+@import "./library.css";
+@import "./evaluation.css";
