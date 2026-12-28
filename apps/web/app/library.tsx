@@ -412,9 +412,11 @@ function TextBlocks({ text }: { text: string }) {
 export function Evidence({
   source,
   close,
+  inline,
 }: {
   source: Ref;
   close: () => void;
+  inline: boolean;
 }) {
   const [view, setView] = useState<"text" | "pdf">(
     source.format === "pdf" ? "pdf" : "text",
@@ -452,7 +454,7 @@ export function Evidence({
         <span>
           <BookOpen /> {source.number ? "Source " + source.number : "Document"}
         </span>
-        <IconButton label="Close source" onClick={close}>
+        <IconButton label="Close source" onClick={close} autoFocus={inline}>
           <X />
         </IconButton>
       </header>

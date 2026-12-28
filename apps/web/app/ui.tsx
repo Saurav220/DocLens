@@ -2,7 +2,7 @@
 import * as Dialog from "@radix-ui/react-dialog";
 import * as Tooltip from "@radix-ui/react-tooltip";
 import { X, LoaderCircle } from "lucide-react";
-import type { ButtonHTMLAttributes, ReactNode } from "react";
+import { useRef, type ButtonHTMLAttributes, type ReactNode } from "react";
 import { cva } from "class-variance-authority";
 import { clsx } from "clsx";
 import { twMerge } from "tailwind-merge";
@@ -79,6 +79,7 @@ export function Modal({
   wide?: boolean;
   drawer?: "left" | "right";
 }) {
+  const origin = useRef<HTMLElement | null>(null);
   return (
     <Dialog.Root
       open
@@ -90,6 +91,20 @@ export function Modal({
         <Dialog.Overlay className="scrim" />
         <Dialog.Content
           aria-describedby={undefined}
+          onOpenAutoFocus={() => {
+            const current = document.activeElement;
+            origin.current = current instanceof HTMLElement ? current : null;
+          }}
+          onCloseAutoFocus={(event) => {
+            // Controlled dialogs have no mounted Radix Trigger to restore.
+            if (
+              origin.current?.isConnected &&
+              !document.querySelector('[role="dialog"][data-state="open"]')
+            ) {
+              event.preventDefault();
+              origin.current.focus({ preventScroll: true });
+            }
+          }}
           className={clsx("modal", wide && "wide", drawer && "drawer", drawer)}
         >
           <div className="modal-title">

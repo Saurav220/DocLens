@@ -59,6 +59,18 @@ export default function Workspace({ user, onChange, exit }: Props) {
   const [settings, showSettings] = useState(false);
   const [scope, showScope] = useState(false);
   const [source, preview] = useState<Ref>();
+  const sourceOrigin = useRef<HTMLElement | null>(null);
+  function openSource(next: Ref) {
+    const current = document.activeElement;
+    sourceOrigin.current = current instanceof HTMLElement ? current : null;
+    preview(next);
+  }
+  function closeSource() {
+    preview(undefined);
+    if (!mobile && sourceOrigin.current?.isConnected) {
+      sourceOrigin.current.focus({ preventScroll: true });
+    }
+  }
   const [notice, show] = useState("");
   const [busy, setBusy] = useState(false);
   const [issues, report] = useState<Upload[]>([]);
@@ -223,7 +235,8 @@ export default function Workspace({ user, onChange, exit }: Props) {
     <Evidence
       key={source.version_id + "-" + source.start_offset}
       source={source}
-      close={() => preview(undefined)}
+      inline={!mobile}
+      close={closeSource}
     />
   ) : null;
   return (
@@ -295,7 +308,7 @@ export default function Workspace({ user, onChange, exit }: Props) {
             refresh={refresh}
             notify={notify}
             chat={begin}
-            preview={preview}
+            preview={openSource}
           />
         ) : view === "Evaluation" ? (
           <Dashboard notify={notify} />
@@ -456,7 +469,7 @@ export default function Workspace({ user, onChange, exit }: Props) {
                         stage={thread.stage}
                         disabled={thread.sending || !!stale}
                         notify={notify}
-                        preview={preview}
+                        preview={openSource}
                         regenerate={() =>
                           thread.send(
                             items.slice(0, i).findLast((x) => x.role === "user")
@@ -584,15 +597,17 @@ export default function Workspace({ user, onChange, exit }: Props) {
       </main>
       {source &&
         (mobile ? (
-          <Modal
-            title="Source preview"
-            drawer="right"
-            close={() => preview(undefined)}
-          >
+          <Modal title="Source preview" drawer="right" close={closeSource}>
             {panel}
           </Modal>
         ) : (
-          <aside className="source-panel" aria-label="Source preview">
+          <aside
+            className="source-panel"
+            aria-label="Source preview"
+            onKeyDown={(event) => {
+              if (event.key === "Escape") closeSource();
+            }}
+          >
             {panel}
           </aside>
         ))}
@@ -621,8 +636,9 @@ export default function Workspace({ user, onChange, exit }: Props) {
           <p>
             Send this question and the following passages to{" "}
             <strong>{review.provider}</strong> using {review.model}? The
-            provider’s data policy and pricing will apply. DocLens may retry once if the
-            reply cannot be verified. This approval expires in five minutes.
+            provider’s data policy and pricing will apply. DocLens may retry
+            once if the reply cannot be verified. This approval expires in five
+            minutes.
           </p>
           <pre className="packet" tabIndex={0}>
             {review.prompt}

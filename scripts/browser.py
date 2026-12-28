@@ -94,13 +94,16 @@ def workflow(
             if generate:
                 ask("How long is the Ridge Trail?")
                 expect(page.locator(".answer-text").first).to_contain_text("8.4")
-                page.locator(".citation").first.click()
+                trigger = page.locator(".citation").first
+                trigger.focus()
+                page.keyboard.press("Enter")
                 expect(page.locator(".reader mark")).to_contain_text("8.4")
+                closer = button(page, "Close" if mobile else "Close source")
+                expect(closer).to_be_focused(timeout=2500)
                 capture("citation")
-                if mobile:
-                    button(page, "Close").click()
-                else:
-                    button(page, "Close source").click()
+                page.keyboard.press("Escape")
+                expect(closer).to_be_hidden()
+                expect(trigger).to_be_focused(timeout=2500)
                 ask("What is the best time to visit it?")
                 expect(page.locator(".answer-text").last).to_contain_text("June")
                 page.locator(".tools").last.get_by_label("Helpful", exact=True).click()
