@@ -1,0 +1,471 @@
+{
+  "timestamp": "2026-12-28T08:42:29.371969+00:00",
+  "platform": "Windows",
+  "logical_cpus": 12,
+  "profile": "standard",
+  "ollama_version": "0.40.26",
+  "ollama_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "model_vram_mib": 0,
+  "pipeline": 4,
+  "configuration": {
+    "pipeline_sha256": "a38e5e2b77bb73b104914401a9c673adc12d3f1f6a3f1fee6785aced4c92647c",
+    "chunk_tokens": 384,
+    "chunk_overlap": 64,
+    "semantic_limit": 20,
+    "lexical_limit": 20,
+    "rerank_limit": 15,
+    "evidence_limit": 5,
+    "ollama_model": "qwen2.5:3b",
+    "temperature": 0.1,
+    "context_tokens": 4096,
+    "output_tokens": 512
+  },
+  "cold_start": true,
+  "before": {
+    "system_used_mib": 9284,
+    "system_total_mib": 15790,
+    "gpu": "NVIDIA GeForce GTX 1650 Ti",
+    "system_gpu_used_mib": 0,
+    "system_gpu_total_mib": 4096
+  },
+  "after": {
+    "system_used_mib": 11765,
+    "system_total_mib": 15790,
+    "gpu": "NVIDIA GeForce GTX 1650 Ti",
+    "system_gpu_used_mib": 0,
+    "system_gpu_total_mib": 4096
+  },
+  "first_upload_ms": 858.5,
+  "warm_uploads": {
+    "accepted_ms": {
+      "p50": 14.42,
+      "p95": 15.42
+    },
+    "to_ready_ms": {
+      "p50": 270.0,
+      "p95": 273.37
+    }
+  },
+  "upload_count": 6,
+  "documents_per_second": 2.715,
+  "first_answer": {
+    "accepted_ms": 37.05,
+    "first_text_ms": 8547.29,
+    "total_ms": 8548.22,
+    "embedding_ms": 375.96,
+    "lookup_ms": 13.41,
+    "rerank_ms": 184.24,
+    "retrieval_ms": 573.62,
+    "validated_ms": 8317.15,
+    "references": 1,
+    "stages": [
+      "understanding",
+      "searching",
+      "reranking",
+      "generating",
+      "validating"
+    ],
+    "usage": {
+      "model": "qwen2.5:3b",
+      "input_tokens": 331,
+      "output_tokens": 17,
+      "attempts": 1
+    }
+  },
+  "warm": {
+    "accepted_ms": {
+      "p50": 8.26,
+      "p95": 9.86
+    },
+    "first_text_ms": {
+      "p50": 2308.96,
+      "p95": 3160.39
+    },
+    "total_ms": {
+      "p50": 2309.84,
+      "p95": 3161.83
+    },
+    "embedding_ms": {
+      "p50": 7.28,
+      "p95": 8.83
+    },
+    "lookup_ms": {
+      "p50": 3.8,
+      "p95": 10.54
+    },
+    "rerank_ms": {
+      "p50": 20.21,
+      "p95": 23.6
+    },
+    "retrieval_ms": {
+      "p50": 32.02,
+      "p95": 38.49
+    },
+    "validated_ms": {
+      "p50": 2279.84,
+      "p95": 3056.17
+    }
+  },
+  "warm_samples": [
+    {
+      "accepted_ms": 7.21,
+      "first_text_ms": 2301.48,
+      "total_ms": 2302.51,
+      "embedding_ms": 7.12,
+      "lookup_ms": 3.8,
+      "rerank_ms": 20.0,
+      "retrieval_ms": 30.92,
+      "validated_ms": 2279.84,
+      "references": 1,
+      "stages": [
+        "understanding",
+        "searching",
+        "reranking",
+        "generating",
+        "validating"
+      ],
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 332,
+        "output_tokens": 17,
+        "attempts": 1
+      }
+    },
+    {
+      "accepted_ms": 8.27,
+      "first_text_ms": 1805.44,
+      "total_ms": 1806.44,
+      "embedding_ms": 7.69,
+      "lookup_ms": 3.63,
+      "rerank_ms": 19.36,
+      "retrieval_ms": 30.68,
+      "validated_ms": 1676.27,
+      "references": 0,
+      "stages": [
+        "understanding",
+        "searching",
+        "reranking",
+        "generating",
+        "validating"
+      ],
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 276,
+        "output_tokens": 16,
+        "attempts": 1
+      }
+    },
+    {
+      "accepted_ms": 7.61,
+      "first_text_ms": 2311.18,
+      "total_ms": 2311.94,
+      "embedding_ms": 7.07,
+      "lookup_ms": 3.57,
+      "rerank_ms": 22.39,
+      "retrieval_ms": 33.04,
+      "validated_ms": 2213.4,
+      "references": 1,
+      "stages": [
+        "understanding",
+        "searching",
+        "reranking",
+        "generating",
+        "validating"
+      ],
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 331,
+        "output_tokens": 17,
+        "attempts": 1
+      }
+    },
+    {
+      "accepted_ms": 8.26,
+      "first_text_ms": 2559.63,
+      "total_ms": 2560.39,
+      "embedding_ms": 7.61,
+      "lookup_ms": 3.62,
+      "rerank_ms": 23.12,
+      "retrieval_ms": 34.35,
+      "validated_ms": 2347.95,
+      "references": 1,
+      "stages": [
+        "understanding",
+        "searching",
+        "reranking",
+        "generating",
+        "validating"
+      ],
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 332,
+        "output_tokens": 19,
+        "attempts": 1
+      }
+    },
+    {
+      "accepted_ms": 9.71,
+      "first_text_ms": 2304.87,
+      "total_ms": 2305.67,
+      "embedding_ms": 5.93,
+      "lookup_ms": 13.35,
+      "rerank_ms": 16.32,
+      "retrieval_ms": 35.6,
+      "validated_ms": 2230.84,
+      "references": 1,
+      "stages": [
+        "understanding",
+        "searching",
+        "reranking",
+        "generating",
+        "validating"
+      ],
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 331,
+        "output_tokens": 17,
+        "attempts": 1
+      }
+    },
+    {
+      "accepted_ms": 8.06,
+      "first_text_ms": 2303.44,
+      "total_ms": 2304.37,
+      "embedding_ms": 7.24,
+      "lookup_ms": 4.15,
+      "rerank_ms": 20.63,
+      "retrieval_ms": 32.02,
+      "validated_ms": 2281.0,
+      "references": 1,
+      "stages": [
+        "understanding",
+        "searching",
+        "reranking",
+        "generating",
+        "validating"
+      ],
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 332,
+        "output_tokens": 17,
+        "attempts": 1
+      }
+    },
+    {
+      "accepted_ms": 9.12,
+      "first_text_ms": 1802.53,
+      "total_ms": 1803.19,
+      "embedding_ms": 7.39,
+      "lookup_ms": 4.17,
+      "rerank_ms": 22.2,
+      "retrieval_ms": 33.76,
+      "validated_ms": 1574.0,
+      "references": 0,
+      "stages": [
+        "understanding",
+        "searching",
+        "reranking",
+        "generating",
+        "validating"
+      ],
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 276,
+        "output_tokens": 16,
+        "attempts": 1
+      }
+    },
+    {
+      "accepted_ms": 7.77,
+      "first_text_ms": 2564.31,
+      "total_ms": 2566.02,
+      "embedding_ms": 6.39,
+      "lookup_ms": 4.1,
+      "rerank_ms": 20.21,
+      "retrieval_ms": 30.7,
+      "validated_ms": 2438.08,
+      "references": 1,
+      "stages": [
+        "understanding",
+        "searching",
+        "reranking",
+        "generating",
+        "validating"
+      ],
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 331,
+        "output_tokens": 17,
+        "attempts": 1
+      }
+    },
+    {
+      "accepted_ms": 10.2,
+      "first_text_ms": 3078.95,
+      "total_ms": 3079.65,
+      "embedding_ms": 8.7,
+      "lookup_ms": 9.33,
+      "rerank_ms": 23.55,
+      "retrieval_ms": 41.58,
+      "validated_ms": 2874.92,
+      "references": 1,
+      "stages": [
+        "understanding",
+        "searching",
+        "reranking",
+        "generating",
+        "validating"
+      ],
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 332,
+        "output_tokens": 19,
+        "attempts": 1
+      }
+    },
+    {
+      "accepted_ms": 7.5,
+      "first_text_ms": 2305.85,
+      "total_ms": 2306.83,
+      "embedding_ms": 6.17,
+      "lookup_ms": 3.34,
+      "rerank_ms": 18.41,
+      "retrieval_ms": 27.91,
+      "validated_ms": 2276.25,
+      "references": 1,
+      "stages": [
+        "understanding",
+        "searching",
+        "reranking",
+        "generating",
+        "validating"
+      ],
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 331,
+        "output_tokens": 17,
+        "attempts": 1
+      }
+    },
+    {
+      "accepted_ms": 7.64,
+      "first_text_ms": 2308.96,
+      "total_ms": 2309.84,
+      "embedding_ms": 7.44,
+      "lookup_ms": 7.73,
+      "rerank_ms": 21.67,
+      "retrieval_ms": 36.84,
+      "validated_ms": 2253.43,
+      "references": 1,
+      "stages": [
+        "understanding",
+        "searching",
+        "reranking",
+        "generating",
+        "validating"
+      ],
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 332,
+        "output_tokens": 17,
+        "attempts": 1
+      }
+    },
+    {
+      "accepted_ms": 6.99,
+      "first_text_ms": 1804.02,
+      "total_ms": 1804.7,
+      "embedding_ms": 7.12,
+      "lookup_ms": 3.79,
+      "rerank_ms": 19.66,
+      "retrieval_ms": 30.57,
+      "validated_ms": 1563.95,
+      "references": 0,
+      "stages": [
+        "understanding",
+        "searching",
+        "reranking",
+        "generating",
+        "validating"
+      ],
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 276,
+        "output_tokens": 16,
+        "attempts": 1
+      }
+    },
+    {
+      "accepted_ms": 8.71,
+      "first_text_ms": 2563.41,
+      "total_ms": 2564.46,
+      "embedding_ms": 7.28,
+      "lookup_ms": 3.54,
+      "rerank_ms": 14.71,
+      "retrieval_ms": 25.53,
+      "validated_ms": 2356.09,
+      "references": 1,
+      "stages": [
+        "understanding",
+        "searching",
+        "reranking",
+        "generating",
+        "validating"
+      ],
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 331,
+        "output_tokens": 17,
+        "attempts": 1
+      }
+    },
+    {
+      "accepted_ms": 8.8,
+      "first_text_ms": 3082.86,
+      "total_ms": 3084.09,
+      "embedding_ms": 7.84,
+      "lookup_ms": 3.67,
+      "rerank_ms": 20.18,
+      "retrieval_ms": 31.69,
+      "validated_ms": 2965.98,
+      "references": 1,
+      "stages": [
+        "understanding",
+        "searching",
+        "reranking",
+        "generating",
+        "validating"
+      ],
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 332,
+        "output_tokens": 19,
+        "attempts": 1
+      }
+    },
+    {
+      "accepted_ms": 8.82,
+      "first_text_ms": 3341.3,
+      "total_ms": 3343.22,
+      "embedding_ms": 9.12,
+      "lookup_ms": 4.31,
+      "rerank_ms": 23.73,
+      "retrieval_ms": 37.17,
+      "validated_ms": 3266.61,
+      "references": 1,
+      "stages": [
+        "understanding",
+        "searching",
+        "reranking",
+        "generating",
+        "validating"
+      ],
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 331,
+        "output_tokens": 17,
+        "attempts": 1
+      }
+    }
+  ]
+}

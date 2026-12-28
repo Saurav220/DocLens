@@ -29,6 +29,7 @@ jobs:
       - run: uv run python -m scripts.openapi --check
       - run: uv run python -m scripts.release --candidate
       - run: uv run python -m scripts.review --check
+      - run: uv run python -m scripts.distribution --check
       - run: uv run python -m pytest
 
   web:

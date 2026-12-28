@@ -35,11 +35,13 @@ def listening(port: int) -> bool:
         return sock.connect_ex((HOST, port)) == 0
 
 
-def start_db(cfg: Settings, stack: ExitStack) -> None:
+def start_db(cfg: Settings, stack: ExitStack, *, database_only: bool = False) -> None:
     folder = STATE / "postgres"
     ctl = [executable("pg_ctl"), "-D", str(folder)]
     password = cfg.postgres_password.get_secret_value()
     if not (folder / "PG_VERSION").exists():
+        if database_only:
+            raise SystemExit("No existing native database cluster. No services started.")
         with NamedTemporaryFile(mode="w", encoding="utf-8", delete_on_close=False, dir=STATE) as pw:
             pw.write(password + "\n")
             pw.close()
@@ -73,6 +75,8 @@ def start_db(cfg: Settings, stack: ExitStack) -> None:
         check=True,
     )
     stack.callback(subprocess.run, [*ctl, "stop", "-m", "fast"], creationflags=FLAGS, check=True)
+    if database_only:
+        return
     with psycopg.connect(
         host=HOST,
         port=cfg.postgres_port,
@@ -105,6 +109,11 @@ def main() -> None:
     )
     parser.add_argument("--no-web", action="store_true", help="Run pnpm dev separately.")
     parser.add_argument(
+        "--db-only",
+        action="store_true",
+        help="Start only the existing native cluster for offline recovery.",
+    )
+    parser.add_argument(
         "--cpu", action="store_true", help="Disable GPU discovery for a new Ollama process."
     )
     parser.add_argument(
@@ -116,6 +125,10 @@ def main() -> None:
     if opts.stop:
         STOP.touch()
         return
+    if opts.db_only and opts.pull:
+        parser.error("Model downloads are unavailable during database recovery.")
+    if opts.db_only and not (ROOT / ".env").is_file():
+        raise SystemExit("Restore the matching native .env before recovery.")
     bootstrap(ROOT)
     cfg = Settings()
     if (
@@ -127,12 +140,26 @@ def main() -> None:
         raise SystemExit("Use the default loopback-only development settings.")
     redis_port = cfg.redis_url.port or 6379
     ports = [cfg.postgres_port, redis_port, cfg.smtp_port, 8025, 8000]
-    if not opts.no_web:
+    if not opts.no_web and not opts.db_only:
         ports.append(3000)
     for port in ports:
         if listening(port):
             raise SystemExit(f"Port {port} is busy. No services started.")
     STOP.unlink(missing_ok=True)
+    if opts.db_only:
+        with ExitStack() as recovery:
+            start_db(cfg, recovery, database_only=True)
+            print("Recovery mode. Only the existing PostgreSQL cluster is running.", flush=True)
+            try:
+                while not STOP.exists():
+                    if not listening(cfg.postgres_port):
+                        raise RuntimeError("PostgreSQL stopped during recovery")
+                    time.sleep(1)
+            except KeyboardInterrupt:
+                pass
+            finally:
+                STOP.unlink(missing_ok=True)
+        return
     install(cfg.model_dir)
     python = sys.executable
     processes: dict[str, subprocess.Popen[bytes]] = {}
@@ -220,7 +247,7 @@ def main() -> None:
                     # Disable llama.cpp's multi-prompt host cache on small machines.
                     LLAMA_ARG_CACHE_RAM="0",
                     **devices,
-                    OLLAMA_KEEP_ALIVE="20m",
+                    OLLAMA_KEEP_ALIVE=os.getenv("OLLAMA_KEEP_ALIVE", "2m"),
                     OLLAMA_MAX_LOADED_MODELS="1",
                 )
         if opts.pull:
