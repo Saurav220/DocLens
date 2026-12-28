@@ -1,0 +1,13 @@
+{
+  "name": "doclens",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "dev": "pnpm --filter @doclens/web run dev",
+    "build": "pnpm --filter @doclens/web run build",
+    "start": "pnpm --filter @doclens/web run start",
+    "lint": "pnpm --filter @doclens/web run lint",
+    "typecheck": "pnpm --filter @doclens/web run typecheck",
+    "test": "pnpm --filter @doclens/web run test"
+  }
+}

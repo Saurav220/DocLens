@@ -1,0 +1,210 @@
+.eval .split {
+  margin-bottom: 17px;
+}
+.eval .segments button {
+  min-width: 106px;
+}
+.charts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+.charts section {
+  min-width: 0;
+  padding: 22px;
+  border-radius: 14px;
+  border: 1px solid var(--edge);
+}
+.charts h3,
+.bar,
+.case {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.charts h3 svg {
+  color: var(--accent);
+}
+.charts select {
+  width: 100%;
+  margin: 16px 0;
+  font-size: 13px;
+}
+.bar {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 650;
+  width: 100%;
+  gap: 11px;
+  line-height: 2.8;
+  padding: 0 8px;
+  background: none;
+  border-radius: 8px;
+}
+.bar:hover,
+.bar[aria-pressed="true"] {
+  color: var(--accent);
+  background: var(--wash);
+}
+.bar i {
+  height: 9px;
+  flex: 1;
+  background: var(--tint);
+  border-radius: 5px;
+  position: relative;
+}
+.bar b {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  background: var(--blue);
+  border-radius: 5px;
+}
+.latency b:first-child {
+  background: #9fcbc0;
+}
+.latency b:last-child {
+  background: #18765e;
+}
+.bar strong {
+  font-size: 12px;
+  display: block;
+  font-variant-numeric: tabular-nums;
+  min-width: 53px;
+  text-align: right;
+}
+.latency strong {
+  min-width: 85px;
+}
+.charts small {
+  margin: 7px 6px 0;
+}
+.caption {
+  font-size: 12px;
+  margin: 12px 0 26px;
+}
+.details {
+  margin-top: 30px;
+}
+.details select {
+  text-transform: capitalize;
+}
+.scores,
+.diagnostics dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(125px, 1fr));
+  gap: 1px;
+  background: var(--edge);
+  border: 1px solid var(--edge);
+  border-radius: 13px;
+  overflow: hidden;
+}
+.scores > div,
+.diagnostics dl > div {
+  background: var(--wash);
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  padding: 14px;
+}
+.scores dt,
+.diagnostics dt {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 650;
+}
+.scores dd,
+.diagnostics dd {
+  font-size: 20px;
+  letter-spacing: -0.5px;
+  font-weight: 750;
+  margin-top: 6px;
+  font-variant-numeric: tabular-nums;
+}
+.scores dd small {
+  font-size: 11px;
+  letter-spacing: 0;
+  font-weight: 550;
+}
+.case-filter {
+  margin: 29px 0 13px;
+}
+.case,
+.runs .row {
+  width: 100%;
+  text-align: left;
+  padding: 13px 5px;
+  border-top: 1px solid var(--edge);
+  font-size: 14px;
+  font-weight: 620;
+}
+.case:hover {
+  background: var(--wash);
+}
+.case span:first-child {
+  flex: 1;
+}
+.case span:last-of-type {
+  font-size: 12px;
+  font-weight: 710;
+}
+.case svg {
+  width: 16px;
+  color: var(--muted);
+}
+.case small,
+.runs small {
+  font-weight: 550;
+  margin-top: 4px;
+}
+.runs {
+  padding: 18px 20px;
+  margin-top: 25px;
+}
+.runs h3 {
+  margin: 0 0 12px;
+}
+.runs .row:last-child {
+  padding-bottom: 0;
+}
+.diagnostics {
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.diagnostics dl {
+  margin: 18px 0;
+}
+.diagnostics dt {
+  text-transform: capitalize;
+}
+.diagnostics p {
+  white-space: pre-wrap;
+}
+.diagnostics h3 {
+  margin: 17px 0 9px;
+}
+.diagnostics details {
+  border-top: 1px solid var(--edge);
+  padding-block: 12px;
+}
+.diagnostics summary {
+  font-weight: 660;
+}
+.diagnostics small {
+  margin-top: 8px;
+}
+@media (max-width: 1050px) {
+  .charts {
+    grid-template-columns: 1fr;
+  }
+  .charts section {
+    padding: 18px;
+  }
+  .eval .section-heading {
+    flex-wrap: wrap;
+  }
+  .diagnostics .row {
+    flex-wrap: wrap;
+  }
+}

@@ -1,0 +1,189 @@
+name: doclens
+x-api: &api
+  volumes:
+    - originals:/srv/data/files
+    - logs:/srv/data/logs
+  build:
+    context: .
+    dockerfile: infrastructure/api.Dockerfile
+  environment: &runtime
+    PROFILE: "${PROFILE:-standard}"
+    REQUEST_LIMIT: "${REQUEST_LIMIT:-300}"
+    BATCH_BYTES: "${BATCH_BYTES:-134217728}"
+    UPLOAD_BYTES: "${UPLOAD_BYTES:-52428800}"
+    LIBRARY_BYTES: "${LIBRARY_BYTES:-1073741824}"
+    MAX_FILES: "${MAX_FILES:-10}"
+    MAX_PAGES: "${MAX_PAGES:-500}"
+    MAX_CHUNKS: "${MAX_CHUNKS:-4096}"
+    CHUNK_TOKENS: "${CHUNK_TOKENS:-384}"
+    CHUNK_OVERLAP: "${CHUNK_OVERLAP:-64}"
+    PIPELINE_VERSION: "${PIPELINE_VERSION:-4}"
+    SEMANTIC_LIMIT: "${SEMANTIC_LIMIT:-20}"
+    LEXICAL_LIMIT: "${LEXICAL_LIMIT:-20}"
+    RERANK_LIMIT: "${RERANK_LIMIT:-15}"
+    EVIDENCE_LIMIT: "${EVIDENCE_LIMIT:-5}"
+    RELEVANCE_THRESHOLD: "${RELEVANCE_THRESHOLD:-0.58}"
+    OLLAMA_MODEL: "${OLLAMA_MODEL:-qwen2.5:3b}"
+    CONTEXT_TOKENS: "${CONTEXT_TOKENS:-4096}"
+    OUTPUT_TOKENS: "${OUTPUT_TOKENS:-512}"
+    TEMPERATURE: "${TEMPERATURE:-0.1}"
+    INFERENCE_THREADS: "${INFERENCE_THREADS:-3}"
+    GENERATION_CONCURRENCY: "${GENERATION_CONCURRENCY:-1}"
+    MODEL_TIMEOUT: "${MODEL_TIMEOUT:-180}"
+    JOB_DAYS: "${JOB_DAYS:-30}"
+    DIAGNOSTIC_DAYS: "${DIAGNOSTIC_DAYS:-7}"
+    LOG_DAYS: "${LOG_DAYS:-14}"
+    STALE_MINUTES: "${STALE_MINUTES:-60}"
+    CLOUD_ENDPOINT: "${CLOUD_ENDPOINT:-}"
+    CLOUD_KEY: "${CLOUD_KEY:-}"
+    CLOUD_MODEL: "${CLOUD_MODEL:-}"
+    METRICS_TOKEN: "${METRICS_TOKEN:-}"
+    POSTGRES_HOST: db
+    POSTGRES_DB: ${POSTGRES_DB:-doclens}
+    POSTGRES_USER: doclens_app
+    POSTGRES_PASSWORD: ${APP_DB_PASSWORD:?Run scripts/bootstrap.py first}
+    APP_DB_PASSWORD: ${APP_DB_PASSWORD:?Run scripts/bootstrap.py first}
+    REGISTRATION_OPEN: ${REGISTRATION_OPEN:-true}
+    PRODUCTION: ${PRODUCTION:-false}
+    SESSION_IDLE_SECONDS: ${SESSION_IDLE_SECONDS:-1800}
+    SESSION_LIFETIME_SECONDS: ${SESSION_LIFETIME_SECONDS:-86400}
+    SESSION_LIMIT: ${SESSION_LIMIT:-5}
+    AUTH_RATE_LIMIT: ${AUTH_RATE_LIMIT:-30}
+    REDIS_URL: redis://redis:6379/0
+    SMTP_HOST: mailpit
+    OLLAMA_URL: ${HOST_OLLAMA_URL:-http://host.docker.internal:11434}
+  extra_hosts:
+    - host.docker.internal:host-gateway
+  depends_on:
+    migrate:
+      condition: service_completed_successfully
+    db:
+      condition: service_healthy
+    redis:
+      condition: service_healthy
+
+services:
+  migrate:
+    build:
+      context: .
+      dockerfile: infrastructure/api.Dockerfile
+    command: ["alembic", "upgrade", "head"]
+    environment:
+      POSTGRES_HOST: db
+      POSTGRES_DB: ${POSTGRES_DB:-doclens}
+      POSTGRES_USER: ${POSTGRES_USER:-doclens}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run scripts/bootstrap.py first}
+      APP_DB_PASSWORD: ${APP_DB_PASSWORD:?Run scripts/bootstrap.py first}
+    depends_on:
+      db:
+        condition: service_healthy
+  db:
+    image: pgvector/pgvector:pg17
+    command: ["postgres", "-c", "log_min_error_statement=panic", "-c", "log_parameter_max_length_on_error=0", "-c", "log_statement=none"]
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-doclens}
+      POSTGRES_USER: ${POSTGRES_USER:-doclens}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run scripts/bootstrap.py first}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./infrastructure/init.sql:/docker-entrypoint-initdb.d/01-vector.sql:ro
+    ports: ["127.0.0.1:${POSTGRES_PORT:-5432}:5432"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  redis:
+    image: redis:7.4-alpine
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+    ports: ["127.0.0.1:6379:6379"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 3s
+      retries: 10
+  mailpit:
+    image: axllent/mailpit:v1.27.4
+    ports: ["127.0.0.1:1025:1025", "127.0.0.1:8025:8025"]
+  api:
+    <<: *api
+    ports: ["127.0.0.1:8000:8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health/ready', timeout=5)"]
+      interval: 5s
+      timeout: 6s
+      retries: 12
+  worker:
+    <<: *api
+    command: ["celery", "-A", "workers.app:app", "worker", "--loglevel=WARNING", "--concurrency=${WORKER_CONCURRENCY:-1}"]
+  maintenance:
+    <<: *api
+    command: ["python", "-m", "scripts.maintenance", "--watch"]
+    restart: on-failure
+    environment:
+      POSTGRES_HOST: db
+      POSTGRES_DB: ${POSTGRES_DB:-doclens}
+      POSTGRES_USER: ${POSTGRES_USER:-doclens}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run scripts/bootstrap.py first}
+      APP_DB_PASSWORD: ${APP_DB_PASSWORD:?Run scripts/bootstrap.py first}
+      JOB_DAYS: ${JOB_DAYS:-30}
+      LOG_DAYS: ${LOG_DAYS:-14}
+      STALE_MINUTES: ${STALE_MINUTES:-60}
+    volumes:
+      - originals:/srv/data/files
+      - logs:/srv/data/logs
+      - backups:/srv/data/backups
+  benchmark:
+    <<: *api
+    profiles: [evaluation]
+    environment:
+      <<: *runtime
+      PROFILE: evaluation
+    command: ["python", "-m", "evaluations.run", "--output", "data/results"]
+    volumes:
+      - measurements:/srv/data/results
+  prometheus:
+    image: prom/prometheus:v3.5.0
+    profiles: [monitoring, development]
+    volumes:
+      - ./infrastructure/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    ports: ["127.0.0.1:9090:9090"]
+    command: ["--config.file=/etc/prometheus/prometheus.yml","--storage.tsdb.retention.time=14d"]
+    depends_on:
+      api:
+        condition: service_healthy
+  grafana:
+    image: grafana/grafana:12.3.2
+    profiles: [monitoring, development]
+    environment:
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+      GF_AUTH_DISABLE_LOGIN_FORM: "true"
+      GF_SECURITY_DISABLE_INITIAL_ADMIN_CREATION: "true"
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+    volumes:
+      - ./infrastructure/grafana:/etc/grafana/provisioning:ro
+    ports: ["127.0.0.1:3001:3000"]
+    depends_on: [prometheus]
+  web:
+    build:
+      context: .
+      dockerfile: infrastructure/web.Dockerfile
+    environment:
+      API_URL: http://api:8000
+    ports: ["127.0.0.1:3000:3000"]
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000').then(r => process.exit(r.ok ? 0 : 1))"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+volumes:
+  originals:
+  pgdata:
+  logs:
+  backups:
+  measurements:

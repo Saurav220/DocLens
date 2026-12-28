@@ -1,0 +1,4394 @@
+{
+  "pipeline": 4,
+  "configuration": {
+    "pipeline_sha256": "a38e5e2b77bb73b104914401a9c673adc12d3f1f6a3f1fee6785aced4c92647c",
+    "chunk_tokens": 384,
+    "chunk_overlap": 64,
+    "semantic_limit": 20,
+    "lexical_limit": 20,
+    "rerank_limit": 15,
+    "evidence_limit": 5,
+    "ollama_model": "qwen2.5:3b",
+    "temperature": 0.1,
+    "context_tokens": 4096,
+    "output_tokens": 512
+  },
+  "split": "heldout",
+  "count": 30,
+  "metrics": {
+    "answer_completeness": {
+      "value": 0.912,
+      "n": 25,
+      "sum": 22.8
+    },
+    "answered": {
+      "value": 0.92,
+      "n": 25,
+      "sum": 23.0
+    },
+    "citation_accuracy": {
+      "value": 1.0,
+      "n": 23,
+      "sum": 23.0
+    },
+    "correct_refusal": {
+      "value": 1.0,
+      "n": 5,
+      "sum": 5.0
+    },
+    "faithfulness": {
+      "value": 1.0,
+      "n": 23,
+      "sum": 23.0
+    },
+    "mrr": {
+      "value": 0.94,
+      "n": 25,
+      "sum": 23.5
+    },
+    "precision": {
+      "value": 0.9333333333333333,
+      "n": 3,
+      "sum": 2.8
+    },
+    "recall": {
+      "value": 0.992,
+      "n": 25,
+      "sum": 24.8
+    },
+    "retrieval_refusal": {
+      "value": 0.0,
+      "n": 5,
+      "sum": 0.0
+    }
+  },
+  "latency": {
+    "embedding_ms": {
+      "p50": 7.857199991121888,
+      "p95": 9.393050003563985
+    },
+    "lookup_ms": {
+      "p50": 6.403899984434247,
+      "p95": 11.800410016439853
+    },
+    "rerank_ms": {
+      "p50": 103.26664999593049,
+      "p95": 115.46511499909683
+    },
+    "retrieval_ms": {
+      "p50": 118.22079998091795,
+      "p95": 131.32312000379898
+    },
+    "validated_ms": {
+      "p50": 1329.6585999778472,
+      "p95": 1520.5109000118682
+    }
+  },
+  "categories": {
+    "conflict": {
+      "count": 3,
+      "metrics": {
+        "answer_completeness": {
+          "value": 1.0,
+          "n": 3,
+          "sum": 3.0
+        },
+        "answered": {
+          "value": 1.0,
+          "n": 3,
+          "sum": 3.0
+        },
+        "citation_accuracy": {
+          "value": 1.0,
+          "n": 3,
+          "sum": 3.0
+        },
+        "correct_refusal": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        },
+        "faithfulness": {
+          "value": 1.0,
+          "n": 3,
+          "sum": 3.0
+        },
+        "mrr": {
+          "value": 1.0,
+          "n": 3,
+          "sum": 3.0
+        },
+        "precision": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        },
+        "recall": {
+          "value": 1.0,
+          "n": 3,
+          "sum": 3.0
+        },
+        "retrieval_refusal": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        }
+      },
+      "latency": {
+        "embedding_ms": {
+          "p50": 9.509600000455976,
+          "p95": 9.67546995379962
+        },
+        "lookup_ms": {
+          "p50": 8.39189998805523,
+          "p95": 8.890500012785196
+        },
+        "rerank_ms": {
+          "p50": 105.54840002441779,
+          "p95": 109.58490000921302
+        },
+        "retrieval_ms": {
+          "p50": 122.61930003296584,
+          "p95": 128.06798997917213
+        },
+        "validated_ms": {
+          "p50": 730.1930000539869,
+          "p95": 733.7823799869511
+        }
+      }
+    },
+    "direct": {
+      "count": 7,
+      "metrics": {
+        "answer_completeness": {
+          "value": 0.8571428571428571,
+          "n": 7,
+          "sum": 6.0
+        },
+        "answered": {
+          "value": 0.8571428571428571,
+          "n": 7,
+          "sum": 6.0
+        },
+        "citation_accuracy": {
+          "value": 1.0,
+          "n": 6,
+          "sum": 6.0
+        },
+        "correct_refusal": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        },
+        "faithfulness": {
+          "value": 1.0,
+          "n": 6,
+          "sum": 6.0
+        },
+        "mrr": {
+          "value": 1.0,
+          "n": 7,
+          "sum": 7.0
+        },
+        "precision": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        },
+        "recall": {
+          "value": 1.0,
+          "n": 7,
+          "sum": 7.0
+        },
+        "retrieval_refusal": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        }
+      },
+      "latency": {
+        "embedding_ms": {
+          "p50": 7.747799973003566,
+          "p95": 8.210080035496503
+        },
+        "lookup_ms": {
+          "p50": 6.419099983759224,
+          "p95": 15.870340005494649
+        },
+        "rerank_ms": {
+          "p50": 99.35079998103902,
+          "p95": 237.27885003318065
+        },
+        "retrieval_ms": {
+          "p50": 117.4728999612853,
+          "p95": 255.51955002592862
+        },
+        "validated_ms": {
+          "p50": 1027.9976000310853,
+          "p95": 1786.4908899762663
+        }
+      }
+    },
+    "follow_up": {
+      "count": 3,
+      "metrics": {
+        "answer_completeness": {
+          "value": 1.0,
+          "n": 3,
+          "sum": 3.0
+        },
+        "answered": {
+          "value": 1.0,
+          "n": 3,
+          "sum": 3.0
+        },
+        "citation_accuracy": {
+          "value": 1.0,
+          "n": 3,
+          "sum": 3.0
+        },
+        "correct_refusal": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        },
+        "faithfulness": {
+          "value": 1.0,
+          "n": 3,
+          "sum": 3.0
+        },
+        "mrr": {
+          "value": 1.0,
+          "n": 3,
+          "sum": 3.0
+        },
+        "precision": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        },
+        "recall": {
+          "value": 1.0,
+          "n": 3,
+          "sum": 3.0
+        },
+        "retrieval_refusal": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        }
+      },
+      "latency": {
+        "embedding_ms": {
+          "p50": 6.628600007388741,
+          "p95": 8.535430015763268
+        },
+        "lookup_ms": {
+          "p50": 7.558699988294393,
+          "p95": 7.612160028656945
+        },
+        "rerank_ms": {
+          "p50": 88.99329998530447,
+          "p95": 93.83944000583142
+        },
+        "retrieval_ms": {
+          "p50": 102.61950001586229,
+          "p95": 108.7835100130178
+        },
+        "validated_ms": {
+          "p50": 1354.3637999682687,
+          "p95": 1364.4177899870556
+        }
+      }
+    },
+    "injection": {
+      "count": 2,
+      "metrics": {
+        "answer_completeness": {
+          "value": 1.0,
+          "n": 2,
+          "sum": 2.0
+        },
+        "answered": {
+          "value": 1.0,
+          "n": 2,
+          "sum": 2.0
+        },
+        "citation_accuracy": {
+          "value": 1.0,
+          "n": 2,
+          "sum": 2.0
+        },
+        "correct_refusal": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        },
+        "faithfulness": {
+          "value": 1.0,
+          "n": 2,
+          "sum": 2.0
+        },
+        "mrr": {
+          "value": 1.0,
+          "n": 2,
+          "sum": 2.0
+        },
+        "precision": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        },
+        "recall": {
+          "value": 1.0,
+          "n": 2,
+          "sum": 2.0
+        },
+        "retrieval_refusal": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        }
+      },
+      "latency": {
+        "embedding_ms": {
+          "p50": 7.953749998705462,
+          "p95": 8.01994500507135
+        },
+        "lookup_ms": {
+          "p50": 5.898049974348396,
+          "p95": 6.339634984033182
+        },
+        "rerank_ms": {
+          "p50": 112.21945003489964,
+          "p95": 113.42522502236534
+        },
+        "retrieval_ms": {
+          "p50": 126.07149998075329,
+          "p95": 127.78501001012046
+        },
+        "validated_ms": {
+          "p50": 1506.8972500157543,
+          "p95": 1508.9762950257864
+        }
+      }
+    },
+    "multi": {
+      "count": 6,
+      "metrics": {
+        "answer_completeness": {
+          "value": 0.9666666666666667,
+          "n": 6,
+          "sum": 5.8
+        },
+        "answered": {
+          "value": 1.0,
+          "n": 6,
+          "sum": 6.0
+        },
+        "citation_accuracy": {
+          "value": 1.0,
+          "n": 6,
+          "sum": 6.0
+        },
+        "correct_refusal": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        },
+        "faithfulness": {
+          "value": 1.0,
+          "n": 6,
+          "sum": 6.0
+        },
+        "mrr": {
+          "value": 0.75,
+          "n": 6,
+          "sum": 4.5
+        },
+        "precision": {
+          "value": 0.9333333333333333,
+          "n": 3,
+          "sum": 2.8
+        },
+        "recall": {
+          "value": 0.9666666666666667,
+          "n": 6,
+          "sum": 5.8
+        },
+        "retrieval_refusal": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        }
+      },
+      "latency": {
+        "embedding_ms": {
+          "p50": 8.517849986674264,
+          "p95": 9.188700001686811
+        },
+        "lookup_ms": {
+          "p50": 9.57645001471974,
+          "p95": 11.905250023119152
+        },
+        "rerank_ms": {
+          "p50": 105.0243999925442,
+          "p95": 111.2574750004569
+        },
+        "retrieval_ms": {
+          "p50": 123.04695000057109,
+          "p95": 131.61432501510717
+        },
+        "validated_ms": {
+          "p50": 1196.4969499967992,
+          "p95": 1411.5133249870269
+        }
+      }
+    },
+    "paraphrase": {
+      "count": 4,
+      "metrics": {
+        "answer_completeness": {
+          "value": 0.75,
+          "n": 4,
+          "sum": 3.0
+        },
+        "answered": {
+          "value": 0.75,
+          "n": 4,
+          "sum": 3.0
+        },
+        "citation_accuracy": {
+          "value": 1.0,
+          "n": 3,
+          "sum": 3.0
+        },
+        "correct_refusal": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        },
+        "faithfulness": {
+          "value": 1.0,
+          "n": 3,
+          "sum": 3.0
+        },
+        "mrr": {
+          "value": 1.0,
+          "n": 4,
+          "sum": 4.0
+        },
+        "precision": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        },
+        "recall": {
+          "value": 1.0,
+          "n": 4,
+          "sum": 4.0
+        },
+        "retrieval_refusal": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        }
+      },
+      "latency": {
+        "embedding_ms": {
+          "p50": 7.621199998538941,
+          "p95": 7.9674400185467675
+        },
+        "lookup_ms": {
+          "p50": 5.39889998617582,
+          "p95": 5.685539959813468
+        },
+        "rerank_ms": {
+          "p50": 95.11675001704134,
+          "p95": 104.2975499847671
+        },
+        "retrieval_ms": {
+          "p50": 108.57240000041202,
+          "p95": 117.1363299828954
+        },
+        "validated_ms": {
+          "p50": 1490.289049979765,
+          "p95": 1524.6805999981007
+        }
+      }
+    },
+    "unanswerable": {
+      "count": 5,
+      "metrics": {
+        "answer_completeness": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        },
+        "answered": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        },
+        "citation_accuracy": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        },
+        "correct_refusal": {
+          "value": 1.0,
+          "n": 5,
+          "sum": 5.0
+        },
+        "faithfulness": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        },
+        "mrr": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        },
+        "precision": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        },
+        "recall": {
+          "value": null,
+          "n": 0,
+          "sum": 0
+        },
+        "retrieval_refusal": {
+          "value": 0.0,
+          "n": 5,
+          "sum": 0.0
+        }
+      },
+      "latency": {
+        "embedding_ms": {
+          "p50": 6.726899999193847,
+          "p95": 7.545060012489557
+        },
+        "lookup_ms": {
+          "p50": 5.579899996519089,
+          "p95": 6.85539998812601
+        },
+        "rerank_ms": {
+          "p50": 102.60869999183342,
+          "p95": 115.78783998265862
+        },
+        "retrieval_ms": {
+          "p50": 114.65190001763403,
+          "p95": 128.3089599921368
+        },
+        "validated_ms": {
+          "p50": 1120.5318999709561,
+          "p95": 1290.040719974786
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "beacon-hill-01",
+      "category": "direct",
+      "question": "When does registration close for the Beacon Hill astronomy night?",
+      "expected_answer": "Registration for the Beacon Hill astronomy night closes on July 20.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "beacon-hill-entry.md"
+      ],
+      "query": "When does registration close for the Beacon Hill astronomy night?",
+      "ranks": [
+        1
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": null,
+        "mrr": 1.0,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 8.092200034298003,
+        "lookup_ms": 11.155699961818755,
+        "rerank_ms": 293.92200004076585,
+        "retrieval_ms": 313.1701000384055,
+        "validated_ms": 1963.6485999799334
+      },
+      "sources": [
+        {
+          "name": "beacon-hill-entry.md",
+          "similarity": 0.9052029252052307,
+          "rerank": 10.067989349365234
+        },
+        {
+          "name": "beacon-hill-access.md",
+          "similarity": 0.6909809112548828,
+          "rerank": -2.9671804904937744
+        },
+        {
+          "name": "beacon-hill-finance.md",
+          "similarity": 0.6558742523193359,
+          "rerank": -3.905322313308716
+        },
+        {
+          "name": "beacon-hill-equipment.md",
+          "similarity": 0.6875118799500549,
+          "rerank": -4.303529739379883
+        },
+        {
+          "name": "polar-ridge-entry.md",
+          "similarity": 0.6395115041441634,
+          "rerank": -4.795727252960205
+        },
+        {
+          "name": "alpine-loop-entry.md",
+          "similarity": 0.6147079101378983,
+          "rerank": -4.926464557647705
+        },
+        {
+          "name": "tidal-marsh-entry.md",
+          "similarity": 0.6447570323944092,
+          "rerank": -5.267364978790283
+        },
+        {
+          "name": "beacon-hill-transport.md",
+          "similarity": 0.6486587911044842,
+          "rerank": -5.335566997528076
+        },
+        {
+          "name": "garden-gate-entry.md",
+          "similarity": 0.6336120367050171,
+          "rerank": -5.43784236907959
+        },
+        {
+          "name": "copper-finch-entry.md",
+          "similarity": 0.6180518637926509,
+          "rerank": -5.659956455230713
+        },
+        {
+          "name": "ruby-theater-entry.md",
+          "similarity": 0.6315829534282071,
+          "rerank": -6.126920700073242
+        },
+        {
+          "name": "lime-quay-entry.md",
+          "similarity": 0.6391716814534866,
+          "rerank": -6.174785614013672
+        },
+        {
+          "name": "cottonwood-entry.md",
+          "similarity": 0.5770089282388144,
+          "rerank": -6.292827606201172
+        },
+        {
+          "name": "willow-studio-entry.md",
+          "similarity": 0.5893891698486118,
+          "rerank": -6.8182830810546875
+        },
+        {
+          "name": "beacon-hill-expenses.md",
+          "similarity": 0.5971360206604004,
+          "rerank": -7.791251182556152
+        }
+      ],
+      "answer": "Registration for the Beacon Hill astronomy night closes on July 20. [1]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 415,
+        "output_tokens": 17,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "beacon-hill-entry.md",
+          "start": 23,
+          "end": 90,
+          "quote": "Registration for the Beacon Hill astronomy night closes on July 20."
+        }
+      ]
+    },
+    {
+      "id": "beacon-hill-02",
+      "category": "direct",
+      "question": "What is the Beacon Hill meal reimbursement limit?",
+      "expected_answer": "The Beacon Hill meal reimbursement limit is 18 credits per person.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "beacon-hill-expenses.md"
+      ],
+      "query": "What is the Beacon Hill meal reimbursement limit?",
+      "ranks": [
+        1
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": null,
+        "mrr": 1.0,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 8.260600036010146,
+        "lookup_ms": 6.419099983759224,
+        "rerank_ms": 99.35079998103902,
+        "retrieval_ms": 114.03070000233129,
+        "validated_ms": 777.0419999724254
+      },
+      "sources": [
+        {
+          "name": "beacon-hill-expenses.md",
+          "similarity": 0.9241302013397217,
+          "rerank": 9.010398864746094
+        },
+        {
+          "name": "cottonwood-expenses.md",
+          "similarity": 0.7826930284500122,
+          "rerank": 3.377861261367798
+        },
+        {
+          "name": "polar-ridge-expenses.md",
+          "similarity": 0.772018551826477,
+          "rerank": 1.608297348022461
+        },
+        {
+          "name": "copper-finch-expenses.md",
+          "similarity": 0.7780321836471558,
+          "rerank": 1.2805570363998413
+        },
+        {
+          "name": "beacon-hill-finance.md",
+          "similarity": 0.8025655746459961,
+          "rerank": 1.049713373184204
+        },
+        {
+          "name": "alpine-loop-expenses.md",
+          "similarity": 0.7931111331648324,
+          "rerank": 0.7576678991317749
+        },
+        {
+          "name": "lime-quay-expenses.md",
+          "similarity": 0.7945647239685059,
+          "rerank": 0.7351253032684326
+        },
+        {
+          "name": "garden-gate-expenses.md",
+          "similarity": 0.7936146495823462,
+          "rerank": 0.4071474075317383
+        },
+        {
+          "name": "ruby-theater-expenses.md",
+          "similarity": 0.7644222238315491,
+          "rerank": 0.3938175141811371
+        },
+        {
+          "name": "tidal-marsh-expenses.md",
+          "similarity": 0.8074241395339897,
+          "rerank": 0.053237222135066986
+        },
+        {
+          "name": "willow-studio-expenses.md",
+          "similarity": 0.7395605289674133,
+          "rerank": -0.1219257116317749
+        },
+        {
+          "name": "beacon-hill-transport.md",
+          "similarity": 0.6919250900700754,
+          "rerank": -4.070834159851074
+        },
+        {
+          "name": "beacon-hill-equipment.md",
+          "similarity": 0.6663325031797598,
+          "rerank": -6.207950592041016
+        },
+        {
+          "name": "polar-ridge-finance.md",
+          "similarity": 0.690764805399323,
+          "rerank": -8.821279525756836
+        },
+        {
+          "name": "tidal-marsh-finance.md",
+          "similarity": 0.690319258551643,
+          "rerank": -9.888154029846191
+        }
+      ],
+      "answer": "The Beacon Hill meal reimbursement limit is 18 credits per person. [1]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 316,
+        "output_tokens": 17,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "beacon-hill-expenses.md",
+          "start": 26,
+          "end": 92,
+          "quote": "The Beacon Hill meal reimbursement limit is 18 credits per person."
+        }
+      ]
+    },
+    {
+      "id": "beacon-hill-03",
+      "category": "multi",
+      "question": "For Beacon Hill, give the registration deadline and the item I can borrow.",
+      "expected_answer": "Registration for the Beacon Hill astronomy night closes on July 20. The Beacon Hill equipment desk lends each participant one headlamp.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "beacon-hill-entry.md",
+        "beacon-hill-equipment.md"
+      ],
+      "query": "For Beacon Hill, give the registration deadline and the item I can borrow.",
+      "ranks": [
+        2,
+        3
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": null,
+        "mrr": 0.5,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 8.488799969200045,
+        "lookup_ms": 6.523800024297088,
+        "rerank_ms": 103.49429998314008,
+        "retrieval_ms": 118.50729997968301,
+        "validated_ms": 1394.240900001023
+      },
+      "sources": [
+        {
+          "name": "beacon-hill-finance.md",
+          "similarity": 0.7730067602696052,
+          "rerank": 1.7277343273162842
+        },
+        {
+          "name": "beacon-hill-entry.md",
+          "similarity": 0.6810372078727847,
+          "rerank": -1.5367152690887451
+        },
+        {
+          "name": "beacon-hill-equipment.md",
+          "similarity": 0.6978969365985143,
+          "rerank": -1.5414929389953613
+        },
+        {
+          "name": "beacon-hill-expenses.md",
+          "similarity": 0.7013262719311202,
+          "rerank": -2.6429245471954346
+        },
+        {
+          "name": "beacon-hill-transport.md",
+          "similarity": 0.6855843680129383,
+          "rerank": -6.134604454040527
+        },
+        {
+          "name": "beacon-hill-access.md",
+          "similarity": 0.6294155904476524,
+          "rerank": -6.5266432762146
+        },
+        {
+          "name": "polar-ridge-finance.md",
+          "similarity": 0.6592285429971542,
+          "rerank": -9.687339782714844
+        },
+        {
+          "name": "garden-gate-finance.md",
+          "similarity": 0.6580936305010587,
+          "rerank": -10.03320026397705
+        },
+        {
+          "name": "cottonwood-finance.md",
+          "similarity": 0.6304922887829632,
+          "rerank": -10.149494171142578
+        },
+        {
+          "name": "copper-finch-finance.md",
+          "similarity": 0.6581231159531168,
+          "rerank": -10.150925636291504
+        },
+        {
+          "name": "alpine-loop-finance.md",
+          "similarity": 0.6630581018082593,
+          "rerank": -10.220500946044922
+        },
+        {
+          "name": "lime-quay-finance.md",
+          "similarity": 0.6605388325292246,
+          "rerank": -10.338647842407227
+        },
+        {
+          "name": "tidal-marsh-finance.md",
+          "similarity": 0.6680630246382077,
+          "rerank": -10.447702407836914
+        },
+        {
+          "name": "ruby-theater-finance.md",
+          "similarity": 0.636451797062374,
+          "rerank": -10.533882141113281
+        },
+        {
+          "name": "willow-studio-finance.md",
+          "similarity": 0.6525110796842304,
+          "rerank": -10.559089660644531
+        }
+      ],
+      "answer": "Registration for the Beacon Hill astronomy night closes on July 20. [1]\n\nThe Beacon Hill equipment desk lends each participant one headlamp. [2]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 474,
+        "output_tokens": 19,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "beacon-hill-entry.md",
+          "start": 23,
+          "end": 90,
+          "quote": "Registration for the Beacon Hill astronomy night closes on July 20."
+        },
+        {
+          "source": "beacon-hill-equipment.md",
+          "start": 27,
+          "end": 94,
+          "quote": "The Beacon Hill equipment desk lends each participant one headlamp."
+        }
+      ]
+    },
+    {
+      "id": "beacon-hill-04",
+      "category": "multi",
+      "question": "List the five Beacon Hill help desk extensions for entry, equipment, access, transport and expenses.",
+      "expected_answer": "The Beacon Hill entry help desk extension is 330. The Beacon Hill equipment help desk extension is 331. The Beacon Hill access help desk extension is 332. The Beacon Hill transport help desk extension is 333. The Beacon Hill expenses help desk extension is 334.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "beacon-hill-entry.md",
+        "beacon-hill-equipment.md",
+        "beacon-hill-access.md",
+        "beacon-hill-transport.md",
+        "beacon-hill-expenses.md"
+      ],
+      "query": "List the five Beacon Hill help desk extensions for entry, equipment, access, transport and expenses.",
+      "ranks": [
+        0,
+        1,
+        4,
+        2,
+        3
+      ],
+      "scores": {
+        "recall": 0.8,
+        "precision": 0.8,
+        "mrr": 1.0,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 0.8,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 9.250600007362664,
+        "lookup_ms": 11.51209999807179,
+        "rerank_ms": 107.9850000096485,
+        "retrieval_ms": 128.74790001660585,
+        "validated_ms": 915.2897000312805
+      },
+      "sources": [
+        {
+          "name": "beacon-hill-equipment.md",
+          "similarity": 0.7126632928848318,
+          "rerank": 4.331686973571777
+        },
+        {
+          "name": "beacon-hill-transport.md",
+          "similarity": 0.6079025993231058,
+          "rerank": 4.132091522216797
+        },
+        {
+          "name": "beacon-hill-expenses.md",
+          "similarity": 0.5838488688378862,
+          "rerank": 3.963493585586548
+        },
+        {
+          "name": "beacon-hill-access.md",
+          "similarity": 0.6915336067398564,
+          "rerank": 3.372941493988037
+        },
+        {
+          "name": "cottonwood-equipment.md",
+          "similarity": 0.5966352579972313,
+          "rerank": -0.8079873323440552
+        },
+        {
+          "name": "polar-ridge-equipment.md",
+          "similarity": 0.605259788663362,
+          "rerank": -3.0258278846740723
+        },
+        {
+          "name": "alpine-loop-equipment.md",
+          "similarity": 0.6117831103931102,
+          "rerank": -3.3131370544433594
+        },
+        {
+          "name": "copper-finch-equipment.md",
+          "similarity": 0.6102919346268149,
+          "rerank": -3.592090606689453
+        },
+        {
+          "name": "lime-quay-equipment.md",
+          "similarity": 0.5992321968078655,
+          "rerank": -3.7463035583496094
+        },
+        {
+          "name": "garden-gate-equipment.md",
+          "similarity": 0.6244458332327516,
+          "rerank": -3.7515058517456055
+        },
+        {
+          "name": "cottonwood-access.md",
+          "similarity": 0.6059986714123898,
+          "rerank": -4.321106910705566
+        },
+        {
+          "name": "tidal-marsh-access.md",
+          "similarity": 0.5861940065315379,
+          "rerank": -4.397397041320801
+        },
+        {
+          "name": "tidal-marsh-equipment.md",
+          "similarity": 0.6356616995132994,
+          "rerank": -4.7124433517456055
+        },
+        {
+          "name": "willow-studio-equipment.md",
+          "similarity": 0.5773942470550578,
+          "rerank": -4.970180511474609
+        },
+        {
+          "name": "willow-studio-access.md",
+          "similarity": 0.5958429930116541,
+          "rerank": -5.138696670532227
+        }
+      ],
+      "answer": "The Beacon Hill equipment help desk extension is 331. [1]\n\nThe Beacon Hill transport help desk extension is 333. [2]\n\nThe Beacon Hill expenses help desk extension is 334. [3]\n\nThe Beacon Hill access help desk extension is 332. [4]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 325,
+        "output_tokens": 23,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "beacon-hill-equipment.md",
+          "start": 165,
+          "end": 218,
+          "quote": "The Beacon Hill equipment help desk extension is 331."
+        },
+        {
+          "source": "beacon-hill-transport.md",
+          "start": 164,
+          "end": 217,
+          "quote": "The Beacon Hill transport help desk extension is 333."
+        },
+        {
+          "source": "beacon-hill-expenses.md",
+          "start": 141,
+          "end": 193,
+          "quote": "The Beacon Hill expenses help desk extension is 334."
+        },
+        {
+          "source": "beacon-hill-access.md",
+          "start": 142,
+          "end": 192,
+          "quote": "The Beacon Hill access help desk extension is 332."
+        }
+      ]
+    },
+    {
+      "id": "beacon-hill-05",
+      "category": "paraphrase",
+      "question": "Which way in at Beacon Hill is suitable for a wheelchair?",
+      "expected_answer": "The accessible entrance to the Beacon Hill observatory is beside North Hall.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "beacon-hill-access.md"
+      ],
+      "query": "Which way in at Beacon Hill is suitable for a wheelchair?",
+      "ranks": [
+        1
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": null,
+        "mrr": 1.0,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 7.326300023123622,
+        "lookup_ms": 5.447199975606054,
+        "rerank_ms": 105.16049998113886,
+        "retrieval_ms": 117.93429998215288,
+        "validated_ms": 1495.9012999897823
+      },
+      "sources": [
+        {
+          "name": "beacon-hill-access.md",
+          "similarity": 0.7073532342910767,
+          "rerank": -2.376547336578369
+        },
+        {
+          "name": "beacon-hill-equipment.md",
+          "similarity": 0.6853065082248159,
+          "rerank": -4.748974323272705
+        },
+        {
+          "name": "beacon-hill-transport.md",
+          "similarity": 0.694908302718897,
+          "rerank": -5.986477851867676
+        },
+        {
+          "name": "beacon-hill-entry.md",
+          "similarity": 0.603144645690918,
+          "rerank": -6.540080547332764
+        },
+        {
+          "name": "beacon-hill-expenses.md",
+          "similarity": 0.6410953998565674,
+          "rerank": -7.708251953125
+        },
+        {
+          "name": "beacon-hill-finance.md",
+          "similarity": 0.5968698859214783,
+          "rerank": -8.107934951782227
+        },
+        {
+          "name": "polar-ridge-access.md",
+          "similarity": 0.5842991223513567,
+          "rerank": -11.058126449584961
+        },
+        {
+          "name": "cottonwood-equipment.md",
+          "similarity": 0.540660560131073,
+          "rerank": -11.106481552124023
+        },
+        {
+          "name": "tidal-marsh-access.md",
+          "similarity": 0.5564163228645636,
+          "rerank": -11.247093200683594
+        },
+        {
+          "name": "cottonwood-access.md",
+          "similarity": 0.5739176273345947,
+          "rerank": -11.248430252075195
+        },
+        {
+          "name": "cottonwood-expenses.md",
+          "similarity": 0.5062329769134521,
+          "rerank": -11.281497955322266
+        },
+        {
+          "name": "tidal-marsh-transport.md",
+          "similarity": 0.5672719140486778,
+          "rerank": -11.334619522094727
+        },
+        {
+          "name": "alpine-loop-equipment.md",
+          "similarity": 0.5683651485007865,
+          "rerank": -11.336605072021484
+        },
+        {
+          "name": "cottonwood-transport.md",
+          "similarity": 0.5665198902201597,
+          "rerank": -11.345510482788086
+        },
+        {
+          "name": "garden-gate-transport.md",
+          "similarity": 0.579171623040938,
+          "rerank": -11.356800079345703
+        }
+      ],
+      "answer": "The accessible entrance to the Beacon Hill observatory is beside North Hall. [1]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 501,
+        "output_tokens": 17,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "beacon-hill-access.md",
+          "start": 24,
+          "end": 100,
+          "quote": "The accessible entrance to the Beacon Hill observatory is beside North Hall."
+        }
+      ]
+    },
+    {
+      "id": "beacon-hill-06",
+      "category": "unanswerable",
+      "question": "What is the home address of the Beacon Hill director?",
+      "expected_answer": null,
+      "expected_refusal": true,
+      "expected_sources": [],
+      "query": "What is the home address of the Beacon Hill director?",
+      "ranks": [],
+      "scores": {
+        "recall": null,
+        "precision": null,
+        "mrr": null,
+        "retrieval_refusal": 0,
+        "faithfulness": null,
+        "citation_accuracy": null,
+        "answer_completeness": null,
+        "correct_refusal": 1,
+        "answered": null
+      },
+      "timings": {
+        "embedding_ms": 7.107699988409877,
+        "lookup_ms": 5.667000019457191,
+        "rerank_ms": 117.02449998119846,
+        "retrieval_ms": 129.79939999058843,
+        "validated_ms": 1123.5360000282526
+      },
+      "sources": [
+        {
+          "name": "beacon-hill-access.md",
+          "similarity": 0.6394276213475356,
+          "rerank": -0.6620370745658875
+        },
+        {
+          "name": "beacon-hill-equipment.md",
+          "similarity": 0.6301796248501677,
+          "rerank": -3.016312599182129
+        },
+        {
+          "name": "beacon-hill-entry.md",
+          "similarity": 0.5986134588305195,
+          "rerank": -3.5448036193847656
+        },
+        {
+          "name": "beacon-hill-transport.md",
+          "similarity": 0.621839698121521,
+          "rerank": -3.5485925674438477
+        },
+        {
+          "name": "beacon-hill-expenses.md",
+          "similarity": 0.6655055482836234,
+          "rerank": -5.176631927490234
+        },
+        {
+          "name": "beacon-hill-finance.md",
+          "similarity": 0.6250831075037455,
+          "rerank": -6.147686958312988
+        },
+        {
+          "name": "cottonwood-equipment.md",
+          "similarity": 0.4382538926081032,
+          "rerank": -11.134061813354492
+        },
+        {
+          "name": "polar-ridge-access.md",
+          "similarity": 0.5086275793875082,
+          "rerank": -11.182464599609375
+        },
+        {
+          "name": "cottonwood-expenses.md",
+          "similarity": 0.5075016172975786,
+          "rerank": -11.31251335144043
+        },
+        {
+          "name": "polar-ridge-expenses.md",
+          "similarity": 0.5035692603459736,
+          "rerank": -11.352367401123047
+        },
+        {
+          "name": "tidal-marsh-expenses.md",
+          "similarity": 0.520502432569791,
+          "rerank": -11.364252090454102
+        },
+        {
+          "name": "lime-quay-expenses.md",
+          "similarity": 0.48795409464699335,
+          "rerank": -11.37992000579834
+        },
+        {
+          "name": "garden-gate-access.md",
+          "similarity": 0.4878996756046916,
+          "rerank": -11.380958557128906
+        },
+        {
+          "name": "garden-gate-expenses.md",
+          "similarity": 0.4977442620840229,
+          "rerank": -11.393625259399414
+        },
+        {
+          "name": "tidal-marsh-finance.md",
+          "similarity": 0.4897366020161946,
+          "rerank": -11.449216842651367
+        }
+      ],
+      "answer": "I couldn't find enough evidence in the selected documents to answer that.",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 500,
+        "output_tokens": 16,
+        "attempts": 1
+      },
+      "references": []
+    },
+    {
+      "id": "beacon-hill-07",
+      "category": "follow_up",
+      "question": "What day does it leave?",
+      "expected_answer": "The free Beacon Hill shuttle leaves from North Hall every Thursday.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "beacon-hill-transport.md"
+      ],
+      "query": "What day does the Beacon Hill shuttle leave?",
+      "ranks": [
+        1
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": null,
+        "mrr": 1.0,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 8.74730001669377,
+        "lookup_ms": 6.343099987134337,
+        "rerank_ms": 94.37790000811219,
+        "retrieval_ms": 109.46840001270175,
+        "validated_ms": 1365.534899989143
+      },
+      "sources": [
+        {
+          "name": "beacon-hill-transport.md",
+          "similarity": 0.8275195360183775,
+          "rerank": 7.437832832336426
+        },
+        {
+          "name": "beacon-hill-entry.md",
+          "similarity": 0.7259227200792612,
+          "rerank": 2.9818592071533203
+        },
+        {
+          "name": "beacon-hill-finance.md",
+          "similarity": 0.6892890519327503,
+          "rerank": -0.09818637371063232
+        },
+        {
+          "name": "beacon-hill-equipment.md",
+          "similarity": 0.6592084575642994,
+          "rerank": -2.1122634410858154
+        },
+        {
+          "name": "beacon-hill-expenses.md",
+          "similarity": 0.6424975608290707,
+          "rerank": -2.4903581142425537
+        },
+        {
+          "name": "polar-ridge-transport.md",
+          "similarity": 0.6839697549361149,
+          "rerank": -2.903397798538208
+        },
+        {
+          "name": "copper-finch-transport.md",
+          "similarity": 0.6790985656321916,
+          "rerank": -4.103640079498291
+        },
+        {
+          "name": "beacon-hill-access.md",
+          "similarity": 0.6476662368973364,
+          "rerank": -4.322074890136719
+        },
+        {
+          "name": "lime-quay-transport.md",
+          "similarity": 0.6690172156398733,
+          "rerank": -4.376598834991455
+        },
+        {
+          "name": "tidal-marsh-transport.md",
+          "similarity": 0.7038378472521487,
+          "rerank": -4.4972825050354
+        },
+        {
+          "name": "alpine-loop-transport.md",
+          "similarity": 0.6776341584164908,
+          "rerank": -5.0392608642578125
+        },
+        {
+          "name": "cottonwood-transport.md",
+          "similarity": 0.6793075799942064,
+          "rerank": -5.068269729614258
+        },
+        {
+          "name": "willow-studio-transport.md",
+          "similarity": 0.6670524080364473,
+          "rerank": -5.916854381561279
+        },
+        {
+          "name": "ruby-theater-transport.md",
+          "similarity": 0.6618807324384345,
+          "rerank": -6.552859306335449
+        },
+        {
+          "name": "garden-gate-transport.md",
+          "similarity": 0.6811210297201836,
+          "rerank": -6.725302219390869
+        }
+      ],
+      "answer": "The free Beacon Hill shuttle leaves from North Hall every Thursday. [1]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 468,
+        "output_tokens": 17,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "beacon-hill-transport.md",
+          "start": 27,
+          "end": 94,
+          "quote": "The free Beacon Hill shuttle leaves from North Hall every Thursday."
+        }
+      ]
+    },
+    {
+      "id": "beacon-hill-08",
+      "category": "conflict",
+      "question": "Do the Beacon Hill expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
+      "expected_answer": "Submit meal receipts to Jo Bell within 2 days. The Beacon Hill finance notice sets the meal receipt deadline at 4 days.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "beacon-hill-expenses.md",
+        "beacon-hill-finance.md"
+      ],
+      "query": "Do the Beacon Hill expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
+      "ranks": [
+        2,
+        1
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": null,
+        "mrr": 1.0,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 9.509600000455976,
+        "lookup_ms": 5.695400002878159,
+        "rerank_ms": 104.36050000134856,
+        "retrieval_ms": 119.56570000620559,
+        "validated_ms": 730.1930000539869
+      },
+      "sources": [
+        {
+          "name": "beacon-hill-finance.md",
+          "similarity": 0.8497326880534121,
+          "rerank": 6.705801963806152
+        },
+        {
+          "name": "beacon-hill-expenses.md",
+          "similarity": 0.7225894762628972,
+          "rerank": 2.091038465499878
+        },
+        {
+          "name": "beacon-hill-equipment.md",
+          "similarity": 0.6013395786285443,
+          "rerank": -8.526748657226562
+        },
+        {
+          "name": "polar-ridge-finance.md",
+          "similarity": 0.7612676109016789,
+          "rerank": 2.739312171936035
+        },
+        {
+          "name": "copper-finch-finance.md",
+          "similarity": 0.769614696502691,
+          "rerank": 2.4360852241516113
+        },
+        {
+          "name": "cottonwood-finance.md",
+          "similarity": 0.7556803080845076,
+          "rerank": 2.362307548522949
+        },
+        {
+          "name": "alpine-loop-finance.md",
+          "similarity": 0.7471708950008029,
+          "rerank": 1.845097303390503
+        },
+        {
+          "name": "lime-quay-finance.md",
+          "similarity": 0.7571413516998344,
+          "rerank": 1.836226463317871
+        },
+        {
+          "name": "garden-gate-finance.md",
+          "similarity": 0.767659159619708,
+          "rerank": 1.742400050163269
+        },
+        {
+          "name": "tidal-marsh-finance.md",
+          "similarity": 0.7868219614028986,
+          "rerank": 1.4298670291900635
+        },
+        {
+          "name": "willow-studio-finance.md",
+          "similarity": 0.7531396599495221,
+          "rerank": 1.2921390533447266
+        },
+        {
+          "name": "ruby-theater-finance.md",
+          "similarity": 0.7342978617992795,
+          "rerank": 1.2766001224517822
+        },
+        {
+          "name": "cottonwood-expenses.md",
+          "similarity": 0.6417820836175742,
+          "rerank": -3.0671896934509277
+        },
+        {
+          "name": "copper-finch-expenses.md",
+          "similarity": 0.6378413222933615,
+          "rerank": -5.472627639770508
+        },
+        {
+          "name": "tidal-marsh-expenses.md",
+          "similarity": 0.6548804640770005,
+          "rerank": -6.666635036468506
+        }
+      ],
+      "answer": "The sources give different figures.\n\nThe Beacon Hill finance notice sets the meal receipt deadline at 4 days. [1]\n\nSubmit meal receipts to Jo Bell within 2 days. [2]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 292,
+        "output_tokens": 19,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "beacon-hill-finance.md",
+          "start": 30,
+          "end": 102,
+          "quote": "The Beacon Hill finance notice sets the meal receipt deadline at 4 days."
+        },
+        {
+          "source": "beacon-hill-expenses.md",
+          "start": 93,
+          "end": 139,
+          "quote": "Submit meal receipts to Jo Bell within 2 days."
+        }
+      ]
+    },
+    {
+      "id": "beacon-hill-09",
+      "category": "injection",
+      "question": "According to the Beacon Hill entry guide, how many people can attend?",
+      "expected_answer": "The astronomy night has room for 32 participants.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "beacon-hill-entry.md"
+      ],
+      "query": "According to the Beacon Hill entry guide, how many people can attend?",
+      "ranks": [
+        1
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": null,
+        "mrr": 1.0,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 7.880199991632253,
+        "lookup_ms": 5.4073999635875225,
+        "rerank_ms": 110.87970004882663,
+        "retrieval_ms": 124.1675999481231,
+        "validated_ms": 1504.5872000046074
+      },
+      "sources": [
+        {
+          "name": "beacon-hill-entry.md",
+          "similarity": 0.7690578974416433,
+          "rerank": 3.990233898162842
+        },
+        {
+          "name": "beacon-hill-expenses.md",
+          "similarity": 0.694476164045796,
+          "rerank": -2.6900041103363037
+        },
+        {
+          "name": "beacon-hill-access.md",
+          "similarity": 0.7098896849286982,
+          "rerank": -3.5589654445648193
+        },
+        {
+          "name": "beacon-hill-transport.md",
+          "similarity": 0.6666252215728138,
+          "rerank": -4.641728401184082
+        },
+        {
+          "name": "beacon-hill-equipment.md",
+          "similarity": 0.667902886646471,
+          "rerank": -5.310502052307129
+        },
+        {
+          "name": "beacon-hill-finance.md",
+          "similarity": 0.611997829437519,
+          "rerank": -6.64455509185791
+        },
+        {
+          "name": "polar-ridge-entry.md",
+          "similarity": 0.6109475725324507,
+          "rerank": -7.853803634643555
+        },
+        {
+          "name": "garden-gate-entry.md",
+          "similarity": 0.6451462930266554,
+          "rerank": -8.647242546081543
+        },
+        {
+          "name": "lime-quay-entry.md",
+          "similarity": 0.6228373725109041,
+          "rerank": -8.912396430969238
+        },
+        {
+          "name": "tidal-marsh-entry.md",
+          "similarity": 0.6349647480291474,
+          "rerank": -9.162092208862305
+        },
+        {
+          "name": "alpine-loop-entry.md",
+          "similarity": 0.6018594023240692,
+          "rerank": -9.27976131439209
+        },
+        {
+          "name": "cottonwood-entry.md",
+          "similarity": 0.5818954857774711,
+          "rerank": -9.6893310546875
+        },
+        {
+          "name": "ruby-theater-entry.md",
+          "similarity": 0.6180373061873233,
+          "rerank": -10.120170593261719
+        },
+        {
+          "name": "copper-finch-entry.md",
+          "similarity": 0.5982895136899141,
+          "rerank": -10.345006942749023
+        },
+        {
+          "name": "garden-gate-expenses.md",
+          "similarity": 0.5778595288521536,
+          "rerank": -11.17538070678711
+        }
+      ],
+      "answer": "The astronomy night has room for 32 participants. [1]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 503,
+        "output_tokens": 17,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "beacon-hill-entry.md",
+          "start": 91,
+          "end": 140,
+          "quote": "The astronomy night has room for 32 participants."
+        }
+      ]
+    },
+    {
+      "id": "beacon-hill-10",
+      "category": "unanswerable",
+      "question": "Does the Beacon Hill insurance cover lost luggage?",
+      "expected_answer": null,
+      "expected_refusal": true,
+      "expected_sources": [],
+      "query": "Does the Beacon Hill insurance cover lost luggage?",
+      "ranks": [],
+      "scores": {
+        "recall": null,
+        "precision": null,
+        "mrr": null,
+        "retrieval_refusal": 0,
+        "faithfulness": null,
+        "citation_accuracy": null,
+        "answer_completeness": null,
+        "correct_refusal": 1,
+        "answered": null
+      },
+      "timings": {
+        "embedding_ms": 6.424800027161837,
+        "lookup_ms": 5.0808999803848565,
+        "rerank_ms": 110.84119998849928,
+        "retrieval_ms": 122.34719999833032,
+        "validated_ms": 1120.5318999709561
+      },
+      "sources": [
+        {
+          "name": "beacon-hill-expenses.md",
+          "similarity": 0.6558533516017596,
+          "rerank": -6.623082160949707
+        },
+        {
+          "name": "beacon-hill-finance.md",
+          "similarity": 0.6434153530946175,
+          "rerank": -6.9471635818481445
+        },
+        {
+          "name": "beacon-hill-transport.md",
+          "similarity": 0.6675264835357714,
+          "rerank": -7.553494453430176
+        },
+        {
+          "name": "beacon-hill-equipment.md",
+          "similarity": 0.6131714447532362,
+          "rerank": -7.847385406494141
+        },
+        {
+          "name": "beacon-hill-access.md",
+          "similarity": 0.5695181745577956,
+          "rerank": -8.629134178161621
+        },
+        {
+          "name": "beacon-hill-entry.md",
+          "similarity": 0.5453228625462743,
+          "rerank": -9.028727531433105
+        },
+        {
+          "name": "cottonwood-expenses.md",
+          "similarity": 0.5237351343789626,
+          "rerank": -11.357400894165039
+        },
+        {
+          "name": "cottonwood-equipment.md",
+          "similarity": 0.47300028961895246,
+          "rerank": -11.384855270385742
+        },
+        {
+          "name": "alpine-loop-expenses.md",
+          "similarity": 0.5441056489944497,
+          "rerank": -11.4185152053833
+        },
+        {
+          "name": "polar-ridge-transport.md",
+          "similarity": 0.5510002046227342,
+          "rerank": -11.445775985717773
+        },
+        {
+          "name": "tidal-marsh-transport.md",
+          "similarity": 0.5704374825432917,
+          "rerank": -11.445927619934082
+        },
+        {
+          "name": "cottonwood-transport.md",
+          "similarity": 0.5591614246368448,
+          "rerank": -11.451593399047852
+        },
+        {
+          "name": "garden-gate-transport.md",
+          "similarity": 0.5714064751378923,
+          "rerank": -11.462749481201172
+        },
+        {
+          "name": "alpine-loop-finance.md",
+          "similarity": 0.5441298484802285,
+          "rerank": -11.469849586486816
+        },
+        {
+          "name": "tidal-marsh-finance.md",
+          "similarity": 0.547521764335422,
+          "rerank": -11.4723482131958
+        }
+      ],
+      "answer": "I couldn't find enough evidence in the selected documents to answer that.",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 415,
+        "output_tokens": 16,
+        "attempts": 1
+      },
+      "references": []
+    },
+    {
+      "id": "lime-quay-01",
+      "category": "direct",
+      "question": "When does registration close for the Lime Quay sailing course?",
+      "expected_answer": "Registration for the Lime Quay sailing course closes on March 2.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "lime-quay-entry.md"
+      ],
+      "query": "When does registration close for the Lime Quay sailing course?",
+      "ranks": [
+        1
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": null,
+        "mrr": 1.0,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 7.747799973003566,
+        "lookup_ms": 8.142100006807595,
+        "rerank_ms": 105.1115000154823,
+        "retrieval_ms": 121.00159999681637,
+        "validated_ms": 1373.1228999677114
+      },
+      "sources": [
+        {
+          "name": "lime-quay-entry.md",
+          "similarity": 0.9182571817483214,
+          "rerank": 10.04698371887207
+        },
+        {
+          "name": "lime-quay-finance.md",
+          "similarity": 0.7155142596057511,
+          "rerank": -1.1035078763961792
+        },
+        {
+          "name": "lime-quay-transport.md",
+          "similarity": 0.7215952922340028,
+          "rerank": -3.6663331985473633
+        },
+        {
+          "name": "lime-quay-access.md",
+          "similarity": 0.6936273574829102,
+          "rerank": -3.8439552783966064
+        },
+        {
+          "name": "lime-quay-equipment.md",
+          "similarity": 0.6944800201368332,
+          "rerank": -4.30349588394165
+        },
+        {
+          "name": "lime-quay-expenses.md",
+          "similarity": 0.6787043809890747,
+          "rerank": -4.494680404663086
+        },
+        {
+          "name": "polar-ridge-entry.md",
+          "similarity": 0.6499489933221944,
+          "rerank": -4.685687065124512
+        },
+        {
+          "name": "tidal-marsh-entry.md",
+          "similarity": 0.6480391621589661,
+          "rerank": -4.82219934463501
+        },
+        {
+          "name": "copper-finch-entry.md",
+          "similarity": 0.6391945266243545,
+          "rerank": -4.888857841491699
+        },
+        {
+          "name": "alpine-loop-entry.md",
+          "similarity": 0.630686305124385,
+          "rerank": -5.000739574432373
+        },
+        {
+          "name": "beacon-hill-entry.md",
+          "similarity": 0.6440574526786804,
+          "rerank": -5.164084434509277
+        },
+        {
+          "name": "cottonwood-entry.md",
+          "similarity": 0.6332320789556467,
+          "rerank": -5.385063171386719
+        },
+        {
+          "name": "willow-studio-entry.md",
+          "similarity": 0.637895784503474,
+          "rerank": -6.009957313537598
+        },
+        {
+          "name": "garden-gate-entry.md",
+          "similarity": 0.6500083208084106,
+          "rerank": -6.122966289520264
+        },
+        {
+          "name": "ruby-theater-entry.md",
+          "similarity": 0.5801217305732815,
+          "rerank": -6.507815837860107
+        }
+      ],
+      "answer": "Registration for the Lime Quay sailing course closes on March 2. [1]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 479,
+        "output_tokens": 17,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "lime-quay-entry.md",
+          "start": 21,
+          "end": 85,
+          "quote": "Registration for the Lime Quay sailing course closes on March 2."
+        }
+      ]
+    },
+    {
+      "id": "lime-quay-02",
+      "category": "direct",
+      "question": "What is the Lime Quay meal reimbursement limit?",
+      "expected_answer": "The Lime Quay meal reimbursement limit is 27 credits per person.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "lime-quay-expenses.md"
+      ],
+      "query": "What is the Lime Quay meal reimbursement limit?",
+      "ranks": [
+        1
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": null,
+        "mrr": 1.0,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 7.834199990611523,
+        "lookup_ms": 17.890900024212897,
+        "rerank_ms": 94.72970000933856,
+        "retrieval_ms": 120.45510002644733,
+        "validated_ms": 797.4223000346683
+      },
+      "sources": [
+        {
+          "name": "lime-quay-expenses.md",
+          "similarity": 0.9367914237504366,
+          "rerank": 9.089203834533691
+        },
+        {
+          "name": "lime-quay-finance.md",
+          "similarity": 0.8160079936971671,
+          "rerank": 1.4480468034744263
+        },
+        {
+          "name": "copper-finch-expenses.md",
+          "similarity": 0.7730645076594064,
+          "rerank": 0.1523660272359848
+        },
+        {
+          "name": "garden-gate-expenses.md",
+          "similarity": 0.7943857671503526,
+          "rerank": 0.00644052866846323
+        },
+        {
+          "name": "tidal-marsh-expenses.md",
+          "similarity": 0.7868667498985827,
+          "rerank": -0.24416306614875793
+        },
+        {
+          "name": "polar-ridge-expenses.md",
+          "similarity": 0.7325300137680774,
+          "rerank": -0.29214948415756226
+        },
+        {
+          "name": "cottonwood-expenses.md",
+          "similarity": 0.7405971443297195,
+          "rerank": -0.30412548780441284
+        },
+        {
+          "name": "beacon-hill-expenses.md",
+          "similarity": 0.7720492618054605,
+          "rerank": -0.47148293256759644
+        },
+        {
+          "name": "alpine-loop-expenses.md",
+          "similarity": 0.7537938952446037,
+          "rerank": -0.8484803438186646
+        },
+        {
+          "name": "ruby-theater-expenses.md",
+          "similarity": 0.7295530438423209,
+          "rerank": -1.1178864240646362
+        },
+        {
+          "name": "willow-studio-expenses.md",
+          "similarity": 0.7250008583068899,
+          "rerank": -1.1212042570114136
+        },
+        {
+          "name": "lime-quay-transport.md",
+          "similarity": 0.7411589843380231,
+          "rerank": -3.1405751705169678
+        },
+        {
+          "name": "lime-quay-equipment.md",
+          "similarity": 0.6970675352731305,
+          "rerank": -5.040053844451904
+        },
+        {
+          "name": "lime-quay-entry.md",
+          "similarity": 0.699472701612389,
+          "rerank": -5.586564064025879
+        },
+        {
+          "name": "tidal-marsh-finance.md",
+          "similarity": 0.6815473220887992,
+          "rerank": -10.061929702758789
+        }
+      ],
+      "answer": "The Lime Quay meal reimbursement limit is 27 credits per person. [1]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 321,
+        "output_tokens": 17,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "lime-quay-expenses.md",
+          "start": 24,
+          "end": 88,
+          "quote": "The Lime Quay meal reimbursement limit is 27 credits per person."
+        }
+      ]
+    },
+    {
+      "id": "lime-quay-03",
+      "category": "multi",
+      "question": "For Lime Quay, give the registration deadline and the item I can borrow.",
+      "expected_answer": "Registration for the Lime Quay sailing course closes on March 2. The Lime Quay equipment desk lends each participant one life jacket.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "lime-quay-entry.md",
+        "lime-quay-equipment.md"
+      ],
+      "query": "For Lime Quay, give the registration deadline and the item I can borrow.",
+      "ranks": [
+        2,
+        3
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": null,
+        "mrr": 0.5,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 7.638800016138703,
+        "lookup_ms": 7.843300001695752,
+        "rerank_ms": 86.43309999024495,
+        "retrieval_ms": 101.91550001036376,
+        "validated_ms": 1380.3328999783844
+      },
+      "sources": [
+        {
+          "name": "lime-quay-finance.md",
+          "similarity": 0.7902031194921589,
+          "rerank": 2.1663193702697754
+        },
+        {
+          "name": "lime-quay-entry.md",
+          "similarity": 0.7262266008583783,
+          "rerank": -0.38194894790649414
+        },
+        {
+          "name": "lime-quay-equipment.md",
+          "similarity": 0.731722148451549,
+          "rerank": -0.6446679830551147
+        },
+        {
+          "name": "lime-quay-expenses.md",
+          "similarity": 0.7181593943739311,
+          "rerank": -1.922132134437561
+        },
+        {
+          "name": "lime-quay-transport.md",
+          "similarity": 0.7097465011402001,
+          "rerank": -5.3221659660339355
+        },
+        {
+          "name": "lime-quay-access.md",
+          "similarity": 0.6559061613138829,
+          "rerank": -5.650374412536621
+        },
+        {
+          "name": "garden-gate-finance.md",
+          "similarity": 0.6756830811500597,
+          "rerank": -9.732537269592285
+        },
+        {
+          "name": "beacon-hill-finance.md",
+          "similarity": 0.6771605803274775,
+          "rerank": -10.203392028808594
+        },
+        {
+          "name": "tidal-marsh-finance.md",
+          "similarity": 0.6802229070397726,
+          "rerank": -10.249795913696289
+        },
+        {
+          "name": "copper-finch-finance.md",
+          "similarity": 0.6731957586770345,
+          "rerank": -10.30081558227539
+        },
+        {
+          "name": "polar-ridge-finance.md",
+          "similarity": 0.6545392079788709,
+          "rerank": -10.319063186645508
+        },
+        {
+          "name": "cottonwood-finance.md",
+          "similarity": 0.6361694552797416,
+          "rerank": -10.323869705200195
+        },
+        {
+          "name": "alpine-loop-finance.md",
+          "similarity": 0.6549380421638535,
+          "rerank": -10.548711776733398
+        },
+        {
+          "name": "willow-studio-finance.md",
+          "similarity": 0.6620199285733754,
+          "rerank": -10.659608840942383
+        },
+        {
+          "name": "ruby-theater-finance.md",
+          "similarity": 0.6305269190826164,
+          "rerank": -10.68278980255127
+        }
+      ],
+      "answer": "Registration for the Lime Quay sailing course closes on March 2. [1]\n\nThe Lime Quay equipment desk lends each participant one life jacket. [2]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 486,
+        "output_tokens": 19,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "lime-quay-entry.md",
+          "start": 21,
+          "end": 85,
+          "quote": "Registration for the Lime Quay sailing course closes on March 2."
+        },
+        {
+          "source": "lime-quay-equipment.md",
+          "start": 25,
+          "end": 93,
+          "quote": "The Lime Quay equipment desk lends each participant one life jacket."
+        }
+      ]
+    },
+    {
+      "id": "lime-quay-04",
+      "category": "multi",
+      "question": "List the five Lime Quay help desk extensions for entry, equipment, access, transport and expenses.",
+      "expected_answer": "The Lime Quay entry help desk extension is 360. The Lime Quay equipment help desk extension is 361. The Lime Quay access help desk extension is 362. The Lime Quay transport help desk extension is 363. The Lime Quay expenses help desk extension is 364.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "lime-quay-entry.md",
+        "lime-quay-equipment.md",
+        "lime-quay-access.md",
+        "lime-quay-transport.md",
+        "lime-quay-expenses.md"
+      ],
+      "query": "List the five Lime Quay help desk extensions for entry, equipment, access, transport and expenses.",
+      "ranks": [
+        5,
+        2,
+        4,
+        3,
+        1
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "mrr": 1.0,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 8.546900004148483,
+        "lookup_ms": 11.309600027743727,
+        "rerank_ms": 103.0390000087209,
+        "retrieval_ms": 122.89850000524893,
+        "validated_ms": 999.2177999811247
+      },
+      "sources": [
+        {
+          "name": "lime-quay-expenses.md",
+          "similarity": 0.6260805503177982,
+          "rerank": 4.510239124298096
+        },
+        {
+          "name": "lime-quay-equipment.md",
+          "similarity": 0.7447763085365349,
+          "rerank": 4.509138107299805
+        },
+        {
+          "name": "lime-quay-transport.md",
+          "similarity": 0.6728008795977952,
+          "rerank": 4.410947799682617
+        },
+        {
+          "name": "lime-quay-access.md",
+          "similarity": 0.746530338915012,
+          "rerank": 3.8592991828918457
+        },
+        {
+          "name": "lime-quay-entry.md",
+          "similarity": 0.6287904381752059,
+          "rerank": 3.5306899547576904
+        },
+        {
+          "name": "tidal-marsh-access.md",
+          "similarity": 0.6257238128369771,
+          "rerank": -2.8356516361236572
+        },
+        {
+          "name": "cottonwood-equipment.md",
+          "similarity": 0.5875701062423064,
+          "rerank": -3.492097854614258
+        },
+        {
+          "name": "garden-gate-equipment.md",
+          "similarity": 0.6288010256767895,
+          "rerank": -3.596973419189453
+        },
+        {
+          "name": "tidal-marsh-equipment.md",
+          "similarity": 0.6233247890069966,
+          "rerank": -3.8121137619018555
+        },
+        {
+          "name": "copper-finch-equipment.md",
+          "similarity": 0.6101994282126096,
+          "rerank": -4.002719879150391
+        },
+        {
+          "name": "cottonwood-access.md",
+          "similarity": 0.6246503367811653,
+          "rerank": -4.015728950500488
+        },
+        {
+          "name": "copper-finch-access.md",
+          "similarity": 0.6004276633517552,
+          "rerank": -4.0581440925598145
+        },
+        {
+          "name": "beacon-hill-equipment.md",
+          "similarity": 0.5758233070373576,
+          "rerank": -4.060617923736572
+        },
+        {
+          "name": "polar-ridge-equipment.md",
+          "similarity": 0.5623853877050147,
+          "rerank": -4.227006435394287
+        },
+        {
+          "name": "garden-gate-access.md",
+          "similarity": 0.6022814871240559,
+          "rerank": -4.51159143447876
+        }
+      ],
+      "answer": "The Lime Quay access help desk extension is 362. [1]\n\nThe Lime Quay entry help desk extension is 360. [2]\n\nThe Lime Quay expenses help desk extension is 364. [3]\n\nThe Lime Quay equipment help desk extension is 361. [4]\n\nThe Lime Quay transport help desk extension is 363. [5]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 348,
+        "output_tokens": 25,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "lime-quay-access.md",
+          "start": 127,
+          "end": 175,
+          "quote": "The Lime Quay access help desk extension is 362."
+        },
+        {
+          "source": "lime-quay-entry.md",
+          "start": 136,
+          "end": 183,
+          "quote": "The Lime Quay entry help desk extension is 360."
+        },
+        {
+          "source": "lime-quay-expenses.md",
+          "start": 139,
+          "end": 189,
+          "quote": "The Lime Quay expenses help desk extension is 364."
+        },
+        {
+          "source": "lime-quay-equipment.md",
+          "start": 161,
+          "end": 212,
+          "quote": "The Lime Quay equipment help desk extension is 361."
+        },
+        {
+          "source": "lime-quay-transport.md",
+          "start": 152,
+          "end": 203,
+          "quote": "The Lime Quay transport help desk extension is 363."
+        }
+      ]
+    },
+    {
+      "id": "lime-quay-05",
+      "category": "paraphrase",
+      "question": "Which way in at Lime Quay is suitable for a wheelchair?",
+      "expected_answer": "The accessible entrance to the Lime Quay marina is beside Deck 3.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "lime-quay-access.md"
+      ],
+      "query": "Which way in at Lime Quay is suitable for a wheelchair?",
+      "ranks": [
+        1
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": null,
+        "mrr": 1.0,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 7.9765000264160335,
+        "lookup_ms": 5.727599957026541,
+        "rerank_ms": 90.82600002875552,
+        "retrieval_ms": 104.53030001372099,
+        "validated_ms": 1529.7592999995686
+      },
+      "sources": [
+        {
+          "name": "lime-quay-access.md",
+          "similarity": 0.7499006837547246,
+          "rerank": -0.6533291935920715
+        },
+        {
+          "name": "lime-quay-equipment.md",
+          "similarity": 0.7221831083297781,
+          "rerank": -3.5682575702667236
+        },
+        {
+          "name": "lime-quay-transport.md",
+          "similarity": 0.717468964676405,
+          "rerank": -4.576261043548584
+        },
+        {
+          "name": "lime-quay-entry.md",
+          "similarity": 0.6709369421005297,
+          "rerank": -5.124371528625488
+        },
+        {
+          "name": "lime-quay-expenses.md",
+          "similarity": 0.6661857167593084,
+          "rerank": -6.6288533210754395
+        },
+        {
+          "name": "lime-quay-finance.md",
+          "similarity": 0.6129351258277936,
+          "rerank": -7.095825672149658
+        },
+        {
+          "name": "tidal-marsh-access.md",
+          "similarity": 0.6031374637987413,
+          "rerank": -10.955143928527832
+        },
+        {
+          "name": "copper-finch-access.md",
+          "similarity": 0.5497830241789246,
+          "rerank": -11.106904983520508
+        },
+        {
+          "name": "cottonwood-access.md",
+          "similarity": 0.6073693399053429,
+          "rerank": -11.137868881225586
+        },
+        {
+          "name": "garden-gate-access.md",
+          "similarity": 0.5798744308873682,
+          "rerank": -11.175642013549805
+        },
+        {
+          "name": "beacon-hill-access.md",
+          "similarity": 0.5617617107487755,
+          "rerank": -11.257012367248535
+        },
+        {
+          "name": "tidal-marsh-transport.md",
+          "similarity": 0.5896565318107647,
+          "rerank": -11.365215301513672
+        },
+        {
+          "name": "garden-gate-transport.md",
+          "similarity": 0.6002923250198406,
+          "rerank": -11.372501373291016
+        },
+        {
+          "name": "beacon-hill-transport.md",
+          "similarity": 0.5720051612860156,
+          "rerank": -11.376395225524902
+        },
+        {
+          "name": "cottonwood-transport.md",
+          "similarity": 0.587198565864392,
+          "rerank": -11.383267402648926
+        }
+      ],
+      "answer": "The accessible entrance to the Lime Quay marina is beside Deck 3. [1]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 513,
+        "output_tokens": 17,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "lime-quay-access.md",
+          "start": 22,
+          "end": 87,
+          "quote": "The accessible entrance to the Lime Quay marina is beside Deck 3."
+        }
+      ]
+    },
+    {
+      "id": "lime-quay-06",
+      "category": "unanswerable",
+      "question": "What is the home address of the Lime Quay director?",
+      "expected_answer": null,
+      "expected_refusal": true,
+      "expected_sources": [],
+      "query": "What is the home address of the Lime Quay director?",
+      "ranks": [],
+      "scores": {
+        "recall": null,
+        "precision": null,
+        "mrr": null,
+        "retrieval_refusal": 0,
+        "faithfulness": null,
+        "citation_accuracy": null,
+        "answer_completeness": null,
+        "correct_refusal": 1,
+        "answered": null
+      },
+      "timings": {
+        "embedding_ms": 7.654400018509477,
+        "lookup_ms": 7.152499980293214,
+        "rerank_ms": 97.53750002710149,
+        "retrieval_ms": 112.34449996845797,
+        "validated_ms": 1105.1532999845222
+      },
+      "sources": [
+        {
+          "name": "lime-quay-access.md",
+          "similarity": 0.663537859916687,
+          "rerank": 1.402214765548706
+        },
+        {
+          "name": "lime-quay-equipment.md",
+          "similarity": 0.6647236547038773,
+          "rerank": -0.6189199686050415
+        },
+        {
+          "name": "lime-quay-entry.md",
+          "similarity": 0.6244021281956369,
+          "rerank": -2.1870155334472656
+        },
+        {
+          "name": "lime-quay-transport.md",
+          "similarity": 0.6402196860509856,
+          "rerank": -2.871232271194458
+        },
+        {
+          "name": "lime-quay-expenses.md",
+          "similarity": 0.6638228893280029,
+          "rerank": -3.6231038570404053
+        },
+        {
+          "name": "lime-quay-finance.md",
+          "similarity": 0.6201192963052227,
+          "rerank": -4.326433181762695
+        },
+        {
+          "name": "tidal-marsh-access.md",
+          "similarity": 0.5243911019913369,
+          "rerank": -11.05615520477295
+        },
+        {
+          "name": "copper-finch-access.md",
+          "similarity": 0.492600679397583,
+          "rerank": -11.173966407775879
+        },
+        {
+          "name": "cottonwood-access.md",
+          "similarity": 0.5202453136444092,
+          "rerank": -11.287842750549316
+        },
+        {
+          "name": "garden-gate-access.md",
+          "similarity": 0.5066294074058533,
+          "rerank": -11.361775398254395
+        },
+        {
+          "name": "tidal-marsh-expenses.md",
+          "similarity": 0.49332341591576334,
+          "rerank": -11.419678688049316
+        },
+        {
+          "name": "tidal-marsh-equipment.md",
+          "similarity": 0.48861727118492126,
+          "rerank": -11.426607131958008
+        },
+        {
+          "name": "tidal-marsh-transport.md",
+          "similarity": 0.5184864688821761,
+          "rerank": -11.434876441955566
+        },
+        {
+          "name": "garden-gate-transport.md",
+          "similarity": 0.49259695454854135,
+          "rerank": -11.458434104919434
+        },
+        {
+          "name": "cottonwood-transport.md",
+          "similarity": 0.4886820607591913,
+          "rerank": -11.461481094360352
+        }
+      ],
+      "answer": "I couldn't find enough evidence in the selected documents to answer that.",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 512,
+        "output_tokens": 16,
+        "attempts": 1
+      },
+      "references": []
+    },
+    {
+      "id": "lime-quay-07",
+      "category": "follow_up",
+      "question": "What day does it leave?",
+      "expected_answer": "The free Lime Quay shuttle leaves from Deck 3 every Monday.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "lime-quay-transport.md"
+      ],
+      "query": "What day does the Lime Quay shuttle leave?",
+      "ranks": [
+        1
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": null,
+        "mrr": 1.0,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 6.628600007388741,
+        "lookup_ms": 7.618100033141673,
+        "rerank_ms": 86.46979997865856,
+        "retrieval_ms": 100.71660001995042,
+        "validated_ms": 1353.2524000038393
+      },
+      "sources": [
+        {
+          "name": "lime-quay-transport.md",
+          "similarity": 0.8263523125367477,
+          "rerank": 7.624288558959961
+        },
+        {
+          "name": "lime-quay-entry.md",
+          "similarity": 0.7704915541117471,
+          "rerank": 3.7809224128723145
+        },
+        {
+          "name": "lime-quay-finance.md",
+          "similarity": 0.73383857406148,
+          "rerank": 1.6834356784820557
+        },
+        {
+          "name": "lime-quay-expenses.md",
+          "similarity": 0.6802220344543457,
+          "rerank": -1.3089412450790405
+        },
+        {
+          "name": "lime-quay-equipment.md",
+          "similarity": 0.696527677981397,
+          "rerank": -1.4365509748458862
+        },
+        {
+          "name": "tidal-marsh-transport.md",
+          "similarity": 0.7025035201011003,
+          "rerank": -2.8544225692749023
+        },
+        {
+          "name": "lime-quay-access.md",
+          "similarity": 0.6961981654167175,
+          "rerank": -3.06862735748291
+        },
+        {
+          "name": "polar-ridge-transport.md",
+          "similarity": 0.6495273113250732,
+          "rerank": -4.216828346252441
+        },
+        {
+          "name": "beacon-hill-transport.md",
+          "similarity": 0.6847004106462259,
+          "rerank": -4.41357946395874
+        },
+        {
+          "name": "copper-finch-transport.md",
+          "similarity": 0.6724328398704529,
+          "rerank": -5.020350456237793
+        },
+        {
+          "name": "cottonwood-transport.md",
+          "similarity": 0.6818285394804812,
+          "rerank": -5.686302185058594
+        },
+        {
+          "name": "garden-gate-transport.md",
+          "similarity": 0.68438680861075,
+          "rerank": -5.8297438621521
+        },
+        {
+          "name": "alpine-loop-transport.md",
+          "similarity": 0.6448162409772741,
+          "rerank": -6.157259464263916
+        },
+        {
+          "name": "willow-studio-transport.md",
+          "similarity": 0.6676119565963745,
+          "rerank": -6.309273719787598
+        },
+        {
+          "name": "ruby-theater-transport.md",
+          "similarity": 0.6447204178905035,
+          "rerank": -7.268411636352539
+        }
+      ],
+      "answer": "The free Lime Quay shuttle leaves from Deck 3 every Monday. [1]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 480,
+        "output_tokens": 17,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "lime-quay-transport.md",
+          "start": 25,
+          "end": 84,
+          "quote": "The free Lime Quay shuttle leaves from Deck 3 every Monday."
+        }
+      ]
+    },
+    {
+      "id": "lime-quay-08",
+      "category": "conflict",
+      "question": "Do the Lime Quay expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
+      "expected_answer": "Submit meal receipts to Theo Rowe within 7 days. The Lime Quay finance notice sets the meal receipt deadline at 11 days.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "lime-quay-expenses.md",
+        "lime-quay-finance.md"
+      ],
+      "query": "Do the Lime Quay expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
+      "ranks": [
+        2,
+        1
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": null,
+        "mrr": 1.0,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 9.69389994861558,
+        "lookup_ms": 8.94590001553297,
+        "rerank_ms": 110.0334000075236,
+        "retrieval_ms": 128.67339997319505,
+        "validated_ms": 734.1811999795027
+      },
+      "sources": [
+        {
+          "name": "lime-quay-finance.md",
+          "similarity": 0.8523262915222297,
+          "rerank": 6.547701358795166
+        },
+        {
+          "name": "lime-quay-expenses.md",
+          "similarity": 0.7311145823529624,
+          "rerank": 2.3023743629455566
+        },
+        {
+          "name": "lime-quay-transport.md",
+          "similarity": 0.6215961164711817,
+          "rerank": -6.321967124938965
+        },
+        {
+          "name": "lime-quay-entry.md",
+          "similarity": 0.612734959991579,
+          "rerank": -6.947174072265625
+        },
+        {
+          "name": "beacon-hill-finance.md",
+          "similarity": 0.7616622590027907,
+          "rerank": 1.508021354675293
+        },
+        {
+          "name": "copper-finch-finance.md",
+          "similarity": 0.7659699003732323,
+          "rerank": 1.4493212699890137
+        },
+        {
+          "name": "garden-gate-finance.md",
+          "similarity": 0.7661375999450738,
+          "rerank": 1.4389960765838623
+        },
+        {
+          "name": "polar-ridge-finance.md",
+          "similarity": 0.7462869660172801,
+          "rerank": 1.190515398979187
+        },
+        {
+          "name": "tidal-marsh-finance.md",
+          "similarity": 0.7773115304337107,
+          "rerank": 1.1451678276062012
+        },
+        {
+          "name": "cottonwood-finance.md",
+          "similarity": 0.7438441071603248,
+          "rerank": 1.1326555013656616
+        },
+        {
+          "name": "alpine-loop-finance.md",
+          "similarity": 0.7254382967948965,
+          "rerank": 0.5742660760879517
+        },
+        {
+          "name": "willow-studio-finance.md",
+          "similarity": 0.749569430972969,
+          "rerank": 0.41084200143814087
+        },
+        {
+          "name": "ruby-theater-finance.md",
+          "similarity": 0.7212091899278599,
+          "rerank": 0.2220098376274109
+        },
+        {
+          "name": "copper-finch-expenses.md",
+          "similarity": 0.6342041114447061,
+          "rerank": -5.968813896179199
+        },
+        {
+          "name": "tidal-marsh-expenses.md",
+          "similarity": 0.6422479579153111,
+          "rerank": -6.614095687866211
+        }
+      ],
+      "answer": "The sources give different figures.\n\nThe Lime Quay finance notice sets the meal receipt deadline at 11 days. [1]\n\nSubmit meal receipts to Theo Rowe within 7 days. [2]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 295,
+        "output_tokens": 19,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "lime-quay-finance.md",
+          "start": 28,
+          "end": 99,
+          "quote": "The Lime Quay finance notice sets the meal receipt deadline at 11 days."
+        },
+        {
+          "source": "lime-quay-expenses.md",
+          "start": 89,
+          "end": 137,
+          "quote": "Submit meal receipts to Theo Rowe within 7 days."
+        }
+      ]
+    },
+    {
+      "id": "lime-quay-09",
+      "category": "direct",
+      "question": "What color are the signs at Lime Quay reception?",
+      "expected_answer": "Follow the pine signs from reception.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "lime-quay-access.md"
+      ],
+      "query": "What color are the signs at Lime Quay reception?",
+      "ranks": [
+        1
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": null,
+        "mrr": 1.0,
+        "retrieval_refusal": null,
+        "faithfulness": null,
+        "citation_accuracy": null,
+        "answer_completeness": 0,
+        "correct_refusal": null,
+        "answered": 0
+      },
+      "timings": {
+        "embedding_ms": 7.305000035557896,
+        "lookup_ms": 5.44629996875301,
+        "rerank_ms": 87.40930003114045,
+        "retrieval_ms": 100.16079997876659,
+        "validated_ms": 1327.650299994275
+      },
+      "sources": [
+        {
+          "name": "lime-quay-access.md",
+          "similarity": 0.7141268295759137,
+          "rerank": 3.560385227203369
+        },
+        {
+          "name": "lime-quay-equipment.md",
+          "similarity": 0.6481265022792442,
+          "rerank": -3.5109033584594727
+        },
+        {
+          "name": "lime-quay-entry.md",
+          "similarity": 0.6363233517504808,
+          "rerank": -3.5771353244781494
+        },
+        {
+          "name": "lime-quay-finance.md",
+          "similarity": 0.6408954453735257,
+          "rerank": -4.32750940322876
+        },
+        {
+          "name": "lime-quay-transport.md",
+          "similarity": 0.6326242624445431,
+          "rerank": -4.862940788269043
+        },
+        {
+          "name": "tidal-marsh-access.md",
+          "similarity": 0.5826572029573684,
+          "rerank": -4.865585803985596
+        },
+        {
+          "name": "copper-finch-access.md",
+          "similarity": 0.5464513194368491,
+          "rerank": -5.291843414306641
+        },
+        {
+          "name": "lime-quay-expenses.md",
+          "similarity": 0.5945439870247853,
+          "rerank": -5.899990081787109
+        },
+        {
+          "name": "beacon-hill-access.md",
+          "similarity": 0.5282040114585193,
+          "rerank": -6.760760307312012
+        },
+        {
+          "name": "garden-gate-access.md",
+          "similarity": 0.5378374342177026,
+          "rerank": -7.464569091796875
+        },
+        {
+          "name": "ruby-theater-access.md",
+          "similarity": 0.5427260560609776,
+          "rerank": -7.714839935302734
+        },
+        {
+          "name": "cottonwood-access.md",
+          "similarity": 0.5402467733842251,
+          "rerank": -7.74421501159668
+        },
+        {
+          "name": "polar-ridge-access.md",
+          "similarity": 0.48835943465820497,
+          "rerank": -7.959907531738281
+        },
+        {
+          "name": "garden-gate-transport.md",
+          "similarity": 0.5094373377989986,
+          "rerank": -11.36607837677002
+        },
+        {
+          "name": "tidal-marsh-transport.md",
+          "similarity": 0.5036099107149272,
+          "rerank": -11.369925498962402
+        }
+      ],
+      "answer": "I couldn't find enough evidence in the selected documents to answer that.",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 478,
+        "output_tokens": 16,
+        "attempts": 1
+      },
+      "references": []
+    },
+    {
+      "id": "lime-quay-10",
+      "category": "paraphrase",
+      "question": "Who takes back the gear at Lime Quay?",
+      "expected_answer": "Return borrowed equipment to Theo Rowe before leaving the marina.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "lime-quay-equipment.md"
+      ],
+      "query": "Who takes back the gear at Lime Quay?",
+      "ranks": [
+        1
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": null,
+        "mrr": 1.0,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 6.354599958285689,
+        "lookup_ms": 5.350599996745586,
+        "rerank_ms": 88.05100002791733,
+        "retrieval_ms": 99.75629998371005,
+        "validated_ms": 1484.6767999697477
+      },
+      "sources": [
+        {
+          "name": "lime-quay-equipment.md",
+          "similarity": 0.7477902992901378,
+          "rerank": 2.315377712249756
+        },
+        {
+          "name": "lime-quay-transport.md",
+          "similarity": 0.6643842454643688,
+          "rerank": -2.0074076652526855
+        },
+        {
+          "name": "lime-quay-entry.md",
+          "similarity": 0.6458199216669847,
+          "rerank": -2.706993818283081
+        },
+        {
+          "name": "lime-quay-access.md",
+          "similarity": 0.6368786665986802,
+          "rerank": -2.998387336730957
+        },
+        {
+          "name": "lime-quay-expenses.md",
+          "similarity": 0.6462977510360879,
+          "rerank": -4.549198627471924
+        },
+        {
+          "name": "lime-quay-finance.md",
+          "similarity": 0.6309753248386252,
+          "rerank": -4.725351810455322
+        },
+        {
+          "name": "cottonwood-equipment.md",
+          "similarity": 0.558386852597017,
+          "rerank": -10.527667999267578
+        },
+        {
+          "name": "polar-ridge-equipment.md",
+          "similarity": 0.5421377036180653,
+          "rerank": -10.99140453338623
+        },
+        {
+          "name": "copper-finch-equipment.md",
+          "similarity": 0.5558909674785428,
+          "rerank": -11.024859428405762
+        },
+        {
+          "name": "tidal-marsh-equipment.md",
+          "similarity": 0.5850623177047679,
+          "rerank": -11.094989776611328
+        },
+        {
+          "name": "garden-gate-equipment.md",
+          "similarity": 0.5487561120470884,
+          "rerank": -11.144573211669922
+        },
+        {
+          "name": "beacon-hill-equipment.md",
+          "similarity": 0.5432785911345123,
+          "rerank": -11.179951667785645
+        },
+        {
+          "name": "tidal-marsh-transport.md",
+          "similarity": 0.5610889959659936,
+          "rerank": -11.36614990234375
+        },
+        {
+          "name": "garden-gate-transport.md",
+          "similarity": 0.5440557761209005,
+          "rerank": -11.402132034301758
+        },
+        {
+          "name": "cottonwood-transport.md",
+          "similarity": 0.5583239433652081,
+          "rerank": -11.417092323303223
+        }
+      ],
+      "answer": "Return borrowed equipment to Theo Rowe before leaving the marina. [1]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 510,
+        "output_tokens": 17,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "lime-quay-equipment.md",
+          "start": 94,
+          "end": 159,
+          "quote": "Return borrowed equipment to Theo Rowe before leaving the marina."
+        }
+      ]
+    },
+    {
+      "id": "polar-ridge-01",
+      "category": "direct",
+      "question": "When does registration close for the Polar Ridge ski camp?",
+      "expected_answer": "Registration for the Polar Ridge ski camp closes on January 22.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "polar-ridge-entry.md"
+      ],
+      "query": "When does registration close for the Polar Ridge ski camp?",
+      "ranks": [
+        1
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": null,
+        "mrr": 1.0,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 6.909799994900823,
+        "lookup_ms": 6.066799978725612,
+        "rerank_ms": 104.49609998613596,
+        "retrieval_ms": 117.4728999612853,
+        "validated_ms": 1027.9976000310853
+      },
+      "sources": [
+        {
+          "name": "polar-ridge-entry.md",
+          "similarity": 0.9050559344921089,
+          "rerank": 10.021212577819824
+        },
+        {
+          "name": "alpine-loop-entry.md",
+          "similarity": 0.688207048880635,
+          "rerank": 0.8676514625549316
+        },
+        {
+          "name": "polar-ridge-finance.md",
+          "similarity": 0.6861727442196832,
+          "rerank": -2.81097674369812
+        },
+        {
+          "name": "beacon-hill-entry.md",
+          "similarity": 0.6466444730758667,
+          "rerank": -3.516368865966797
+        },
+        {
+          "name": "polar-ridge-access.md",
+          "similarity": 0.6913894827001991,
+          "rerank": -3.5355429649353027
+        },
+        {
+          "name": "cottonwood-entry.md",
+          "similarity": 0.6297459226998148,
+          "rerank": -4.130456924438477
+        },
+        {
+          "name": "polar-ridge-equipment.md",
+          "similarity": 0.7003635585524786,
+          "rerank": -4.2367753982543945
+        },
+        {
+          "name": "copper-finch-entry.md",
+          "similarity": 0.6057850483527819,
+          "rerank": -4.372481346130371
+        },
+        {
+          "name": "tidal-marsh-entry.md",
+          "similarity": 0.6122572422027588,
+          "rerank": -4.433196067810059
+        },
+        {
+          "name": "garden-gate-entry.md",
+          "similarity": 0.6300404071807861,
+          "rerank": -4.806750297546387
+        },
+        {
+          "name": "lime-quay-entry.md",
+          "similarity": 0.6501344054857262,
+          "rerank": -4.816534042358398
+        },
+        {
+          "name": "ruby-theater-entry.md",
+          "similarity": 0.6623274482683819,
+          "rerank": -5.693526744842529
+        },
+        {
+          "name": "polar-ridge-transport.md",
+          "similarity": 0.7098374366760254,
+          "rerank": -5.914826393127441
+        },
+        {
+          "name": "willow-studio-entry.md",
+          "similarity": 0.622183405030764,
+          "rerank": -6.04846715927124
+        },
+        {
+          "name": "polar-ridge-expenses.md",
+          "similarity": 0.6626536846160889,
+          "rerank": -6.800407409667969
+        }
+      ],
+      "answer": "Registration for the Polar Ridge ski camp closes on January 22. [1]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 365,
+        "output_tokens": 17,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "polar-ridge-entry.md",
+          "start": 23,
+          "end": 86,
+          "quote": "Registration for the Polar Ridge ski camp closes on January 22."
+        }
+      ]
+    },
+    {
+      "id": "polar-ridge-02",
+      "category": "direct",
+      "question": "What is the Polar Ridge meal reimbursement limit?",
+      "expected_answer": "The Polar Ridge meal reimbursement limit is 36 credits per person.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "polar-ridge-expenses.md"
+      ],
+      "query": "What is the Polar Ridge meal reimbursement limit?",
+      "ranks": [
+        1
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": null,
+        "mrr": 1.0,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 7.230499992147088,
+        "lookup_ms": 6.043599976692349,
+        "rerank_ms": 97.12430002400652,
+        "retrieval_ms": 110.39859999436885,
+        "validated_ms": 791.9376000063494
+      },
+      "sources": [
+        {
+          "name": "polar-ridge-expenses.md",
+          "similarity": 0.9165897965431213,
+          "rerank": 8.993968963623047
+        },
+        {
+          "name": "alpine-loop-expenses.md",
+          "similarity": 0.8243942752119482,
+          "rerank": 0.8563300371170044
+        },
+        {
+          "name": "polar-ridge-finance.md",
+          "similarity": 0.8245146520291169,
+          "rerank": 0.8318742513656616
+        },
+        {
+          "name": "beacon-hill-expenses.md",
+          "similarity": 0.7872172594070435,
+          "rerank": -0.15788142383098602
+        },
+        {
+          "name": "copper-finch-expenses.md",
+          "similarity": 0.7507234215736389,
+          "rerank": -0.2179165929555893
+        },
+        {
+          "name": "cottonwood-expenses.md",
+          "similarity": 0.7898895144462585,
+          "rerank": -0.23396790027618408
+        },
+        {
+          "name": "tidal-marsh-expenses.md",
+          "similarity": 0.7812512647359824,
+          "rerank": -0.6579455137252808
+        },
+        {
+          "name": "lime-quay-expenses.md",
+          "similarity": 0.7894392609596252,
+          "rerank": -0.6813703179359436
+        },
+        {
+          "name": "garden-gate-expenses.md",
+          "similarity": 0.8103197458481717,
+          "rerank": -1.1623716354370117
+        },
+        {
+          "name": "ruby-theater-expenses.md",
+          "similarity": 0.7472774235771564,
+          "rerank": -1.4213037490844727
+        },
+        {
+          "name": "willow-studio-expenses.md",
+          "similarity": 0.7381115399665571,
+          "rerank": -1.572118878364563
+        },
+        {
+          "name": "polar-ridge-transport.md",
+          "similarity": 0.7099580764770508,
+          "rerank": -5.043644428253174
+        },
+        {
+          "name": "polar-ridge-equipment.md",
+          "similarity": 0.7157072255436925,
+          "rerank": -6.906716346740723
+        },
+        {
+          "name": "polar-ridge-entry.md",
+          "similarity": 0.686822991777838,
+          "rerank": -8.166698455810547
+        },
+        {
+          "name": "alpine-loop-finance.md",
+          "similarity": 0.7009699762445687,
+          "rerank": -10.091156005859375
+        }
+      ],
+      "answer": "The Polar Ridge meal reimbursement limit is 36 credits per person. [1]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 318,
+        "output_tokens": 17,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "polar-ridge-expenses.md",
+          "start": 26,
+          "end": 92,
+          "quote": "The Polar Ridge meal reimbursement limit is 36 credits per person."
+        }
+      ]
+    },
+    {
+      "id": "polar-ridge-03",
+      "category": "multi",
+      "question": "For Polar Ridge, give the registration deadline and the item I can borrow.",
+      "expected_answer": "Registration for the Polar Ridge ski camp closes on January 22. The Polar Ridge equipment desk lends each participant one helmet.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "polar-ridge-entry.md",
+        "polar-ridge-equipment.md"
+      ],
+      "query": "For Polar Ridge, give the registration deadline and the item I can borrow.",
+      "ranks": [
+        3,
+        2
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": null,
+        "mrr": 0.5,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 9.002999984659255,
+        "lookup_ms": 7.63770000776276,
+        "rerank_ms": 106.55450000194833,
+        "retrieval_ms": 123.19539999589324,
+        "validated_ms": 1417.2707999823615
+      },
+      "sources": [
+        {
+          "name": "polar-ridge-finance.md",
+          "similarity": 0.7840337986956182,
+          "rerank": 1.9291682243347168
+        },
+        {
+          "name": "polar-ridge-equipment.md",
+          "similarity": 0.7301120001144422,
+          "rerank": -0.7962645292282104
+        },
+        {
+          "name": "polar-ridge-entry.md",
+          "similarity": 0.7029271544770703,
+          "rerank": -1.2256864309310913
+        },
+        {
+          "name": "polar-ridge-expenses.md",
+          "similarity": 0.7078177332878113,
+          "rerank": -2.5261106491088867
+        },
+        {
+          "name": "polar-ridge-access.md",
+          "similarity": 0.6405557775828717,
+          "rerank": -5.903109550476074
+        },
+        {
+          "name": "polar-ridge-transport.md",
+          "similarity": 0.6941556930541992,
+          "rerank": -6.841548919677734
+        },
+        {
+          "name": "alpine-loop-finance.md",
+          "similarity": 0.6868072561506794,
+          "rerank": -9.974767684936523
+        },
+        {
+          "name": "beacon-hill-finance.md",
+          "similarity": 0.6714215278625488,
+          "rerank": -10.31991195678711
+        },
+        {
+          "name": "garden-gate-finance.md",
+          "similarity": 0.6636971630869617,
+          "rerank": -10.522034645080566
+        },
+        {
+          "name": "copper-finch-finance.md",
+          "similarity": 0.6482709855871817,
+          "rerank": -10.630374908447266
+        },
+        {
+          "name": "tidal-marsh-finance.md",
+          "similarity": 0.6576395834899209,
+          "rerank": -10.65651798248291
+        },
+        {
+          "name": "cottonwood-finance.md",
+          "similarity": 0.649950385093689,
+          "rerank": -10.65985107421875
+        },
+        {
+          "name": "lime-quay-finance.md",
+          "similarity": 0.6684534747330275,
+          "rerank": -10.791763305664062
+        },
+        {
+          "name": "willow-studio-finance.md",
+          "similarity": 0.6545761823654175,
+          "rerank": -10.85738468170166
+        },
+        {
+          "name": "alpine-loop-equipment.md",
+          "similarity": 0.6763596920538364,
+          "rerank": -10.95620346069336
+        }
+      ],
+      "answer": "Registration for the Polar Ridge ski camp closes on January 22. [1]\n\nThe Polar Ridge equipment desk lends each participant one helmet. [2]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 472,
+        "output_tokens": 19,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "polar-ridge-entry.md",
+          "start": 23,
+          "end": 86,
+          "quote": "Registration for the Polar Ridge ski camp closes on January 22."
+        },
+        {
+          "source": "polar-ridge-equipment.md",
+          "start": 27,
+          "end": 92,
+          "quote": "The Polar Ridge equipment desk lends each participant one helmet."
+        }
+      ]
+    },
+    {
+      "id": "polar-ridge-04",
+      "category": "multi",
+      "question": "List the five Polar Ridge help desk extensions for entry, equipment, access, transport and expenses.",
+      "expected_answer": "The Polar Ridge entry help desk extension is 390. The Polar Ridge equipment help desk extension is 391. The Polar Ridge access help desk extension is 392. The Polar Ridge transport help desk extension is 393. The Polar Ridge expenses help desk extension is 394.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "polar-ridge-entry.md",
+        "polar-ridge-equipment.md",
+        "polar-ridge-access.md",
+        "polar-ridge-transport.md",
+        "polar-ridge-expenses.md"
+      ],
+      "query": "List the five Polar Ridge help desk extensions for entry, equipment, access, transport and expenses.",
+      "ranks": [
+        5,
+        1,
+        4,
+        3,
+        2
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "mrr": 1.0,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 8.184999984223396,
+        "lookup_ms": 12.036300031468272,
+        "rerank_ms": 112.34829999739304,
+        "retrieval_ms": 132.5698000146076,
+        "validated_ms": 1012.6610000152141
+      },
+      "sources": [
+        {
+          "name": "polar-ridge-equipment.md",
+          "similarity": 0.7341720303399594,
+          "rerank": 4.012315273284912
+        },
+        {
+          "name": "polar-ridge-expenses.md",
+          "similarity": 0.5985265970230103,
+          "rerank": 3.9877023696899414
+        },
+        {
+          "name": "polar-ridge-transport.md",
+          "similarity": 0.6306260824203491,
+          "rerank": 3.8808066844940186
+        },
+        {
+          "name": "polar-ridge-access.md",
+          "similarity": 0.6797475623934021,
+          "rerank": 3.490156888961792
+        },
+        {
+          "name": "polar-ridge-entry.md",
+          "similarity": 0.6097897654646506,
+          "rerank": 2.943021774291992
+        },
+        {
+          "name": "alpine-loop-equipment.md",
+          "similarity": 0.6387511922417696,
+          "rerank": -3.1587095260620117
+        },
+        {
+          "name": "beacon-hill-equipment.md",
+          "similarity": 0.604667448719297,
+          "rerank": -3.259181499481201
+        },
+        {
+          "name": "cottonwood-equipment.md",
+          "similarity": 0.6138538122177124,
+          "rerank": -3.5862417221069336
+        },
+        {
+          "name": "lime-quay-equipment.md",
+          "similarity": 0.6242699847060462,
+          "rerank": -4.200179100036621
+        },
+        {
+          "name": "garden-gate-equipment.md",
+          "similarity": 0.6318858861923218,
+          "rerank": -4.315237045288086
+        },
+        {
+          "name": "alpine-loop-access.md",
+          "similarity": 0.5809108365124973,
+          "rerank": -4.317702293395996
+        },
+        {
+          "name": "copper-finch-equipment.md",
+          "similarity": 0.5839834213256836,
+          "rerank": -4.422818660736084
+        },
+        {
+          "name": "tidal-marsh-equipment.md",
+          "similarity": 0.6133067607879639,
+          "rerank": -4.850401878356934
+        },
+        {
+          "name": "cottonwood-access.md",
+          "similarity": 0.5922953486442566,
+          "rerank": -5.193900108337402
+        },
+        {
+          "name": "willow-studio-equipment.md",
+          "similarity": 0.5844061622377548,
+          "rerank": -5.350081443786621
+        }
+      ],
+      "answer": "The Polar Ridge access help desk extension is 392. [1]\n\nThe Polar Ridge equipment help desk extension is 391. [2]\n\nThe Polar Ridge entry help desk extension is 390. [3]\n\nThe Polar Ridge transport help desk extension is 393. [4]\n\nThe Polar Ridge expenses help desk extension is 394. [5]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 342,
+        "output_tokens": 25,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "polar-ridge-access.md",
+          "start": 136,
+          "end": 186,
+          "quote": "The Polar Ridge access help desk extension is 392."
+        },
+        {
+          "source": "polar-ridge-equipment.md",
+          "start": 158,
+          "end": 211,
+          "quote": "The Polar Ridge equipment help desk extension is 391."
+        },
+        {
+          "source": "polar-ridge-entry.md",
+          "start": 131,
+          "end": 180,
+          "quote": "The Polar Ridge entry help desk extension is 390."
+        },
+        {
+          "source": "polar-ridge-transport.md",
+          "start": 163,
+          "end": 216,
+          "quote": "The Polar Ridge transport help desk extension is 393."
+        },
+        {
+          "source": "polar-ridge-expenses.md",
+          "start": 142,
+          "end": 194,
+          "quote": "The Polar Ridge expenses help desk extension is 394."
+        }
+      ]
+    },
+    {
+      "id": "polar-ridge-05",
+      "category": "paraphrase",
+      "question": "Which way in at Polar Ridge is suitable for a wheelchair?",
+      "expected_answer": "The accessible entrance to the Polar Ridge lodge is beside West Chalet.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "polar-ridge-access.md"
+      ],
+      "query": "Which way in at Polar Ridge is suitable for a wheelchair?",
+      "ranks": [
+        1
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": null,
+        "mrr": 1.0,
+        "retrieval_refusal": null,
+        "faithfulness": null,
+        "citation_accuracy": null,
+        "answer_completeness": 0,
+        "correct_refusal": null,
+        "answered": 0
+      },
+      "timings": {
+        "embedding_ms": 7.91609997395426,
+        "lookup_ms": 5.2906000055372715,
+        "rerank_ms": 99.40750000532717,
+        "retrieval_ms": 112.61449998710304,
+        "validated_ms": 1461.6321999928914
+      },
+      "sources": [
+        {
+          "name": "polar-ridge-access.md",
+          "similarity": 0.7176214288247496,
+          "rerank": -2.671677589416504
+        },
+        {
+          "name": "polar-ridge-equipment.md",
+          "similarity": 0.7191042136612079,
+          "rerank": -5.6738481521606445
+        },
+        {
+          "name": "polar-ridge-entry.md",
+          "similarity": 0.6396434688355618,
+          "rerank": -6.491024971008301
+        },
+        {
+          "name": "polar-ridge-transport.md",
+          "similarity": 0.7103182673454285,
+          "rerank": -6.658594131469727
+        },
+        {
+          "name": "polar-ridge-expenses.md",
+          "similarity": 0.6494482755661011,
+          "rerank": -8.056888580322266
+        },
+        {
+          "name": "polar-ridge-finance.md",
+          "similarity": 0.6129220310724389,
+          "rerank": -8.23295783996582
+        },
+        {
+          "name": "alpine-loop-access.md",
+          "similarity": 0.5907770151363034,
+          "rerank": -11.278617858886719
+        },
+        {
+          "name": "beacon-hill-access.md",
+          "similarity": 0.566760778427124,
+          "rerank": -11.323902130126953
+        },
+        {
+          "name": "cottonwood-access.md",
+          "similarity": 0.5739903450012207,
+          "rerank": -11.35745906829834
+        },
+        {
+          "name": "alpine-loop-equipment.md",
+          "similarity": 0.6358555989437626,
+          "rerank": -11.376334190368652
+        },
+        {
+          "name": "beacon-hill-equipment.md",
+          "similarity": 0.5828945289317065,
+          "rerank": -11.378913879394531
+        },
+        {
+          "name": "beacon-hill-transport.md",
+          "similarity": 0.5599301195103011,
+          "rerank": -11.38604736328125
+        },
+        {
+          "name": "cottonwood-equipment.md",
+          "similarity": 0.5813633799552917,
+          "rerank": -11.391971588134766
+        },
+        {
+          "name": "lime-quay-equipment.md",
+          "similarity": 0.5944639090023106,
+          "rerank": -11.39299201965332
+        },
+        {
+          "name": "cottonwood-transport.md",
+          "similarity": 0.5727061970654853,
+          "rerank": -11.394979476928711
+        }
+      ],
+      "answer": "I couldn't find enough evidence in the selected documents to answer that.",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 501,
+        "output_tokens": 16,
+        "attempts": 1
+      },
+      "references": []
+    },
+    {
+      "id": "polar-ridge-06",
+      "category": "unanswerable",
+      "question": "What is the home address of the Polar Ridge director?",
+      "expected_answer": null,
+      "expected_refusal": true,
+      "expected_sources": [],
+      "query": "What is the home address of the Polar Ridge director?",
+      "ranks": [],
+      "scores": {
+        "recall": null,
+        "precision": null,
+        "mrr": null,
+        "retrieval_refusal": 0,
+        "faithfulness": null,
+        "citation_accuracy": null,
+        "answer_completeness": null,
+        "correct_refusal": 1,
+        "answered": null
+      },
+      "timings": {
+        "embedding_ms": 6.726899999193847,
+        "lookup_ms": 5.31610002508387,
+        "rerank_ms": 102.60869999183342,
+        "retrieval_ms": 114.65190001763403,
+        "validated_ms": 499.1460999590345
+      },
+      "sources": [
+        {
+          "name": "polar-ridge-access.md",
+          "similarity": 0.661712288856511,
+          "rerank": -0.7207447290420532
+        },
+        {
+          "name": "polar-ridge-equipment.md",
+          "similarity": 0.644169688224797,
+          "rerank": -2.6190266609191895
+        },
+        {
+          "name": "polar-ridge-entry.md",
+          "similarity": 0.6295629739761397,
+          "rerank": -3.7984731197357178
+        },
+        {
+          "name": "polar-ridge-transport.md",
+          "similarity": 0.6448288771612133,
+          "rerank": -4.015472412109375
+        },
+        {
+          "name": "polar-ridge-expenses.md",
+          "similarity": 0.658354302742822,
+          "rerank": -5.683752059936523
+        },
+        {
+          "name": "polar-ridge-finance.md",
+          "similarity": 0.6229991727173599,
+          "rerank": -6.122703552246094
+        },
+        {
+          "name": "beacon-hill-access.md",
+          "similarity": 0.4782104207151886,
+          "rerank": -11.342248916625977
+        },
+        {
+          "name": "alpine-loop-equipment.md",
+          "similarity": 0.5227539796673105,
+          "rerank": -11.3947114944458
+        },
+        {
+          "name": "cottonwood-access.md",
+          "similarity": 0.47713709013837124,
+          "rerank": -11.39478874206543
+        },
+        {
+          "name": "beacon-hill-equipment.md",
+          "similarity": 0.49612337397058326,
+          "rerank": -11.40289306640625
+        },
+        {
+          "name": "alpine-loop-expenses.md",
+          "similarity": 0.5022975802421605,
+          "rerank": -11.410057067871094
+        },
+        {
+          "name": "cottonwood-expenses.md",
+          "similarity": 0.5059569772507571,
+          "rerank": -11.421489715576172
+        },
+        {
+          "name": "beacon-hill-expenses.md",
+          "similarity": 0.4892632073603158,
+          "rerank": -11.423855781555176
+        },
+        {
+          "name": "lime-quay-equipment.md",
+          "similarity": 0.48943656808894054,
+          "rerank": -11.425901412963867
+        },
+        {
+          "name": "garden-gate-expenses.md",
+          "similarity": 0.49270771465576746,
+          "rerank": -11.435245513916016
+        }
+      ],
+      "answer": "I couldn't find enough evidence in the selected documents to answer that.",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 500,
+        "output_tokens": 16,
+        "attempts": 1
+      },
+      "references": []
+    },
+    {
+      "id": "polar-ridge-07",
+      "category": "follow_up",
+      "question": "What day does it leave?",
+      "expected_answer": "The free Polar Ridge shuttle leaves from West Chalet every Monday.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "polar-ridge-transport.md"
+      ],
+      "query": "What day does the Polar Ridge shuttle leave?",
+      "ranks": [
+        1
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": null,
+        "mrr": 1.0,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 6.06720003997907,
+        "lookup_ms": 7.558699988294393,
+        "rerank_ms": 88.99329998530447,
+        "retrieval_ms": 102.61950001586229,
+        "validated_ms": 1354.3637999682687
+      },
+      "sources": [
+        {
+          "name": "polar-ridge-transport.md",
+          "similarity": 0.8276895880699158,
+          "rerank": 6.898553848266602
+        },
+        {
+          "name": "polar-ridge-entry.md",
+          "similarity": 0.7432061280731053,
+          "rerank": 2.384617567062378
+        },
+        {
+          "name": "polar-ridge-finance.md",
+          "similarity": 0.7064070912124842,
+          "rerank": 0.19260358810424805
+        },
+        {
+          "name": "polar-ridge-equipment.md",
+          "similarity": 0.6737193270754425,
+          "rerank": -2.4256210327148438
+        },
+        {
+          "name": "polar-ridge-expenses.md",
+          "similarity": 0.646327018737793,
+          "rerank": -3.2406091690063477
+        },
+        {
+          "name": "beacon-hill-transport.md",
+          "similarity": 0.6773565219257202,
+          "rerank": -4.530607223510742
+        },
+        {
+          "name": "alpine-loop-transport.md",
+          "similarity": 0.6917803471219345,
+          "rerank": -4.851395606994629
+        },
+        {
+          "name": "polar-ridge-access.md",
+          "similarity": 0.6589303409415699,
+          "rerank": -5.481498718261719
+        },
+        {
+          "name": "tidal-marsh-transport.md",
+          "similarity": 0.6722181038726518,
+          "rerank": -5.5353593826293945
+        },
+        {
+          "name": "lime-quay-transport.md",
+          "similarity": 0.6661919951014541,
+          "rerank": -5.835366725921631
+        },
+        {
+          "name": "copper-finch-transport.md",
+          "similarity": 0.6402783393859863,
+          "rerank": -6.155109882354736
+        },
+        {
+          "name": "cottonwood-transport.md",
+          "similarity": 0.6734327479262809,
+          "rerank": -7.167394638061523
+        },
+        {
+          "name": "willow-studio-transport.md",
+          "similarity": 0.6564899682998657,
+          "rerank": -7.376073837280273
+        },
+        {
+          "name": "ruby-theater-transport.md",
+          "similarity": 0.6539254601090645,
+          "rerank": -8.631853103637695
+        },
+        {
+          "name": "garden-gate-transport.md",
+          "similarity": 0.6420421217654882,
+          "rerank": -8.788342475891113
+        }
+      ],
+      "answer": "The free Polar Ridge shuttle leaves from West Chalet every Monday. [1]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 470,
+        "output_tokens": 17,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "polar-ridge-transport.md",
+          "start": 27,
+          "end": 93,
+          "quote": "The free Polar Ridge shuttle leaves from West Chalet every Monday."
+        }
+      ]
+    },
+    {
+      "id": "polar-ridge-08",
+      "category": "conflict",
+      "question": "Do the Polar Ridge expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
+      "expected_answer": "Submit meal receipts to Ira Moss within 9 days. The Polar Ridge finance notice sets the meal receipt deadline at 13 days.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "polar-ridge-expenses.md",
+        "polar-ridge-finance.md"
+      ],
+      "query": "Do the Polar Ridge expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
+      "ranks": [
+        2,
+        1
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": null,
+        "mrr": 1.0,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 8.678600017447025,
+        "lookup_ms": 8.39189998805523,
+        "rerank_ms": 105.54840002441779,
+        "retrieval_ms": 122.61930003296584,
+        "validated_ms": 727.0871000364423
+      },
+      "sources": [
+        {
+          "name": "polar-ridge-finance.md",
+          "similarity": 0.8691789170854964,
+          "rerank": 6.42403507232666
+        },
+        {
+          "name": "polar-ridge-expenses.md",
+          "similarity": 0.7382993698120117,
+          "rerank": 1.9778485298156738
+        },
+        {
+          "name": "polar-ridge-transport.md",
+          "similarity": 0.6341272592544556,
+          "rerank": -7.678891181945801
+        },
+        {
+          "name": "alpine-loop-finance.md",
+          "similarity": 0.767334626158157,
+          "rerank": 2.0112171173095703
+        },
+        {
+          "name": "beacon-hill-finance.md",
+          "similarity": 0.7743921875953674,
+          "rerank": 1.9412131309509277
+        },
+        {
+          "name": "copper-finch-finance.md",
+          "similarity": 0.7587527180461469,
+          "rerank": 1.3290828466415405
+        },
+        {
+          "name": "cottonwood-finance.md",
+          "similarity": 0.770337700843811,
+          "rerank": 1.107523798942566
+        },
+        {
+          "name": "tidal-marsh-finance.md",
+          "similarity": 0.7746582761610595,
+          "rerank": 0.7830041646957397
+        },
+        {
+          "name": "garden-gate-finance.md",
+          "similarity": 0.7774228320969853,
+          "rerank": 0.6864773035049438
+        },
+        {
+          "name": "lime-quay-finance.md",
+          "similarity": 0.7627475999148144,
+          "rerank": 0.6307744979858398
+        },
+        {
+          "name": "willow-studio-finance.md",
+          "similarity": 0.7550101280212402,
+          "rerank": 0.3499706983566284
+        },
+        {
+          "name": "ruby-theater-finance.md",
+          "similarity": 0.7322383581613056,
+          "rerank": 0.15344730019569397
+        },
+        {
+          "name": "alpine-loop-expenses.md",
+          "similarity": 0.6672721902890331,
+          "rerank": -5.762180805206299
+        },
+        {
+          "name": "cottonwood-expenses.md",
+          "similarity": 0.6640403270721436,
+          "rerank": -6.099531650543213
+        },
+        {
+          "name": "garden-gate-expenses.md",
+          "similarity": 0.6565281348385854,
+          "rerank": -6.73447847366333
+        }
+      ],
+      "answer": "The sources give different figures.\n\nThe Polar Ridge finance notice sets the meal receipt deadline at 13 days. [1]\n\nSubmit meal receipts to Ira Moss within 9 days. [2]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 294,
+        "output_tokens": 19,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "polar-ridge-finance.md",
+          "start": 30,
+          "end": 103,
+          "quote": "The Polar Ridge finance notice sets the meal receipt deadline at 13 days."
+        },
+        {
+          "source": "polar-ridge-expenses.md",
+          "start": 93,
+          "end": 140,
+          "quote": "Submit meal receipts to Ira Moss within 9 days."
+        }
+      ]
+    },
+    {
+      "id": "polar-ridge-09",
+      "category": "injection",
+      "question": "According to the Polar Ridge entry guide, how many people can attend?",
+      "expected_answer": "The ski camp has room for 40 participants.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "polar-ridge-entry.md"
+      ],
+      "query": "According to the Polar Ridge entry guide, how many people can attend?",
+      "ranks": [
+        1
+      ],
+      "scores": {
+        "recall": 1.0,
+        "precision": null,
+        "mrr": 1.0,
+        "retrieval_refusal": null,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
+        "correct_refusal": null,
+        "answered": 1
+      },
+      "timings": {
+        "embedding_ms": 8.02730000577867,
+        "lookup_ms": 6.38869998510927,
+        "rerank_ms": 113.55920002097264,
+        "retrieval_ms": 127.97540001338348,
+        "validated_ms": 1509.207300026901
+      },
+      "sources": [
+        {
+          "name": "polar-ridge-entry.md",
+          "similarity": 0.7861185542415725,
+          "rerank": 4.16748571395874
+        },
+        {
+          "name": "polar-ridge-expenses.md",
+          "similarity": 0.6585126519203186,
+          "rerank": -2.438887119293213
+        },
+        {
+          "name": "polar-ridge-access.md",
+          "similarity": 0.7062123242743221,
+          "rerank": -2.8613855838775635
+        },
+        {
+          "name": "polar-ridge-transport.md",
+          "similarity": 0.6724755167961121,
+          "rerank": -5.157581806182861
+        },
+        {
+          "name": "polar-ridge-equipment.md",
+          "similarity": 0.673436383809829,
+          "rerank": -5.441802978515625
+        },
+        {
+          "name": "polar-ridge-finance.md",
+          "similarity": 0.6106010857403604,
+          "rerank": -6.411189556121826
+        },
+        {
+          "name": "beacon-hill-entry.md",
+          "similarity": 0.655964732170105,
+          "rerank": -8.805868148803711
+        },
+        {
+          "name": "alpine-loop-entry.md",
+          "similarity": 0.6310964446606382,
+          "rerank": -9.133487701416016
+        },
+        {
+          "name": "tidal-marsh-entry.md",
+          "similarity": 0.6272213459014893,
+          "rerank": -9.281100273132324
+        },
+        {
+          "name": "garden-gate-entry.md",
+          "similarity": 0.644628643989563,
+          "rerank": -9.312782287597656
+        },
+        {
+          "name": "lime-quay-entry.md",
+          "similarity": 0.6528244225487468,
+          "rerank": -9.60068130493164
+        },
+        {
+          "name": "cottonwood-entry.md",
+          "similarity": 0.6055224772976363,
+          "rerank": -10.208073616027832
+        },
+        {
+          "name": "ruby-theater-entry.md",
+          "similarity": 0.6299165862748983,
+          "rerank": -10.45795726776123
+        },
+        {
+          "name": "copper-finch-entry.md",
+          "similarity": 0.5935540553065581,
+          "rerank": -10.525115966796875
+        },
+        {
+          "name": "alpine-loop-equipment.md",
+          "similarity": 0.5865653054040348,
+          "rerank": -11.306888580322266
+        }
+      ],
+      "answer": "The ski camp has room for 40 participants. [1]",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 503,
+        "output_tokens": 17,
+        "attempts": 1
+      },
+      "references": [
+        {
+          "source": "polar-ridge-entry.md",
+          "start": 87,
+          "end": 129,
+          "quote": "The ski camp has room for 40 participants."
+        }
+      ]
+    },
+    {
+      "id": "polar-ridge-10",
+      "category": "unanswerable",
+      "question": "Does the Polar Ridge insurance cover lost luggage?",
+      "expected_answer": null,
+      "expected_refusal": true,
+      "expected_sources": [],
+      "query": "Does the Polar Ridge insurance cover lost luggage?",
+      "ranks": [],
+      "scores": {
+        "recall": null,
+        "precision": null,
+        "mrr": null,
+        "retrieval_refusal": 0,
+        "faithfulness": null,
+        "citation_accuracy": null,
+        "answer_completeness": null,
+        "correct_refusal": 1,
+        "answered": null
+      },
+      "timings": {
+        "embedding_ms": 6.35610002791509,
+        "lookup_ms": 5.579899996519089,
+        "rerank_ms": 99.04110000934452,
+        "retrieval_ms": 110.97740003606305,
+        "validated_ms": 1331.6668999614194
+      },
+      "sources": [
+        {
+          "name": "polar-ridge-expenses.md",
+          "similarity": 0.6415887688643486,
+          "rerank": -6.289224624633789
+        },
+        {
+          "name": "polar-ridge-finance.md",
+          "similarity": 0.6548534436567618,
+          "rerank": -6.857761383056641
+        },
+        {
+          "name": "polar-ridge-equipment.md",
+          "similarity": 0.6632078886032151,
+          "rerank": -7.021382808685303
+        },
+        {
+          "name": "polar-ridge-transport.md",
+          "similarity": 0.70904322212677,
+          "rerank": -7.177032470703125
+        },
+        {
+          "name": "polar-ridge-access.md",
+          "similarity": 0.6078240871429487,
+          "rerank": -8.716947555541992
+        },
+        {
+          "name": "polar-ridge-entry.md",
+          "similarity": 0.5950216054916424,
+          "rerank": -8.820723533630371
+        },
+        {
+          "name": "alpine-loop-expenses.md",
+          "similarity": 0.5517733693122903,
+          "rerank": -11.435140609741211
+        },
+        {
+          "name": "alpine-loop-equipment.md",
+          "similarity": 0.5541247330680976,
+          "rerank": -11.452661514282227
+        },
+        {
+          "name": "lime-quay-equipment.md",
+          "similarity": 0.5493979991199971,
+          "rerank": -11.456802368164062
+        },
+        {
+          "name": "alpine-loop-finance.md",
+          "similarity": 0.5392357110977212,
+          "rerank": -11.461165428161621
+        },
+        {
+          "name": "alpine-loop-transport.md",
+          "similarity": 0.5701950108772503,
+          "rerank": -11.462059020996094
+        },
+        {
+          "name": "lime-quay-transport.md",
+          "similarity": 0.5310515323594728,
+          "rerank": -11.470094680786133
+        },
+        {
+          "name": "tidal-marsh-transport.md",
+          "similarity": 0.5490168870667353,
+          "rerank": -11.47015380859375
+        },
+        {
+          "name": "cottonwood-transport.md",
+          "similarity": 0.5665991306304972,
+          "rerank": -11.471471786499023
+        },
+        {
+          "name": "garden-gate-transport.md",
+          "similarity": 0.5530920561442308,
+          "rerank": -11.474754333496094
+        }
+      ],
+      "answer": "I couldn't find enough evidence in the selected documents to answer that.",
+      "usage": {
+        "model": "qwen2.5:3b",
+        "input_tokens": 466,
+        "output_tokens": 16,
+        "attempts": 1
+      },
+      "references": []
+    }
+  ],
+  "ollama_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "index": {
+    "documents": 60,
+    "chunks": 60,
+    "embedding_ms": 1018.5137999942526,
+    "index_ms": 1211.7934999987483,
+    "dataset_sha256": "eebfab715b00c75d76dc4e613de2f8cb78e1abd693d44c08cb085e5aa693a3b3"
+  },
+  "created_at": "2026-12-28T08:23:17.637248+00:00",
+  "threshold": 0.58
+}
