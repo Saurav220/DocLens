@@ -4,6 +4,24 @@ from packages.rag.search import rewrite
 from tests.test_accounts import account
 
 
+def test_named_comparison_prioritizes_both_memos_before_top_k() -> None:
+    from packages.rag.search import rank_passages
+
+    rows = [
+        {"filename": f"{name}.md", "content": name, "rerank_score": 5 - i}
+        for i, name in enumerate(["Baker note", "Mason note", "Lane note", "Baker guide"])
+    ]
+    rank_passages("Do the Baker note and guide agree on the price?", rows)
+    assert [item["content"] for item in rows] == [
+        "Baker note",
+        "Baker guide",
+        "Mason note",
+        "Lane note",
+    ]
+    rank_passages("What is the price?", rows)
+    assert rows[1]["content"] == "Mason note"
+
+
 def test_followup_resolves_the_subject_without_repeating_the_question() -> None:
     assert (
         rewrite("What is the best time to visit it?", "How long is the Ridge Trail?")

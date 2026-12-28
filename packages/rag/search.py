@@ -12,6 +12,7 @@ from sqlalchemy.orm import Session
 
 from apps.api.database import settings
 from packages.rag import models
+from packages.rag.evidence import focus
 
 
 @dataclass
@@ -81,6 +82,16 @@ SCOPED = """ FROM chunks c JOIN document_versions v ON v.id=c.version_id
     AND c.embedding IS NOT NULL AND v.status='ready'"""
 
 
+def rank_passages(query: str, candidates: list[dict[str, Any]]) -> None:
+    """Keep other organizations' near-identical notices from crowding out a comparison."""
+    candidates.sort(key=lambda row: -row["rerank_score"])
+    if re.search(
+        r"\b(agree|disagree|compare|both|conflict|contradict|inconsistent)\b", query, re.IGNORECASE
+    ):
+        relevant = {id(row) for row in focus(query, candidates)}
+        candidates.sort(key=lambda row: id(row) not in relevant)
+
+
 def retrieve(
     db: Session,
     owner: UUID,
@@ -138,7 +149,7 @@ def retrieve(
         scores = models.rerank(query, [r["content"] for r in candidates])
         for entry, score in zip(candidates, scores, strict=True):
             entry["rerank_score"] = score
-        candidates.sort(key=lambda r: -r["rerank_score"])
+        rank_passages(query, candidates)
     minimum = settings.relevance_threshold if threshold is None else threshold
     matches = []
     for position, entry in enumerate(candidates, 1):

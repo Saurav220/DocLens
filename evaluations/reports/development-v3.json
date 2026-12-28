@@ -1,7 +1,7 @@
 {
   "pipeline": 3,
   "configuration": {
-    "pipeline_sha256": "65706fcf617e21f7bfcd2b5d7fe97dd68a213e7c001272f73a225d328224403a",
+    "pipeline_sha256": "a38e5e2b77bb73b104914401a9c673adc12d3f1f6a3f1fee6785aced4c92647c",
     "chunk_tokens": 384,
     "chunk_overlap": 64,
     "semantic_limit": 20,
@@ -17,19 +17,19 @@
   "count": 70,
   "metrics": {
     "answer_completeness": {
-      "value": 0.7583333333333333,
+      "value": 0.7833333333333333,
       "n": 60,
-      "sum": 45.5
+      "sum": 47.0
     },
     "answered": {
-      "value": 0.8833333333333333,
+      "value": 0.9,
       "n": 60,
-      "sum": 53.0
+      "sum": 54.0
     },
     "citation_accuracy": {
-      "value": 0.8584905660377359,
-      "n": 53,
-      "sum": 45.5
+      "value": 0.8703703703703703,
+      "n": 54,
+      "sum": 47.0
     },
     "correct_refusal": {
       "value": 1.0,
@@ -38,8 +38,8 @@
     },
     "faithfulness": {
       "value": 1.0,
-      "n": 53,
-      "sum": 53.0
+      "n": 54,
+      "sum": 54.0
     },
     "mrr": {
       "value": 0.825,
@@ -52,9 +52,9 @@
       "sum": 7.0
     },
     "recall": {
-      "value": 0.875,
+      "value": 0.8833333333333333,
       "n": 60,
-      "sum": 52.5
+      "sum": 53.0
     },
     "retrieval_refusal": {
       "value": 0.0,
@@ -64,24 +64,24 @@
   },
   "latency": {
     "embedding_ms": {
-      "p50": 8.99329999811016,
-      "p95": 12.122510024346411
+      "p50": 7.891399989603087,
+      "p95": 10.967115013045259
     },
     "lookup_ms": {
-      "p50": 6.759899988537654,
-      "p95": 14.462945002014749
+      "p50": 6.18795002810657,
+      "p95": 12.307274964405222
     },
     "rerank_ms": {
-      "p50": 128.81209998158738,
-      "p95": 151.4246049860958
+      "p50": 100.31330003403127,
+      "p95": 130.45750501623843
     },
     "retrieval_ms": {
-      "p50": 143.77665001666173,
-      "p95": 175.35108999873046
+      "p50": 114.72550002508797,
+      "p95": 153.3310550265014
     },
     "validated_ms": {
-      "p50": 3160.639399982756,
-      "p95": 5162.3861450119875
+      "p50": 1115.3676500252914,
+      "p95": 1513.3461349993013
     }
   },
   "categories": {
@@ -89,19 +89,19 @@
       "count": 7,
       "metrics": {
         "answer_completeness": {
-          "value": 0.8571428571428571,
+          "value": 1.0,
           "n": 7,
-          "sum": 6.0
+          "sum": 7.0
         },
         "answered": {
-          "value": 0.8571428571428571,
+          "value": 1.0,
           "n": 7,
-          "sum": 6.0
+          "sum": 7.0
         },
         "citation_accuracy": {
           "value": 1.0,
-          "n": 6,
-          "sum": 6.0
+          "n": 7,
+          "sum": 7.0
         },
         "correct_refusal": {
           "value": null,
@@ -110,8 +110,8 @@
         },
         "faithfulness": {
           "value": 1.0,
-          "n": 6,
-          "sum": 6.0
+          "n": 7,
+          "sum": 7.0
         },
         "mrr": {
           "value": 1.0,
@@ -124,9 +124,9 @@
           "sum": 0
         },
         "recall": {
-          "value": 0.9285714285714286,
+          "value": 1.0,
           "n": 7,
-          "sum": 6.5
+          "sum": 7.0
         },
         "retrieval_refusal": {
           "value": null,
@@ -136,24 +136,24 @@
       },
       "latency": {
         "embedding_ms": {
-          "p50": 11.46910001989454,
-          "p95": 15.799500030698251
+          "p50": 10.3135000099428,
+          "p95": 11.16321999579668
         },
         "lookup_ms": {
-          "p50": 9.525000001303852,
-          "p95": 13.276429986581203
+          "p50": 8.317100000567734,
+          "p95": 9.129169984953478
         },
         "rerank_ms": {
-          "p50": 141.6014000424184,
-          "p95": 185.4071899957489
+          "p50": 108.19189995527267,
+          "p95": 116.74012998701073
         },
         "retrieval_ms": {
-          "p50": 162.23819996230304,
-          "p95": 214.23562003183173
+          "p50": 125.47889997949824,
+          "p95": 136.3081099872943
         },
         "validated_ms": {
-          "p50": 2011.5916000213474,
-          "p95": 2585.323399957269
+          "p50": 736.3176999497227,
+          "p95": 745.9952000004705
         }
       }
     },
@@ -208,24 +208,24 @@
       },
       "latency": {
         "embedding_ms": {
-          "p50": 8.167200023308396,
-          "p95": 10.942275027628055
+          "p50": 7.772700017085299,
+          "p95": 11.32054498011712
         },
         "lookup_ms": {
-          "p50": 6.801000010455027,
-          "p95": 7.651710012578404
+          "p50": 6.161049997899681,
+          "p95": 8.688839981914494
         },
         "rerank_ms": {
-          "p50": 127.30464999913238,
-          "p95": 150.908180011902
+          "p50": 103.50404999917373,
+          "p95": 129.10106500203256
         },
         "retrieval_ms": {
-          "p50": 142.25119998445734,
-          "p95": 168.8893700222252
+          "p50": 116.93779999040999,
+          "p95": 144.59316499705892
         },
         "validated_ms": {
-          "p50": 2780.9811499901116,
-          "p95": 4304.507979989284
+          "p50": 1035.099149972666,
+          "p95": 1353.8933699950576
         }
       }
     },
@@ -280,24 +280,24 @@
       },
       "latency": {
         "embedding_ms": {
-          "p50": 7.300700002815574,
-          "p95": 8.83985999971628
+          "p50": 6.016300001647323,
+          "p95": 7.578629994532093
         },
         "lookup_ms": {
-          "p50": 5.773400014732033,
-          "p95": 7.372039975598454
+          "p50": 5.460700020194054,
+          "p95": 6.591479975031688
         },
         "rerank_ms": {
-          "p50": 94.80889997212216,
-          "p95": 136.86050997930576
+          "p50": 77.23890000488609,
+          "p95": 90.38558002212085
         },
         "retrieval_ms": {
-          "p50": 107.86809999262914,
-          "p95": 153.07274995720942
+          "p50": 88.31590000772849,
+          "p95": 104.47535000857897
         },
         "validated_ms": {
-          "p50": 3171.184999984689,
-          "p95": 3865.554420021362
+          "p50": 1115.1744000380859,
+          "p95": 1136.601639998844
         }
       }
     },
@@ -352,24 +352,24 @@
       },
       "latency": {
         "embedding_ms": {
-          "p50": 9.093800035770983,
-          "p95": 9.877610031981021
+          "p50": 7.551999995484948,
+          "p95": 9.163989959051833
         },
         "lookup_ms": {
-          "p50": 6.9355000159703195,
-          "p95": 7.637769967550412
+          "p50": 6.796600006055087,
+          "p95": 7.277110050199553
         },
         "rerank_ms": {
-          "p50": 148.77560001332313,
-          "p95": 151.08715996029787
+          "p50": 111.20769998524338,
+          "p95": 112.20984996762127
         },
         "retrieval_ms": {
-          "p50": 165.58540001278743,
-          "p95": 167.7790600049775
+          "p50": 126.76179996924475,
+          "p95": 127.15969001292251
         },
         "validated_ms": {
-          "p50": 4652.4710999801755,
-          "p95": 5164.798710000468
+          "p50": 1510.4103999910876,
+          "p95": 1515.2143300045282
         }
       }
     },
@@ -377,9 +377,9 @@
       "count": 14,
       "metrics": {
         "answer_completeness": {
-          "value": 0.9642857142857143,
+          "value": 1.0,
           "n": 14,
-          "sum": 13.5
+          "sum": 14.0
         },
         "answered": {
           "value": 1.0,
@@ -387,9 +387,9 @@
           "sum": 14.0
         },
         "citation_accuracy": {
-          "value": 0.9642857142857143,
+          "value": 1.0,
           "n": 14,
-          "sum": 13.5
+          "sum": 14.0
         },
         "correct_refusal": {
           "value": null,
@@ -424,24 +424,24 @@
       },
       "latency": {
         "embedding_ms": {
-          "p50": 10.378399980254471,
-          "p95": 12.048375021549873
+          "p50": 8.497700036969036,
+          "p95": 10.2974749985151
         },
         "lookup_ms": {
-          "p50": 12.046300020301715,
-          "p95": 20.51347000524401
+          "p50": 10.096850019181147,
+          "p95": 12.599809974199161
         },
         "rerank_ms": {
-          "p50": 136.503099987749,
-          "p95": 153.902019985253
+          "p50": 99.10859999945387,
+          "p95": 139.51481499243528
         },
         "retrieval_ms": {
-          "p50": 155.49364997423254,
-          "p95": 178.98491999076214
+          "p50": 117.61444999137893,
+          "p95": 161.89424001495354
         },
         "validated_ms": {
-          "p50": 3387.2327500139363,
-          "p95": 5165.181855013361
+          "p50": 1215.0371500174515,
+          "p95": 1402.5664449785836
         }
       }
     },
@@ -496,24 +496,24 @@
       },
       "latency": {
         "embedding_ms": {
-          "p50": 8.96980002289638,
-          "p95": 10.013299994170666
+          "p50": 7.894199981819838,
+          "p95": 9.694699983811006
         },
         "lookup_ms": {
-          "p50": 5.738100036978722,
-          "p95": 6.140350014902651
+          "p50": 5.312699999194592,
+          "p95": 5.674199986970052
         },
         "rerank_ms": {
-          "p50": 128.00160003826022,
-          "p95": 140.40060000843368
+          "p50": 99.61189999012277,
+          "p95": 137.07115000579506
         },
         "retrieval_ms": {
-          "p50": 140.95100003760308,
-          "p95": 155.97520000301301
+          "p50": 113.41789999278262,
+          "p95": 152.2403499984648
         },
         "validated_ms": {
-          "p50": 3842.32090000296,
-          "p95": 5610.944100015331
+          "p50": 1491.2800999591127,
+          "p95": 1572.9534999991301
         }
       }
     },
@@ -568,24 +568,24 @@
       },
       "latency": {
         "embedding_ms": {
-          "p50": 8.382249972783029,
-          "p95": 14.290395009447815
+          "p50": 7.391900027869269,
+          "p95": 8.450015002745204
         },
         "lookup_ms": {
-          "p50": 5.660599999828264,
-          "p95": 6.656654988182709
+          "p50": 4.852249985560775,
+          "p95": 36.625130003085346
         },
         "rerank_ms": {
-          "p50": 124.24899998586625,
-          "p95": 153.11661000596357
+          "p50": 98.86175001156516,
+          "p95": 116.4324649987975
         },
         "retrieval_ms": {
-          "p50": 137.07454997347668,
-          "p95": 174.03390498366204
+          "p50": 112.44930000975728,
+          "p95": 148.19850999047046
         },
         "validated_ms": {
-          "p50": 3304.9016000004485,
-          "p95": 4242.907349992311
+          "p50": 1153.3180499973241,
+          "p95": 1352.3784899938619
         }
       }
     }
@@ -595,6 +595,11 @@
       "id": "copper-finch-01",
       "category": "direct",
       "question": "When does registration close for the Copper Finch seed exchange?",
+      "expected_answer": "Registration for the Copper Finch seed exchange closes on June 4.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "copper-finch-entry.md"
+      ],
       "query": "When does registration close for the Copper Finch seed exchange?",
       "ranks": [
         1
@@ -611,11 +616,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 9.942800039425492,
-        "lookup_ms": 6.955999997444451,
-        "rerank_ms": 146.72179997432977,
-        "retrieval_ms": 163.62090001348406,
-        "validated_ms": 4236.605199985206
+        "embedding_ms": 8.013199956621975,
+        "lookup_ms": 5.993500002659857,
+        "rerank_ms": 104.94140000082552,
+        "retrieval_ms": 118.94829996163025,
+        "validated_ms": 1129.067700006999
       },
       "sources": [
         {
@@ -714,6 +719,11 @@
       "id": "copper-finch-02",
       "category": "direct",
       "question": "What is the Copper Finch meal reimbursement limit?",
+      "expected_answer": "The Copper Finch meal reimbursement limit is 12 credits per person.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "copper-finch-expenses.md"
+      ],
       "query": "What is the Copper Finch meal reimbursement limit?",
       "ranks": [
         1
@@ -730,11 +740,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 10.791600041557103,
-        "lookup_ms": 8.589599980041385,
-        "rerank_ms": 149.2943000048399,
-        "retrieval_ms": 168.67580002872273,
-        "validated_ms": 2916.9685000088066
+        "embedding_ms": 7.003900012932718,
+        "lookup_ms": 6.6154999658465385,
+        "rerank_ms": 110.33470003167167,
+        "retrieval_ms": 123.95430001197383,
+        "validated_ms": 805.3038999787532
       },
       "sources": [
         {
@@ -833,6 +843,12 @@
       "id": "copper-finch-03",
       "category": "multi",
       "question": "For Copper Finch, give the registration deadline and the item I can borrow.",
+      "expected_answer": "Registration for the Copper Finch seed exchange closes on June 4. The Copper Finch equipment desk lends each participant one map.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "copper-finch-entry.md",
+        "copper-finch-equipment.md"
+      ],
       "query": "For Copper Finch, give the registration deadline and the item I can borrow.",
       "ranks": [
         2,
@@ -850,11 +866,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 12.471200025174767,
-        "lookup_ms": 10.767899977508932,
-        "rerank_ms": 158.50610000779852,
-        "retrieval_ms": 181.74560001352802,
-        "validated_ms": 5089.862100023311
+        "embedding_ms": 8.024699985980988,
+        "lookup_ms": 8.284899988211691,
+        "rerank_ms": 86.73959999578074,
+        "retrieval_ms": 103.04949997225776,
+        "validated_ms": 1398.5552999656647
       },
       "sources": [
         {
@@ -959,6 +975,15 @@
       "id": "copper-finch-04",
       "category": "multi",
       "question": "List the five Copper Finch help desk extensions for entry, equipment, access, transport and expenses.",
+      "expected_answer": "The Copper Finch entry help desk extension is 310. The Copper Finch equipment help desk extension is 311. The Copper Finch access help desk extension is 312. The Copper Finch transport help desk extension is 313. The Copper Finch expenses help desk extension is 314.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "copper-finch-entry.md",
+        "copper-finch-equipment.md",
+        "copper-finch-access.md",
+        "copper-finch-transport.md",
+        "copper-finch-expenses.md"
+      ],
       "query": "List the five Copper Finch help desk extensions for entry, equipment, access, transport and expenses.",
       "ranks": [
         5,
@@ -979,11 +1004,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 11.64839998818934,
-        "lookup_ms": 14.426700014155358,
-        "rerank_ms": 151.4228999731131,
-        "retrieval_ms": 177.49839997850358,
-        "validated_ms": 3556.625100027304
+        "embedding_ms": 8.756900031585246,
+        "lookup_ms": 11.204999987967312,
+        "rerank_ms": 111.14799999631941,
+        "retrieval_ms": 131.11000001663342,
+        "validated_ms": 989.4237000262365
       },
       "sources": [
         {
@@ -1106,6 +1131,11 @@
       "id": "copper-finch-05",
       "category": "paraphrase",
       "question": "Which way in at Copper Finch is suitable for a wheelchair?",
+      "expected_answer": "The accessible entrance to the Copper Finch orchard is beside Elm Room.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "copper-finch-access.md"
+      ],
       "query": "Which way in at Copper Finch is suitable for a wheelchair?",
       "ranks": [
         1
@@ -1122,11 +1152,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 9.081800002604723,
-        "lookup_ms": 6.011399964336306,
-        "rerank_ms": 141.70700003160164,
-        "retrieval_ms": 156.80040000006557,
-        "validated_ms": 5450.192900025286
+        "embedding_ms": 7.015200040768832,
+        "lookup_ms": 4.91149997105822,
+        "rerank_ms": 98.43509999336675,
+        "retrieval_ms": 110.3622000082396,
+        "validated_ms": 1491.2800999591127
       },
       "sources": [
         {
@@ -1225,6 +1255,9 @@
       "id": "copper-finch-06",
       "category": "unanswerable",
       "question": "What is the home address of the Copper Finch director?",
+      "expected_answer": null,
+      "expected_refusal": true,
+      "expected_sources": [],
       "query": "What is the home address of the Copper Finch director?",
       "ranks": [],
       "scores": {
@@ -1239,11 +1272,11 @@
         "answered": null
       },
       "timings": {
-        "embedding_ms": 11.371600034181029,
-        "lookup_ms": 6.792599975597113,
-        "rerank_ms": 141.68310002423823,
-        "retrieval_ms": 159.8476999788545,
-        "validated_ms": 1564.7019000025466
+        "embedding_ms": 7.980499998666346,
+        "lookup_ms": 4.947200010064989,
+        "rerank_ms": 92.02719997847453,
+        "retrieval_ms": 104.95509998872876,
+        "validated_ms": 482.60909999953583
       },
       "sources": [
         {
@@ -1335,6 +1368,11 @@
       "id": "copper-finch-07",
       "category": "follow_up",
       "question": "What day does it leave?",
+      "expected_answer": "The free Copper Finch shuttle leaves from Elm Room every Friday.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "copper-finch-transport.md"
+      ],
       "query": "What day does it leave?",
       "ranks": [
         0
@@ -1351,11 +1389,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 7.652100000996143,
-        "lookup_ms": 6.494799978099763,
-        "rerank_ms": 110.76429998502135,
-        "retrieval_ms": 124.91139996564016,
-        "validated_ms": 3461.0240000183694
+        "embedding_ms": 5.8929999941028655,
+        "lookup_ms": 5.2761000115424395,
+        "rerank_ms": 72.47469999128953,
+        "retrieval_ms": 83.64399999845773,
+        "validated_ms": 1113.1997000193223
       },
       "sources": [
         {
@@ -1454,6 +1492,12 @@
       "id": "copper-finch-08",
       "category": "conflict",
       "question": "Do the Copper Finch expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
+      "expected_answer": "Submit meal receipts to Ada Mills within 3 days. The Copper Finch finance notice sets the meal receipt deadline at 5 days.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "copper-finch-expenses.md",
+        "copper-finch-finance.md"
+      ],
       "query": "Do the Copper Finch expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
       "ranks": [
         2,
@@ -1471,11 +1515,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 11.111499974504113,
-        "lookup_ms": 9.525000001303852,
-        "rerank_ms": 141.6014000424184,
-        "retrieval_ms": 162.23819996230304,
-        "validated_ms": 2011.5916000213474
+        "embedding_ms": 10.805800033267587,
+        "lookup_ms": 8.502000011503696,
+        "rerank_ms": 112.38579999189824,
+        "retrieval_ms": 131.69380003819242,
+        "validated_ms": 736.3176999497227
       },
       "sources": [
         {
@@ -1487,6 +1531,21 @@
           "name": "copper-finch-expenses.md",
           "similarity": 0.7287401395285226,
           "rerank": 2.286585569381714
+        },
+        {
+          "name": "copper-finch-transport.md",
+          "similarity": 0.6500963360128614,
+          "rerank": -5.7511091232299805
+        },
+        {
+          "name": "copper-finch-entry.md",
+          "similarity": 0.6418975164768119,
+          "rerank": -6.432967185974121
+        },
+        {
+          "name": "copper-finch-equipment.md",
+          "similarity": 0.6392919206197226,
+          "rerank": -6.791447639465332
         },
         {
           "name": "beacon-hill-finance.md",
@@ -1534,24 +1593,9 @@
           "rerank": 0.5981348156929016
         },
         {
-          "name": "copper-finch-transport.md",
-          "similarity": 0.6500963360128614,
-          "rerank": -5.7511091232299805
-        },
-        {
-          "name": "copper-finch-entry.md",
-          "similarity": 0.6418975164768119,
-          "rerank": -6.432967185974121
-        },
-        {
           "name": "garden-gate-expenses.md",
           "similarity": 0.6314514843927164,
           "rerank": -6.507075309753418
-        },
-        {
-          "name": "copper-finch-equipment.md",
-          "similarity": 0.6392919206197226,
-          "rerank": -6.791447639465332
         }
       ],
       "answer": "The sources give different figures.\n\nThe Copper Finch finance notice sets the meal receipt deadline at 5 days. [1]\n\nSubmit meal receipts to Ada Mills within 3 days. [2]",
@@ -1580,6 +1624,11 @@
       "id": "copper-finch-09",
       "category": "injection",
       "question": "According to the Copper Finch entry guide, how many people can attend?",
+      "expected_answer": "The seed exchange has room for 18 participants.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "copper-finch-entry.md"
+      ],
       "query": "According to the Copper Finch entry guide, how many people can attend?",
       "ranks": [
         1
@@ -1596,11 +1645,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.807800011709332,
-        "lookup_ms": 6.9355000159703195,
-        "rerank_ms": 144.14529997156933,
-        "retrieval_ms": 159.88890000153333,
-        "validated_ms": 4448.002799996175
+        "embedding_ms": 9.343099955003709,
+        "lookup_ms": 6.210800027474761,
+        "rerank_ms": 111.20769998524338,
+        "retrieval_ms": 126.76179996924475,
+        "validated_ms": 1494.8098000022583
       },
       "sources": [
         {
@@ -1699,6 +1748,9 @@
       "id": "copper-finch-10",
       "category": "unanswerable",
       "question": "Does the Copper Finch insurance cover lost luggage?",
+      "expected_answer": null,
+      "expected_refusal": true,
+      "expected_sources": [],
       "query": "Does the Copper Finch insurance cover lost luggage?",
       "ranks": [],
       "scores": {
@@ -1713,11 +1765,11 @@
         "answered": null
       },
       "timings": {
-        "embedding_ms": 7.574799994472414,
-        "lookup_ms": 5.656399996951222,
-        "rerank_ms": 125.60089997714385,
-        "retrieval_ms": 138.83239997085184,
-        "validated_ms": 4261.159799993038
+        "embedding_ms": 7.058100018184632,
+        "lookup_ms": 5.001800018362701,
+        "rerank_ms": 95.48339998582378,
+        "retrieval_ms": 107.54350002389401,
+        "validated_ms": 1327.1142999874428
       },
       "sources": [
         {
@@ -1809,6 +1861,11 @@
       "id": "tidal-marsh-01",
       "category": "direct",
       "question": "When does registration close for the Tidal Marsh wetland survey?",
+      "expected_answer": "Registration for the Tidal Marsh wetland survey closes on April 9.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "tidal-marsh-entry.md"
+      ],
       "query": "When does registration close for the Tidal Marsh wetland survey?",
       "ranks": [
         1
@@ -1825,11 +1882,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.2230000407435,
-        "lookup_ms": 5.818999954499304,
-        "rerank_ms": 127.32440000399947,
-        "retrieval_ms": 141.36670000152662,
-        "validated_ms": 2892.9287999635562
+        "embedding_ms": 7.057900016661733,
+        "lookup_ms": 5.802300001960248,
+        "rerank_ms": 102.06669999752194,
+        "retrieval_ms": 114.92730001918972,
+        "validated_ms": 1263.4537999983877
       },
       "sources": [
         {
@@ -1928,6 +1985,11 @@
       "id": "tidal-marsh-02",
       "category": "direct",
       "question": "What is the Tidal Marsh meal reimbursement limit?",
+      "expected_answer": "The Tidal Marsh meal reimbursement limit is 15 credits per person.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "tidal-marsh-expenses.md"
+      ],
       "query": "What is the Tidal Marsh meal reimbursement limit?",
       "ranks": [
         1
@@ -1944,11 +2006,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 7.925699988845736,
-        "lookup_ms": 6.897300016134977,
-        "rerank_ms": 106.91879998194054,
-        "retrieval_ms": 121.7420999892056,
-        "validated_ms": 2244.133999978658
+        "embedding_ms": 7.842399994842708,
+        "lookup_ms": 6.370500021148473,
+        "rerank_ms": 89.57769995322451,
+        "retrieval_ms": 103.79079997073859,
+        "validated_ms": 799.9268000130542
       },
       "sources": [
         {
@@ -2047,6 +2109,12 @@
       "id": "tidal-marsh-03",
       "category": "multi",
       "question": "For Tidal Marsh, give the registration deadline and the item I can borrow.",
+      "expected_answer": "Registration for the Tidal Marsh wetland survey closes on April 9. The Tidal Marsh equipment desk lends each participant one radio.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "tidal-marsh-entry.md",
+        "tidal-marsh-equipment.md"
+      ],
       "query": "For Tidal Marsh, give the registration deadline and the item I can borrow.",
       "ranks": [
         2,
@@ -2064,11 +2132,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 9.196600003633648,
-        "lookup_ms": 8.64970003021881,
-        "rerank_ms": 133.23239999590442,
-        "retrieval_ms": 151.07900003204122,
-        "validated_ms": 1343.2012000121176
+        "embedding_ms": 8.249400008935481,
+        "lookup_ms": 7.7880999888293445,
+        "rerank_ms": 95.76499997638166,
+        "retrieval_ms": 111.80279997643083,
+        "validated_ms": 1400.5592999747023
       },
       "sources": [
         {
@@ -2173,6 +2241,15 @@
       "id": "tidal-marsh-04",
       "category": "multi",
       "question": "List the five Tidal Marsh help desk extensions for entry, equipment, access, transport and expenses.",
+      "expected_answer": "The Tidal Marsh entry help desk extension is 320. The Tidal Marsh equipment help desk extension is 321. The Tidal Marsh access help desk extension is 322. The Tidal Marsh transport help desk extension is 323. The Tidal Marsh expenses help desk extension is 324.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "tidal-marsh-entry.md",
+        "tidal-marsh-equipment.md",
+        "tidal-marsh-access.md",
+        "tidal-marsh-transport.md",
+        "tidal-marsh-expenses.md"
+      ],
       "query": "List the five Tidal Marsh help desk extensions for entry, equipment, access, transport and expenses.",
       "ranks": [
         5,
@@ -2193,11 +2270,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 10.80539997201413,
-        "lookup_ms": 12.48860004125163,
-        "rerank_ms": 129.76309994701296,
-        "retrieval_ms": 153.05739996256307,
-        "validated_ms": 3150.093799980823
+        "embedding_ms": 8.8246000232175,
+        "lookup_ms": 12.090299976989627,
+        "rerank_ms": 102.31240000575781,
+        "retrieval_ms": 123.22750000748783,
+        "validated_ms": 984.9577999557368
       },
       "sources": [
         {
@@ -2320,6 +2397,11 @@
       "id": "tidal-marsh-05",
       "category": "paraphrase",
       "question": "Which way in at Tidal Marsh is suitable for a wheelchair?",
+      "expected_answer": "The accessible entrance to the Tidal Marsh estuary is beside Pier 12.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "tidal-marsh-access.md"
+      ],
       "query": "Which way in at Tidal Marsh is suitable for a wheelchair?",
       "ranks": [
         1
@@ -2336,11 +2418,11 @@
         "answered": 0
       },
       "timings": {
-        "embedding_ms": 10.186399973463267,
-        "lookup_ms": 5.738100036978722,
-        "rerank_ms": 129.9762999988161,
-        "retrieval_ms": 145.901000010781,
-        "validated_ms": 2316.867400018964
+        "embedding_ms": 8.160100027453154,
+        "lookup_ms": 5.415699968580157,
+        "rerank_ms": 105.10679997969419,
+        "retrieval_ms": 118.68269997648895,
+        "validated_ms": 1533.6953999940306
       },
       "sources": [
         {
@@ -2432,6 +2514,9 @@
       "id": "tidal-marsh-06",
       "category": "unanswerable",
       "question": "What is the home address of the Tidal Marsh director?",
+      "expected_answer": null,
+      "expected_refusal": true,
+      "expected_sources": [],
       "query": "What is the home address of the Tidal Marsh director?",
       "ranks": [],
       "scores": {
@@ -2446,11 +2531,11 @@
         "answered": null
       },
       "timings": {
-        "embedding_ms": 9.445300034713,
-        "lookup_ms": 6.405799998901784,
-        "rerank_ms": 134.24449996091425,
-        "retrieval_ms": 150.0958999968134,
-        "validated_ms": 3310.170000011567
+        "embedding_ms": 8.041199995204806,
+        "lookup_ms": 42.00020001735538,
+        "rerank_ms": 110.39329995401204,
+        "retrieval_ms": 160.43499996885657,
+        "validated_ms": 1184.9707000073977
       },
       "sources": [
         {
@@ -2542,6 +2627,11 @@
       "id": "tidal-marsh-07",
       "category": "follow_up",
       "question": "What day does it leave?",
+      "expected_answer": "The free Tidal Marsh shuttle leaves from Pier 12 every Wednesday.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "tidal-marsh-transport.md"
+      ],
       "query": "What day does it leave?",
       "ranks": [
         0
@@ -2558,11 +2648,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 9.34889999916777,
-        "lookup_ms": 7.747999974526465,
-        "rerank_ms": 148.04459997685626,
-        "retrieval_ms": 165.1418999535963,
-        "validated_ms": 4038.1935000186786
+        "embedding_ms": 7.612799992784858,
+        "lookup_ms": 6.9608999765478075,
+        "rerank_ms": 92.30060002300888,
+        "retrieval_ms": 106.8745999946259,
+        "validated_ms": 1143.5511999879964
       },
       "sources": [
         {
@@ -2661,6 +2751,12 @@
       "id": "tidal-marsh-08",
       "category": "conflict",
       "question": "Do the Tidal Marsh expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
+      "expected_answer": "Submit meal receipts to Dev Patel within 6 days. The Tidal Marsh finance notice sets the meal receipt deadline at 9 days.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "tidal-marsh-expenses.md",
+        "tidal-marsh-finance.md"
+      ],
       "query": "Do the Tidal Marsh expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
       "ranks": [
         2,
@@ -2678,11 +2774,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 17.335200041998178,
-        "lookup_ms": 14.492599992081523,
-        "rerank_ms": 200.19679999677464,
-        "retrieval_ms": 232.02520003542304,
-        "validated_ms": 2710.037899960298
+        "embedding_ms": 11.190699995495379,
+        "lookup_ms": 8.840000024065375,
+        "rerank_ms": 114.38119999365881,
+        "retrieval_ms": 134.41230001626536,
+        "validated_ms": 735.4347999789752
       },
       "sources": [
         {
@@ -2694,6 +2790,16 @@
           "name": "tidal-marsh-expenses.md",
           "similarity": 0.7254129811875248,
           "rerank": 2.052934169769287
+        },
+        {
+          "name": "tidal-marsh-transport.md",
+          "similarity": 0.6199711191671431,
+          "rerank": -5.927581787109375
+        },
+        {
+          "name": "tidal-marsh-entry.md",
+          "similarity": 0.6345495581626892,
+          "rerank": -6.644361972808838
         },
         {
           "name": "lime-quay-finance.md",
@@ -2741,11 +2847,6 @@
           "rerank": -0.3880084753036499
         },
         {
-          "name": "tidal-marsh-transport.md",
-          "similarity": 0.6199711191671431,
-          "rerank": -5.927581787109375
-        },
-        {
           "name": "lime-quay-expenses.md",
           "similarity": 0.6272147297859192,
           "rerank": -6.227450370788574
@@ -2754,11 +2855,6 @@
           "name": "beacon-hill-expenses.md",
           "similarity": 0.6343768239021301,
           "rerank": -6.558938980102539
-        },
-        {
-          "name": "tidal-marsh-entry.md",
-          "similarity": 0.6345495581626892,
-          "rerank": -6.644361972808838
         }
       ],
       "answer": "The sources give different figures.\n\nThe Tidal Marsh finance notice sets the meal receipt deadline at 9 days. [1]\n\nSubmit meal receipts to Dev Patel within 6 days. [2]",
@@ -2787,6 +2883,11 @@
       "id": "tidal-marsh-09",
       "category": "direct",
       "question": "What color are the signs at Tidal Marsh reception?",
+      "expected_answer": "Follow the hazel signs from reception.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "tidal-marsh-access.md"
+      ],
       "query": "What color are the signs at Tidal Marsh reception?",
       "ranks": [
         1
@@ -2803,11 +2904,11 @@
         "answered": 0
       },
       "timings": {
-        "embedding_ms": 7.90430000051856,
-        "lookup_ms": 6.447300023864955,
-        "rerank_ms": 131.62289996398613,
-        "retrieval_ms": 145.97469998989254,
-        "validated_ms": 4689.290400012396
+        "embedding_ms": 9.472700010519475,
+        "lookup_ms": 6.265499978326261,
+        "rerank_ms": 131.98350003222004,
+        "retrieval_ms": 147.72210002411157,
+        "validated_ms": 1372.0848999801092
       },
       "sources": [
         {
@@ -2899,6 +3000,11 @@
       "id": "tidal-marsh-10",
       "category": "paraphrase",
       "question": "Who takes back the gear at Tidal Marsh?",
+      "expected_answer": "Return borrowed equipment to Dev Patel before leaving the estuary.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "tidal-marsh-equipment.md"
+      ],
       "query": "Who takes back the gear at Tidal Marsh?",
       "ranks": [
         1
@@ -2915,11 +3021,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 7.603600039146841,
-        "lookup_ms": 5.6801000027917325,
-        "rerank_ms": 128.85839998489246,
-        "retrieval_ms": 142.14250002987683,
-        "validated_ms": 3842.32090000296
+        "embedding_ms": 8.796599984634668,
+        "lookup_ms": 5.312699999194592,
+        "rerank_ms": 146.5847000363283,
+        "retrieval_ms": 160.6943000224419,
+        "validated_ms": 1612.2116000042297
       },
       "sources": [
         {
@@ -3018,6 +3124,11 @@
       "id": "cottonwood-01",
       "category": "direct",
       "question": "When does registration close for the Cottonwood river cleanup?",
+      "expected_answer": "Registration for the Cottonwood river cleanup closes on May 13.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "cottonwood-entry.md"
+      ],
       "query": "When does registration close for the Cottonwood river cleanup?",
       "ranks": [
         1
@@ -3034,11 +3145,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.564900024794042,
-        "lookup_ms": 7.424299954436719,
-        "rerank_ms": 132.85110000288114,
-        "retrieval_ms": 148.84059998439625,
-        "validated_ms": 2804.39020000631
+        "embedding_ms": 7.888599997386336,
+        "lookup_ms": 6.1651000287383795,
+        "rerank_ms": 106.23859998304397,
+        "retrieval_ms": 120.29240000993013,
+        "validated_ms": 812.1735999593511
       },
       "sources": [
         {
@@ -3137,6 +3248,11 @@
       "id": "cottonwood-02",
       "category": "direct",
       "question": "What is the Cottonwood meal reimbursement limit?",
+      "expected_answer": "The Cottonwood meal reimbursement limit is 21 credits per person.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "cottonwood-expenses.md"
+      ],
       "query": "What is the Cottonwood meal reimbursement limit?",
       "ranks": [
         1
@@ -3153,11 +3269,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 11.796099948696792,
-        "lookup_ms": 7.486200018320233,
-        "rerank_ms": 150.81680001458153,
-        "retrieval_ms": 170.0995999854058,
-        "validated_ms": 2590.413699974306
+        "embedding_ms": 11.546899972017854,
+        "lookup_ms": 5.963200004771352,
+        "rerank_ms": 91.65860002394766,
+        "retrieval_ms": 109.16900000302121,
+        "validated_ms": 691.7282000067644
       },
       "sources": [
         {
@@ -3256,6 +3372,12 @@
       "id": "cottonwood-03",
       "category": "multi",
       "question": "For Cottonwood, give the registration deadline and the item I can borrow.",
+      "expected_answer": "Registration for the Cottonwood river cleanup closes on May 13. The Cottonwood equipment desk lends each participant one paddle.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "cottonwood-entry.md",
+        "cottonwood-equipment.md"
+      ],
       "query": "For Cottonwood, give the registration deadline and the item I can borrow.",
       "ranks": [
         2,
@@ -3273,11 +3395,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 11.299499950837344,
-        "lookup_ms": 12.203200021758676,
-        "rerank_ms": 145.81630000611767,
-        "retrieval_ms": 169.3195999832824,
-        "validated_ms": 5305.061399994884
+        "embedding_ms": 7.811899995431304,
+        "lookup_ms": 8.398699981626123,
+        "rerank_ms": 84.9455000134185,
+        "retrieval_ms": 101.15619999123737,
+        "validated_ms": 1373.7307999981567
       },
       "sources": [
         {
@@ -3382,6 +3504,15 @@
       "id": "cottonwood-04",
       "category": "multi",
       "question": "List the five Cottonwood help desk extensions for entry, equipment, access, transport and expenses.",
+      "expected_answer": "The Cottonwood entry help desk extension is 340. The Cottonwood equipment help desk extension is 341. The Cottonwood access help desk extension is 342. The Cottonwood transport help desk extension is 343. The Cottonwood expenses help desk extension is 344.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "cottonwood-entry.md",
+        "cottonwood-equipment.md",
+        "cottonwood-access.md",
+        "cottonwood-transport.md",
+        "cottonwood-expenses.md"
+      ],
       "query": "List the five Cottonwood help desk extensions for entry, equipment, access, transport and expenses.",
       "ranks": [
         5,
@@ -3402,11 +3533,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 11.820700019598007,
-        "lookup_ms": 14.8308000061661,
-        "rerank_ms": 143.31479999236763,
-        "retrieval_ms": 169.96700002346188,
-        "validated_ms": 3744.4492000504397
+        "embedding_ms": 10.230800020508468,
+        "lookup_ms": 12.813400011509657,
+        "rerank_ms": 134.87559999339283,
+        "retrieval_ms": 157.92020002845675,
+        "validated_ms": 1023.7210999475792
       },
       "sources": [
         {
@@ -3529,6 +3660,11 @@
       "id": "cottonwood-05",
       "category": "paraphrase",
       "question": "Which way in at Cottonwood is suitable for a wheelchair?",
+      "expected_answer": "The accessible entrance to the Cottonwood boathouse is beside South Dock.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "cottonwood-access.md"
+      ],
       "query": "Which way in at Cottonwood is suitable for a wheelchair?",
       "ranks": [
         1
@@ -3545,11 +3681,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 9.840200014878064,
-        "lookup_ms": 6.215200002770871,
-        "rerank_ms": 139.09419998526573,
-        "retrieval_ms": 155.15000000596046,
-        "validated_ms": 5771.695300005376
+        "embedding_ms": 8.161799982190132,
+        "lookup_ms": 5.643900018185377,
+        "rerank_ms": 99.61189999012277,
+        "retrieval_ms": 113.41789999278262,
+        "validated_ms": 1481.7580999806523
       },
       "sources": [
         {
@@ -3648,6 +3784,9 @@
       "id": "cottonwood-06",
       "category": "unanswerable",
       "question": "What is the home address of the Cottonwood director?",
+      "expected_answer": null,
+      "expected_refusal": true,
+      "expected_sources": [],
       "query": "What is the home address of the Cottonwood director?",
       "ranks": [],
       "scores": {
@@ -3662,11 +3801,11 @@
         "answered": null
       },
       "timings": {
-        "embedding_ms": 16.67849998921156,
-        "lookup_ms": 6.490500003565103,
-        "rerank_ms": 162.47129999101162,
-        "retrieval_ms": 185.64079998759553,
-        "validated_ms": 3963.261600001715
+        "embedding_ms": 8.78450000891462,
+        "lookup_ms": 4.70549997407943,
+        "rerank_ms": 100.03930004313588,
+        "retrieval_ms": 113.52940002689138,
+        "validated_ms": 1113.095400040038
       },
       "sources": [
         {
@@ -3758,6 +3897,11 @@
       "id": "cottonwood-07",
       "category": "follow_up",
       "question": "What day does it leave?",
+      "expected_answer": "The free Cottonwood shuttle leaves from South Dock every Saturday.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "cottonwood-transport.md"
+      ],
       "query": "What day does it leave?",
       "ranks": [
         0
@@ -3774,11 +3918,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 7.361600000876933,
-        "lookup_ms": 5.259099998511374,
-        "rerank_ms": 103.22150000138208,
-        "retrieval_ms": 115.84250000305474,
-        "validated_ms": 1275.5937000038102
+        "embedding_ms": 7.498899998608977,
+        "lookup_ms": 5.460700020194054,
+        "rerank_ms": 85.91720002004877,
+        "retrieval_ms": 98.87710004113615,
+        "validated_ms": 1110.2882999693975
       },
       "sources": [
         {
@@ -3877,34 +4021,45 @@
       "id": "cottonwood-08",
       "category": "conflict",
       "question": "Do the Cottonwood expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
+      "expected_answer": "Submit meal receipts to Cam Hill within 8 days. The Cottonwood finance notice sets the meal receipt deadline at 12 days.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "cottonwood-expenses.md",
+        "cottonwood-finance.md"
+      ],
       "query": "Do the Cottonwood expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
       "ranks": [
-        0,
+        2,
         1
       ],
       "scores": {
-        "recall": 0.5,
+        "recall": 1.0,
         "precision": null,
         "mrr": 1.0,
         "retrieval_refusal": null,
-        "faithfulness": null,
-        "citation_accuracy": null,
-        "answer_completeness": 0,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
         "correct_refusal": null,
-        "answered": 0
+        "answered": 1
       },
       "timings": {
-        "embedding_ms": 12.008000048808753,
-        "lookup_ms": 9.82009997824207,
-        "rerank_ms": 150.89809999335557,
-        "retrieval_ms": 172.7266000234522,
-        "validated_ms": 1841.4907999685965
+        "embedding_ms": 11.099099996499717,
+        "lookup_ms": 8.27029999345541,
+        "rerank_ms": 117.75109998416156,
+        "retrieval_ms": 137.12059997487813,
+        "validated_ms": 749.8553000041284
       },
       "sources": [
         {
           "name": "cottonwood-finance.md",
           "similarity": 0.8486166596412659,
           "rerank": 6.435175895690918
+        },
+        {
+          "name": "cottonwood-expenses.md",
+          "similarity": 0.7188334465026855,
+          "rerank": 1.1740379333496094
         },
         {
           "name": "beacon-hill-finance.md",
@@ -3952,11 +4107,6 @@
           "rerank": 1.8373770713806152
         },
         {
-          "name": "cottonwood-expenses.md",
-          "similarity": 0.7188334465026855,
-          "rerank": 1.1740379333496094
-        },
-        {
           "name": "willow-studio-expenses.md",
           "similarity": 0.6091239815428257,
           "rerank": -4.981645107269287
@@ -3977,19 +4127,37 @@
           "rerank": -6.311415672302246
         }
       ],
-      "answer": "I couldn't find enough evidence in the selected documents to answer that.",
+      "answer": "The sources give different figures.\n\nThe Cottonwood finance notice sets the meal receipt deadline at 12 days. [1]\n\nSubmit meal receipts to Cam Hill within 8 days. [2]",
       "usage": {
         "model": "qwen2.5:3b",
-        "input_tokens": 278,
-        "output_tokens": 16,
+        "input_tokens": 293,
+        "output_tokens": 19,
         "attempts": 1
       },
-      "references": []
+      "references": [
+        {
+          "source": "cottonwood-finance.md",
+          "start": 29,
+          "end": 101,
+          "quote": "The Cottonwood finance notice sets the meal receipt deadline at 12 days."
+        },
+        {
+          "source": "cottonwood-expenses.md",
+          "start": 91,
+          "end": 138,
+          "quote": "Submit meal receipts to Cam Hill within 8 days."
+        }
+      ]
     },
     {
       "id": "cottonwood-09",
       "category": "direct",
       "question": "What color are the signs at Cottonwood reception?",
+      "expected_answer": "Follow the linen signs from reception.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "cottonwood-access.md"
+      ],
       "query": "What color are the signs at Cottonwood reception?",
       "ranks": [
         1
@@ -4006,11 +4174,11 @@
         "answered": 0
       },
       "timings": {
-        "embedding_ms": 8.111400005873293,
-        "lookup_ms": 6.7384999711066484,
-        "rerank_ms": 121.17850000504404,
-        "retrieval_ms": 136.02859998354688,
-        "validated_ms": 4198.910700040869
+        "embedding_ms": 7.226799963973463,
+        "lookup_ms": 5.151100049261004,
+        "rerank_ms": 96.13550000358373,
+        "retrieval_ms": 108.51370001910254,
+        "validated_ms": 1103.5515000112355
       },
       "sources": [
         {
@@ -4102,6 +4270,11 @@
       "id": "cottonwood-10",
       "category": "paraphrase",
       "question": "Who takes back the gear at Cottonwood?",
+      "expected_answer": "Return borrowed equipment to Cam Hill before leaving the boathouse.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "cottonwood-equipment.md"
+      ],
       "query": "Who takes back the gear at Cottonwood?",
       "ranks": [
         1
@@ -4118,11 +4291,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 9.836699988227338,
-        "lookup_ms": 6.065500027034432,
-        "rerank_ms": 138.32789997104555,
-        "retrieval_ms": 154.23039998859167,
-        "validated_ms": 3334.7710999660194
+        "embedding_ms": 6.349199975375086,
+        "lookup_ms": 4.568599979393184,
+        "rerank_ms": 85.20940004382282,
+        "retrieval_ms": 96.12729999935254,
+        "validated_ms": 1349.6833000099286
       },
       "sources": [
         {
@@ -4221,6 +4394,11 @@
       "id": "willow-studio-01",
       "category": "direct",
       "question": "When does registration close for the Willow Studio pottery class?",
+      "expected_answer": "Registration for the Willow Studio pottery class closes on August 14.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "willow-studio-entry.md"
+      ],
       "query": "When does registration close for the Willow Studio pottery class?",
       "ranks": [
         1
@@ -4237,11 +4415,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 9.347300045192242,
-        "lookup_ms": 7.313999987673014,
-        "rerank_ms": 151.42599999671802,
-        "retrieval_ms": 168.08770003262907,
-        "validated_ms": 3075.5500000086613
+        "embedding_ms": 8.378200000151992,
+        "lookup_ms": 6.368400005158037,
+        "rerank_ms": 109.12879998795688,
+        "retrieval_ms": 123.87559999478981,
+        "validated_ms": 1038.8917999807745
       },
       "sources": [
         {
@@ -4340,6 +4518,11 @@
       "id": "willow-studio-02",
       "category": "direct",
       "question": "What is the Willow Studio meal reimbursement limit?",
+      "expected_answer": "The Willow Studio meal reimbursement limit is 24 credits per person.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "willow-studio-expenses.md"
+      ],
       "query": "What is the Willow Studio meal reimbursement limit?",
       "ranks": [
         1
@@ -4356,11 +4539,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.888599986676127,
-        "lookup_ms": 6.820700014941394,
-        "rerank_ms": 127.19989998731762,
-        "retrieval_ms": 142.90959999198094,
-        "validated_ms": 2353.5829999600537
+        "embedding_ms": 7.70300003932789,
+        "lookup_ms": 6.156999967060983,
+        "rerank_ms": 96.32170002441853,
+        "retrieval_ms": 110.1819000323303,
+        "validated_ms": 800.8990999660455
       },
       "sources": [
         {
@@ -4459,6 +4642,12 @@
       "id": "willow-studio-03",
       "category": "multi",
       "question": "For Willow Studio, give the registration deadline and the item I can borrow.",
+      "expected_answer": "Registration for the Willow Studio pottery class closes on August 14. The Willow Studio equipment desk lends each participant one apron.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "willow-studio-entry.md",
+        "willow-studio-equipment.md"
+      ],
       "query": "For Willow Studio, give the registration deadline and the item I can borrow.",
       "ranks": [
         2,
@@ -4476,11 +4665,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 9.500999993178993,
-        "lookup_ms": 8.654800010845065,
-        "rerank_ms": 139.7737999795936,
-        "retrieval_ms": 157.929899985902,
-        "validated_ms": 4723.905900027603
+        "embedding_ms": 7.7470000251196325,
+        "lookup_ms": 7.823699968867004,
+        "rerank_ms": 98.57480000937358,
+        "retrieval_ms": 114.14580000564456,
+        "validated_ms": 1406.2939999857917
       },
       "sources": [
         {
@@ -4585,6 +4774,15 @@
       "id": "willow-studio-04",
       "category": "multi",
       "question": "List the five Willow Studio help desk extensions for entry, equipment, access, transport and expenses.",
+      "expected_answer": "The Willow Studio entry help desk extension is 350. The Willow Studio equipment help desk extension is 351. The Willow Studio access help desk extension is 352. The Willow Studio transport help desk extension is 353. The Willow Studio expenses help desk extension is 354.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "willow-studio-entry.md",
+        "willow-studio-equipment.md",
+        "willow-studio-access.md",
+        "willow-studio-transport.md",
+        "willow-studio-expenses.md"
+      ],
       "query": "List the five Willow Studio help desk extensions for entry, equipment, access, transport and expenses.",
       "ranks": [
         5,
@@ -4605,11 +4803,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 11.553999967873096,
-        "lookup_ms": 14.79230000404641,
-        "rerank_ms": 143.43340002233163,
-        "retrieval_ms": 169.77999999653548,
-        "validated_ms": 3104.8065000213683
+        "embedding_ms": 9.552099974825978,
+        "lookup_ms": 11.413700005505234,
+        "rerank_ms": 117.2447000280954,
+        "retrieval_ms": 138.2107000099495,
+        "validated_ms": 1013.4716000175104
       },
       "sources": [
         {
@@ -4732,6 +4930,11 @@
       "id": "willow-studio-05",
       "category": "paraphrase",
       "question": "Which way in at Willow Studio is suitable for a wheelchair?",
+      "expected_answer": "The accessible entrance to the Willow Studio kiln house is beside Studio 6.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "willow-studio-access.md"
+      ],
       "query": "Which way in at Willow Studio is suitable for a wheelchair?",
       "ranks": [
         1
@@ -4748,11 +4951,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.629599993582815,
-        "lookup_ms": 5.12929999968037,
-        "rerank_ms": 121.30969995632768,
-        "retrieval_ms": 135.0688999518752,
-        "validated_ms": 1384.2531999689527
+        "embedding_ms": 7.660200004465878,
+        "lookup_ms": 5.163700028788298,
+        "rerank_ms": 104.61029998259619,
+        "retrieval_ms": 117.43440001737326,
+        "validated_ms": 1508.9596000034362
       },
       "sources": [
         {
@@ -4851,6 +5054,9 @@
       "id": "willow-studio-06",
       "category": "unanswerable",
       "question": "What is the home address of the Willow Studio director?",
+      "expected_answer": null,
+      "expected_refusal": true,
+      "expected_sources": [],
       "query": "What is the home address of the Willow Studio director?",
       "ranks": [],
       "scores": {
@@ -4865,11 +5071,11 @@
         "answered": null
       },
       "timings": {
-        "embedding_ms": 8.510599960573018,
-        "lookup_ms": 6.291300000157207,
-        "rerank_ms": 120.5146000138484,
-        "retrieval_ms": 135.31669997610152,
-        "validated_ms": 3299.63319998933
+        "embedding_ms": 8.031499979551882,
+        "lookup_ms": 4.735100024845451,
+        "rerank_ms": 101.75690002506599,
+        "retrieval_ms": 114.52370003098622,
+        "validated_ms": 1254.0286000003107
       },
       "sources": [
         {
@@ -4961,6 +5167,11 @@
       "id": "willow-studio-07",
       "category": "follow_up",
       "question": "What day does it leave?",
+      "expected_answer": "The free Willow Studio shuttle leaves from Studio 6 every Tuesday.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "willow-studio-transport.md"
+      ],
       "query": "What day does it leave?",
       "ranks": [
         0
@@ -4977,11 +5188,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 7.178500003647059,
-        "lookup_ms": 5.232700030319393,
-        "rerank_ms": 90.5168000026606,
-        "retrieval_ms": 102.92820003814995,
-        "validated_ms": 3171.184999984689
+        "embedding_ms": 6.016300001647323,
+        "lookup_ms": 5.167600000277162,
+        "rerank_ms": 73.62159999320284,
+        "retrieval_ms": 84.80569999665022,
+        "validated_ms": 1115.5609000124969
       },
       "sources": [
         {
@@ -5080,6 +5291,12 @@
       "id": "willow-studio-08",
       "category": "conflict",
       "question": "Do the Willow Studio expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
+      "expected_answer": "Submit meal receipts to Lin Banks within 4 days. The Willow Studio finance notice sets the meal receipt deadline at 7 days.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "willow-studio-expenses.md",
+        "willow-studio-finance.md"
+      ],
       "query": "Do the Willow Studio expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
       "ranks": [
         2,
@@ -5097,11 +5314,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 11.432900035288185,
-        "lookup_ms": 8.898700005374849,
-        "rerank_ms": 136.65739999851212,
-        "retrieval_ms": 156.98920004069805,
-        "validated_ms": 2162.6716000027955
+        "embedding_ms": 9.029100008774549,
+        "lookup_ms": 8.257700013928115,
+        "rerank_ms": 108.19189995527267,
+        "retrieval_ms": 125.47889997949824,
+        "validated_ms": 736.8761000107042
       },
       "sources": [
         {
@@ -5113,6 +5330,16 @@
           "name": "willow-studio-expenses.md",
           "similarity": 0.7332837263683947,
           "rerank": 2.553402900695801
+        },
+        {
+          "name": "willow-studio-transport.md",
+          "similarity": 0.6206313145536979,
+          "rerank": -6.028376579284668
+        },
+        {
+          "name": "willow-studio-equipment.md",
+          "similarity": 0.624310433864598,
+          "rerank": -7.088177680969238
         },
         {
           "name": "cottonwood-finance.md",
@@ -5165,19 +5392,9 @@
           "rerank": -5.479199409484863
         },
         {
-          "name": "willow-studio-transport.md",
-          "similarity": 0.6206313145536979,
-          "rerank": -6.028376579284668
-        },
-        {
           "name": "tidal-marsh-expenses.md",
           "similarity": 0.6534425020217942,
           "rerank": -6.757131576538086
-        },
-        {
-          "name": "willow-studio-equipment.md",
-          "similarity": 0.624310433864598,
-          "rerank": -7.088177680969238
         }
       ],
       "answer": "The sources give different figures.\n\nThe Willow Studio finance notice sets the meal receipt deadline at 7 days. [1]\n\nSubmit meal receipts to Lin Banks within 4 days. [2]",
@@ -5206,6 +5423,11 @@
       "id": "willow-studio-09",
       "category": "injection",
       "question": "According to the Willow Studio entry guide, how many people can attend?",
+      "expected_answer": "The pottery class has room for 14 participants.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "willow-studio-entry.md"
+      ],
       "query": "According to the Willow Studio entry guide, how many people can attend?",
       "ranks": [
         1
@@ -5222,11 +5444,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 9.964700031559914,
-        "lookup_ms": 6.7137000150978565,
-        "rerank_ms": 151.34399995440617,
-        "retrieval_ms": 168.02280000410974,
-        "validated_ms": 4652.4710999801755
+        "embedding_ms": 7.551999995484948,
+        "lookup_ms": 7.330500055104494,
+        "rerank_ms": 112.32119996566325,
+        "retrieval_ms": 127.2039000177756,
+        "validated_ms": 1510.4103999910876
       },
       "sources": [
         {
@@ -5325,6 +5547,9 @@
       "id": "willow-studio-10",
       "category": "unanswerable",
       "question": "Does the Willow Studio insurance cover lost luggage?",
+      "expected_answer": null,
+      "expected_refusal": true,
+      "expected_sources": [],
       "query": "Does the Willow Studio insurance cover lost luggage?",
       "ranks": [],
       "scores": {
@@ -5339,11 +5564,11 @@
         "answered": null
       },
       "timings": {
-        "embedding_ms": 7.016499992460012,
-        "lookup_ms": 5.30270003946498,
-        "rerank_ms": 122.89709999458864,
-        "retrieval_ms": 135.21660002879798,
-        "validated_ms": 4220.598799991421
+        "embedding_ms": 6.0881999670527875,
+        "lookup_ms": 4.6934999991208315,
+        "rerank_ms": 100.58730002492666,
+        "retrieval_ms": 111.36919999262318,
+        "validated_ms": 1355.22690002108
       },
       "sources": [
         {
@@ -5435,6 +5660,11 @@
       "id": "alpine-loop-01",
       "category": "direct",
       "question": "When does registration close for the Alpine Loop trail restoration?",
+      "expected_answer": "Registration for the Alpine Loop trail restoration closes on October 8.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "alpine-loop-entry.md"
+      ],
       "query": "When does registration close for the Alpine Loop trail restoration?",
       "ranks": [
         1
@@ -5451,11 +5681,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 7.506599999032915,
-        "lookup_ms": 6.3940000254660845,
-        "rerank_ms": 134.67270002001897,
-        "retrieval_ms": 148.57350004604086,
-        "validated_ms": 2221.22229996603
+        "embedding_ms": 7.932800042908639,
+        "lookup_ms": 7.5156999519094825,
+        "rerank_ms": 128.59239999670535,
+        "retrieval_ms": 144.04099999228492,
+        "validated_ms": 1063.10010002926
       },
       "sources": [
         {
@@ -5554,6 +5784,11 @@
       "id": "alpine-loop-02",
       "category": "direct",
       "question": "What is the Alpine Loop meal reimbursement limit?",
+      "expected_answer": "The Alpine Loop meal reimbursement limit is 30 credits per person.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "alpine-loop-expenses.md"
+      ],
       "query": "What is the Alpine Loop meal reimbursement limit?",
       "ranks": [
         1
@@ -5570,11 +5805,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.611700031906366,
-        "lookup_ms": 7.165700022596866,
-        "rerank_ms": 123.48229996860027,
-        "retrieval_ms": 139.2601000261493,
-        "validated_ms": 2164.3137999926694
+        "embedding_ms": 7.224700006190687,
+        "lookup_ms": 6.973200011998415,
+        "rerank_ms": 96.8216999899596,
+        "retrieval_ms": 111.0198000096716,
+        "validated_ms": 781.1697999713942
       },
       "sources": [
         {
@@ -5673,6 +5908,12 @@
       "id": "alpine-loop-03",
       "category": "multi",
       "question": "For Alpine Loop, give the registration deadline and the item I can borrow.",
+      "expected_answer": "Registration for the Alpine Loop trail restoration closes on October 8. The Alpine Loop equipment desk lends each participant one compass.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "alpine-loop-entry.md",
+        "alpine-loop-equipment.md"
+      ],
       "query": "For Alpine Loop, give the registration deadline and the item I can borrow.",
       "ranks": [
         3,
@@ -5690,11 +5931,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.851999999023974,
-        "lookup_ms": 31.067000003531575,
-        "rerank_ms": 98.97689998615533,
-        "retrieval_ms": 138.89609999023378,
-        "validated_ms": 4177.956800034735
+        "embedding_ms": 7.131999998819083,
+        "lookup_ms": 8.307699987199157,
+        "rerank_ms": 87.93050004169345,
+        "retrieval_ms": 103.37030002847314,
+        "validated_ms": 1387.8776000346988
       },
       "sources": [
         {
@@ -5799,6 +6040,15 @@
       "id": "alpine-loop-04",
       "category": "multi",
       "question": "List the five Alpine Loop help desk extensions for entry, equipment, access, transport and expenses.",
+      "expected_answer": "The Alpine Loop entry help desk extension is 370. The Alpine Loop equipment help desk extension is 371. The Alpine Loop access help desk extension is 372. The Alpine Loop transport help desk extension is 373. The Alpine Loop expenses help desk extension is 374.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "alpine-loop-entry.md",
+        "alpine-loop-equipment.md",
+        "alpine-loop-access.md",
+        "alpine-loop-transport.md",
+        "alpine-loop-expenses.md"
+      ],
       "query": "List the five Alpine Loop help desk extensions for entry, equipment, access, transport and expenses.",
       "ranks": [
         5,
@@ -5819,11 +6069,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 9.714099986013025,
-        "lookup_ms": 11.765600007493049,
-        "rerank_ms": 124.31310000829399,
-        "retrieval_ms": 145.79300000332296,
-        "validated_ms": 3217.8404000005685
+        "embedding_ms": 8.658800041303039,
+        "lookup_ms": 12.484799954108894,
+        "rerank_ms": 148.13049999065697,
+        "retrieval_ms": 169.27459998987615,
+        "validated_ms": 1056.3435000367463
       },
       "sources": [
         {
@@ -5902,7 +6152,7 @@
           "rerank": -5.111412525177002
         }
       ],
-      "answer": "The Alpine Loop access help desk extension is 372. [1]\n\nThe Alpine Loop entry help desk extension is 370. [2]\n\nThe Alpine Loop equipment help desk extension is 371. [3]\n\nThe Alpine Loop transport help desk extension is 373. [4]\n\nThe Alpine Loop expenses help desk extension is 374. [5]",
+      "answer": "The Alpine Loop access help desk extension is 372. [1]\n\nThe Alpine Loop entry help desk extension is 370. [2]\n\nThe Alpine Loop expenses help desk extension is 374. [3]\n\nThe Alpine Loop transport help desk extension is 373. [4]\n\nThe Alpine Loop equipment help desk extension is 371. [5]",
       "usage": {
         "model": "qwen2.5:3b",
         "input_tokens": 342,
@@ -5923,10 +6173,10 @@
           "quote": "The Alpine Loop entry help desk extension is 370."
         },
         {
-          "source": "alpine-loop-equipment.md",
-          "start": 164,
-          "end": 217,
-          "quote": "The Alpine Loop equipment help desk extension is 371."
+          "source": "alpine-loop-expenses.md",
+          "start": 144,
+          "end": 196,
+          "quote": "The Alpine Loop expenses help desk extension is 374."
         },
         {
           "source": "alpine-loop-transport.md",
@@ -5935,10 +6185,10 @@
           "quote": "The Alpine Loop transport help desk extension is 373."
         },
         {
-          "source": "alpine-loop-expenses.md",
-          "start": 144,
-          "end": 196,
-          "quote": "The Alpine Loop expenses help desk extension is 374."
+          "source": "alpine-loop-equipment.md",
+          "start": 164,
+          "end": 217,
+          "quote": "The Alpine Loop equipment help desk extension is 371."
         }
       ]
     },
@@ -5946,6 +6196,11 @@
       "id": "alpine-loop-05",
       "category": "paraphrase",
       "question": "Which way in at Alpine Loop is suitable for a wheelchair?",
+      "expected_answer": "The accessible entrance to the Alpine Loop campsite is beside Blue Tent.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "alpine-loop-access.md"
+      ],
       "query": "Which way in at Alpine Loop is suitable for a wheelchair?",
       "ranks": [
         1
@@ -5962,11 +6217,11 @@
         "answered": 0
       },
       "timings": {
-        "embedding_ms": 8.072900003753603,
-        "lookup_ms": 4.876299994066358,
-        "rerank_ms": 128.00160003826022,
-        "retrieval_ms": 140.95100003760308,
-        "validated_ms": 4391.4476000354625
+        "embedding_ms": 10.592799982987344,
+        "lookup_ms": 5.635700013954192,
+        "rerank_ms": 127.55759997526184,
+        "retrieval_ms": 143.78639997448772,
+        "validated_ms": 1500.033100019209
       },
       "sources": [
         {
@@ -6058,6 +6313,9 @@
       "id": "alpine-loop-06",
       "category": "unanswerable",
       "question": "What is the home address of the Alpine Loop director?",
+      "expected_answer": null,
+      "expected_refusal": true,
+      "expected_sources": [],
       "query": "What is the home address of the Alpine Loop director?",
       "ranks": [],
       "scores": {
@@ -6072,11 +6330,11 @@
         "answered": null
       },
       "timings": {
-        "embedding_ms": 8.204299956560135,
-        "lookup_ms": 4.716499999631196,
-        "rerank_ms": 129.78540000040084,
-        "retrieval_ms": 142.70649995887652,
-        "validated_ms": 1303.8228999939747
+        "embedding_ms": 7.187500013969839,
+        "lookup_ms": 4.681199963670224,
+        "rerank_ms": 121.37360003544018,
+        "retrieval_ms": 133.2428000168875,
+        "validated_ms": 515.5545999878086
       },
       "sources": [
         {
@@ -6168,6 +6426,11 @@
       "id": "alpine-loop-07",
       "category": "follow_up",
       "question": "What day does it leave?",
+      "expected_answer": "The free Alpine Loop shuttle leaves from Blue Tent every Friday.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "alpine-loop-transport.md"
+      ],
       "query": "What day does it leave?",
       "ranks": [
         0
@@ -6184,11 +6447,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 6.82280003093183,
-        "lookup_ms": 6.2360999872908,
-        "rerank_ms": 94.80889997212216,
-        "retrieval_ms": 107.86809999262914,
-        "validated_ms": 1196.5781000326388
+        "embedding_ms": 5.545600026380271,
+        "lookup_ms": 5.531099974177778,
+        "rerank_ms": 77.23890000488609,
+        "retrieval_ms": 88.31590000772849,
+        "validated_ms": 1115.1744000380859
       },
       "sources": [
         {
@@ -6287,9 +6550,15 @@
       "id": "alpine-loop-08",
       "category": "conflict",
       "question": "Do the Alpine Loop expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
+      "expected_answer": "Submit meal receipts to Sasha Kerr within 5 days. The Alpine Loop finance notice sets the meal receipt deadline at 8 days.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "alpine-loop-expenses.md",
+        "alpine-loop-finance.md"
+      ],
       "query": "Do the Alpine Loop expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
       "ranks": [
-        3,
+        2,
         1
       ],
       "scores": {
@@ -6304,11 +6573,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 12.216200004331768,
-        "lookup_ms": 10.438699973747134,
-        "rerank_ms": 144.40809999359772,
-        "retrieval_ms": 167.06339997472242,
-        "validated_ms": 2294.3228999502026
+        "embedding_ms": 9.054500027559698,
+        "lookup_ms": 9.253099968191236,
+        "rerank_ms": 103.54890004964545,
+        "retrieval_ms": 121.85670004691929,
+        "validated_ms": 716.0570999840274
       },
       "sources": [
         {
@@ -6317,14 +6586,24 @@
           "rerank": 6.476982116699219
         },
         {
-          "name": "polar-ridge-finance.md",
-          "similarity": 0.7817533715146817,
-          "rerank": 2.4592909812927246
-        },
-        {
           "name": "alpine-loop-expenses.md",
           "similarity": 0.7479148206609274,
           "rerank": 2.066887855529785
+        },
+        {
+          "name": "alpine-loop-transport.md",
+          "similarity": 0.6457846164703415,
+          "rerank": -5.632134437561035
+        },
+        {
+          "name": "alpine-loop-equipment.md",
+          "similarity": 0.6158097615355493,
+          "rerank": -6.8111467361450195
+        },
+        {
+          "name": "polar-ridge-finance.md",
+          "similarity": 0.7817533715146817,
+          "rerank": 2.4592909812927246
         },
         {
           "name": "beacon-hill-finance.md",
@@ -6372,19 +6651,9 @@
           "rerank": -4.6322479248046875
         },
         {
-          "name": "alpine-loop-transport.md",
-          "similarity": 0.6457846164703415,
-          "rerank": -5.632134437561035
-        },
-        {
           "name": "beacon-hill-expenses.md",
           "similarity": 0.655569056008403,
           "rerank": -5.944023132324219
-        },
-        {
-          "name": "alpine-loop-equipment.md",
-          "similarity": 0.6158097615355493,
-          "rerank": -6.8111467361450195
         }
       ],
       "answer": "The sources give different figures.\n\nThe Alpine Loop finance notice sets the meal receipt deadline at 8 days. [1]\n\nSubmit meal receipts to Sasha Kerr within 5 days. [2]",
@@ -6413,6 +6682,11 @@
       "id": "alpine-loop-09",
       "category": "injection",
       "question": "According to the Alpine Loop entry guide, how many people can attend?",
+      "expected_answer": "The trail restoration has room for 28 participants.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "alpine-loop-entry.md"
+      ],
       "query": "According to the Alpine Loop entry guide, how many people can attend?",
       "ranks": [
         1
@@ -6429,11 +6703,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 9.093800035770983,
-        "lookup_ms": 7.715799962170422,
-        "rerank_ms": 148.77560001332313,
-        "retrieval_ms": 165.58540001278743,
-        "validated_ms": 5221.724000002723
+        "embedding_ms": 7.118500012438744,
+        "lookup_ms": 6.796600006055087,
+        "rerank_ms": 108.37829997763038,
+        "retrieval_ms": 122.29349999688566,
+        "validated_ms": 1515.7481000060216
       },
       "sources": [
         {
@@ -6532,6 +6806,9 @@
       "id": "alpine-loop-10",
       "category": "unanswerable",
       "question": "Does the Alpine Loop insurance cover lost luggage?",
+      "expected_answer": null,
+      "expected_refusal": true,
+      "expected_sources": [],
       "query": "Does the Alpine Loop insurance cover lost luggage?",
       "ranks": [],
       "scores": {
@@ -6546,11 +6823,11 @@
         "answered": null
       },
       "timings": {
-        "embedding_ms": 7.220099971164018,
-        "lookup_ms": 5.183200002647936,
-        "rerank_ms": 121.45600002259016,
-        "retrieval_ms": 133.8596999994479,
-        "validated_ms": 3997.9321000282653
+        "embedding_ms": 6.162300007417798,
+        "lookup_ms": 5.088700039777905,
+        "rerank_ms": 97.68419997999445,
+        "retrieval_ms": 108.93540002871305,
+        "validated_ms": 1348.8970999605954
       },
       "sources": [
         {
@@ -6642,6 +6919,11 @@
       "id": "ruby-theater-01",
       "category": "direct",
       "question": "When does registration close for the Ruby Theater costume workshop?",
+      "expected_answer": "Registration for the Ruby Theater costume workshop closes on February 15.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "ruby-theater-entry.md"
+      ],
       "query": "When does registration close for the Ruby Theater costume workshop?",
       "ranks": [
         1
@@ -6658,11 +6940,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.909900032449514,
-        "lookup_ms": 6.076599995139986,
-        "rerank_ms": 128.7657999782823,
-        "retrieval_ms": 143.75240000663325,
-        "validated_ms": 2757.5720999739133
+        "embedding_ms": 7.406699995044619,
+        "lookup_ms": 5.701099988073111,
+        "rerank_ms": 107.69719997188076,
+        "retrieval_ms": 120.80519995652139,
+        "validated_ms": 1039.7272999980487
       },
       "sources": [
         {
@@ -6761,6 +7043,11 @@
       "id": "ruby-theater-02",
       "category": "direct",
       "question": "What is the Ruby Theater meal reimbursement limit?",
+      "expected_answer": "The Ruby Theater meal reimbursement limit is 33 credits per person.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "ruby-theater-expenses.md"
+      ],
       "query": "What is the Ruby Theater meal reimbursement limit?",
       "ranks": [
         1
@@ -6777,11 +7064,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.04520002566278,
-        "lookup_ms": 6.356699974276125,
-        "rerank_ms": 98.18999998969957,
-        "retrieval_ms": 112.59209999116138,
-        "validated_ms": 2142.537400010042
+        "embedding_ms": 11.280599981546402,
+        "lookup_ms": 10.597600019536912,
+        "rerank_ms": 107.96899994602427,
+        "retrieval_ms": 129.84749994939193,
+        "validated_ms": 799.0534999989904
       },
       "sources": [
         {
@@ -6880,6 +7167,12 @@
       "id": "ruby-theater-03",
       "category": "multi",
       "question": "For Ruby Theater, give the registration deadline and the item I can borrow.",
+      "expected_answer": "Registration for the Ruby Theater costume workshop closes on February 15. The Ruby Theater equipment desk lends each participant one needle kit.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "ruby-theater-entry.md",
+        "ruby-theater-equipment.md"
+      ],
       "query": "For Ruby Theater, give the registration deadline and the item I can borrow.",
       "ranks": [
         3,
@@ -6891,17 +7184,17 @@
         "mrr": 0.5,
         "retrieval_refusal": null,
         "faithfulness": 1,
-        "citation_accuracy": 0.5,
-        "answer_completeness": 0.5,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
         "correct_refusal": null,
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 9.016799973323941,
-        "lookup_ms": 8.609900018200278,
-        "rerank_ms": 100.92820000136271,
-        "retrieval_ms": 118.55529999593273,
-        "validated_ms": 2332.551400002558
+        "embedding_ms": 8.336600032635033,
+        "lookup_ms": 7.441099965944886,
+        "rerank_ms": 80.35210001980886,
+        "retrieval_ms": 96.12990001915023,
+        "validated_ms": 1389.9309000116773
       },
       "sources": [
         {
@@ -6980,7 +7273,7 @@
           "rerank": -10.777318954467773
         }
       ],
-      "answer": "The Ruby Theater equipment help desk extension is 381. [1]\n\nThe Ruby Theater equipment desk lends each participant one needle kit. [2]",
+      "answer": "Registration for the Ruby Theater costume workshop closes on February 15. [1]\n\nThe Ruby Theater equipment desk lends each participant one needle kit. [2]",
       "usage": {
         "model": "qwen2.5:3b",
         "input_tokens": 473,
@@ -6989,10 +7282,10 @@
       },
       "references": [
         {
-          "source": "ruby-theater-equipment.md",
-          "start": 169,
-          "end": 223,
-          "quote": "The Ruby Theater equipment help desk extension is 381."
+          "source": "ruby-theater-entry.md",
+          "start": 24,
+          "end": 97,
+          "quote": "Registration for the Ruby Theater costume workshop closes on February 15."
         },
         {
           "source": "ruby-theater-equipment.md",
@@ -7006,6 +7299,15 @@
       "id": "ruby-theater-04",
       "category": "multi",
       "question": "List the five Ruby Theater help desk extensions for entry, equipment, access, transport and expenses.",
+      "expected_answer": "The Ruby Theater entry help desk extension is 380. The Ruby Theater equipment help desk extension is 381. The Ruby Theater access help desk extension is 382. The Ruby Theater transport help desk extension is 383. The Ruby Theater expenses help desk extension is 384.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "ruby-theater-entry.md",
+        "ruby-theater-equipment.md",
+        "ruby-theater-access.md",
+        "ruby-theater-transport.md",
+        "ruby-theater-expenses.md"
+      ],
       "query": "List the five Ruby Theater help desk extensions for entry, equipment, access, transport and expenses.",
       "ranks": [
         5,
@@ -7026,11 +7328,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 11.746999982278794,
-        "lookup_ms": 13.351599976886064,
-        "rerank_ms": 143.48990004509687,
-        "retrieval_ms": 168.58870000578463,
-        "validated_ms": 3216.2588000064716
+        "embedding_ms": 9.175899962428957,
+        "lookup_ms": 12.076400045771152,
+        "rerank_ms": 101.18820000207052,
+        "retrieval_ms": 122.44089995510876,
+        "validated_ms": 984.4525000080466
       },
       "sources": [
         {
@@ -7109,7 +7411,7 @@
           "rerank": -4.771437168121338
         }
       ],
-      "answer": "The Ruby Theater access help desk extension is 382. [1]\n\nThe Ruby Theater entry help desk extension is 380. [2]\n\nThe Ruby Theater equipment help desk extension is 381. [3]\n\nThe Ruby Theater transport help desk extension is 383. [4]\n\nThe Ruby Theater expenses help desk extension is 384. [5]",
+      "answer": "The Ruby Theater access help desk extension is 382. [1]\n\nThe Ruby Theater equipment help desk extension is 381. [2]\n\nThe Ruby Theater transport help desk extension is 383. [3]\n\nThe Ruby Theater entry help desk extension is 380. [4]\n\nThe Ruby Theater expenses help desk extension is 384. [5]",
       "usage": {
         "model": "qwen2.5:3b",
         "input_tokens": 342,
@@ -7124,12 +7426,6 @@
           "quote": "The Ruby Theater access help desk extension is 382."
         },
         {
-          "source": "ruby-theater-entry.md",
-          "start": 150,
-          "end": 200,
-          "quote": "The Ruby Theater entry help desk extension is 380."
-        },
-        {
           "source": "ruby-theater-equipment.md",
           "start": 169,
           "end": 223,
@@ -7140,6 +7436,12 @@
           "start": 173,
           "end": 227,
           "quote": "The Ruby Theater transport help desk extension is 383."
+        },
+        {
+          "source": "ruby-theater-entry.md",
+          "start": 150,
+          "end": 200,
+          "quote": "The Ruby Theater entry help desk extension is 380."
         },
         {
           "source": "ruby-theater-expenses.md",
@@ -7153,6 +7455,11 @@
       "id": "ruby-theater-05",
       "category": "paraphrase",
       "question": "Which way in at Ruby Theater is suitable for a wheelchair?",
+      "expected_answer": "The accessible entrance to the Ruby Theater playhouse is beside Dressing Room B.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "ruby-theater-access.md"
+      ],
       "query": "Which way in at Ruby Theater is suitable for a wheelchair?",
       "ranks": [
         1
@@ -7169,11 +7476,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 9.324999991804361,
-        "lookup_ms": 5.856300005689263,
-        "rerank_ms": 114.56640000687912,
-        "retrieval_ms": 129.74790000589564,
-        "validated_ms": 4403.261600004043
+        "embedding_ms": 7.513799995649606,
+        "lookup_ms": 5.173999990802258,
+        "rerank_ms": 90.05340002477169,
+        "retrieval_ms": 102.74140001274645,
+        "validated_ms": 1473.135899985209
       },
       "sources": [
         {
@@ -7272,6 +7579,9 @@
       "id": "ruby-theater-06",
       "category": "unanswerable",
       "question": "What is the home address of the Ruby Theater director?",
+      "expected_answer": null,
+      "expected_refusal": true,
+      "expected_sources": [],
       "query": "What is the home address of the Ruby Theater director?",
       "ranks": [],
       "scores": {
@@ -7286,11 +7596,11 @@
         "answered": null
       },
       "timings": {
-        "embedding_ms": 8.25389998499304,
-        "lookup_ms": 4.769500053953379,
-        "rerank_ms": 120.57209998602048,
-        "retrieval_ms": 133.5957000264898,
-        "validated_ms": 1107.440200052224
+        "embedding_ms": 7.5963000417687,
+        "lookup_ms": 4.75729996105656,
+        "rerank_ms": 93.48470001714304,
+        "retrieval_ms": 105.83860002225265,
+        "validated_ms": 1121.6653999872506
       },
       "sources": [
         {
@@ -7382,6 +7692,11 @@
       "id": "ruby-theater-07",
       "category": "follow_up",
       "question": "What day does it leave?",
+      "expected_answer": "The free Ruby Theater shuttle leaves from Dressing Room B every Wednesday.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "ruby-theater-transport.md"
+      ],
       "query": "What day does it leave?",
       "ranks": [
         0
@@ -7398,11 +7713,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 7.300700002815574,
-        "lookup_ms": 5.773400014732033,
-        "rerank_ms": 93.1540000019595,
-        "retrieval_ms": 106.22830002103001,
-        "validated_ms": 3462.7299000276253
+        "embedding_ms": 6.1114999698475,
+        "lookup_ms": 5.192400014493614,
+        "rerank_ms": 80.92500001657754,
+        "retrieval_ms": 92.22910000244156,
+        "validated_ms": 1120.3860000241548
       },
       "sources": [
         {
@@ -7501,6 +7816,12 @@
       "id": "ruby-theater-08",
       "category": "conflict",
       "question": "Do the Ruby Theater expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
+      "expected_answer": "Submit meal receipts to Kai Ellis within 3 days. The Ruby Theater finance notice sets the meal receipt deadline at 6 days.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "ruby-theater-expenses.md",
+        "ruby-theater-finance.md"
+      ],
       "query": "Do the Ruby Theater expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
       "ranks": [
         2,
@@ -7518,11 +7839,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 11.18910004151985,
-        "lookup_ms": 8.205899968743324,
-        "rerank_ms": 124.40580001566559,
-        "retrieval_ms": 143.80090002669021,
-        "validated_ms": 1951.675099960994
+        "embedding_ms": 9.428999968804419,
+        "lookup_ms": 8.317100000567734,
+        "rerank_ms": 104.16570003144443,
+        "retrieval_ms": 121.91200000233948,
+        "validated_ms": 736.0015999875031
       },
       "sources": [
         {
@@ -7534,6 +7855,16 @@
           "name": "ruby-theater-expenses.md",
           "similarity": 0.7330679734389779,
           "rerank": 2.2506377696990967
+        },
+        {
+          "name": "ruby-theater-transport.md",
+          "similarity": 0.6463538233812112,
+          "rerank": -5.998151779174805
+        },
+        {
+          "name": "ruby-theater-entry.md",
+          "similarity": 0.6201523912043816,
+          "rerank": -6.600203514099121
         },
         {
           "name": "beacon-hill-finance.md",
@@ -7581,11 +7912,6 @@
           "rerank": 0.4470093846321106
         },
         {
-          "name": "ruby-theater-transport.md",
-          "similarity": 0.6463538233812112,
-          "rerank": -5.998151779174805
-        },
-        {
           "name": "beacon-hill-expenses.md",
           "similarity": 0.6278805732727051,
           "rerank": -6.020404815673828
@@ -7594,11 +7920,6 @@
           "name": "cottonwood-expenses.md",
           "similarity": 0.6359775066375732,
           "rerank": -6.211690902709961
-        },
-        {
-          "name": "ruby-theater-entry.md",
-          "similarity": 0.6201523912043816,
-          "rerank": -6.600203514099121
         }
       ],
       "answer": "The sources give different figures.\n\nThe Ruby Theater finance notice sets the meal receipt deadline at 6 days. [1]\n\nSubmit meal receipts to Kai Ellis within 3 days. [2]",
@@ -7627,6 +7948,11 @@
       "id": "ruby-theater-09",
       "category": "direct",
       "question": "What color are the signs at Ruby Theater reception?",
+      "expected_answer": "Follow the plum signs from reception.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "ruby-theater-access.md"
+      ],
       "query": "What color are the signs at Ruby Theater reception?",
       "ranks": [
         1
@@ -7643,11 +7969,11 @@
         "answered": 0
       },
       "timings": {
-        "embedding_ms": 7.942199998069555,
-        "lookup_ms": 5.620200012344867,
-        "rerank_ms": 106.44199996022508,
-        "retrieval_ms": 120.0045999721624,
-        "validated_ms": 3967.693699989468
+        "embedding_ms": 6.32200000109151,
+        "lookup_ms": 5.274299997836351,
+        "rerank_ms": 97.96270000515506,
+        "retrieval_ms": 109.55930000636727,
+        "validated_ms": 1350.6830999976955
       },
       "sources": [
         {
@@ -7739,6 +8065,11 @@
       "id": "ruby-theater-10",
       "category": "paraphrase",
       "question": "Who takes back the gear at Ruby Theater?",
+      "expected_answer": "Return borrowed equipment to Kai Ellis before leaving the playhouse.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "ruby-theater-equipment.md"
+      ],
       "query": "Who takes back the gear at Ruby Theater?",
       "ranks": [
         1
@@ -7755,11 +8086,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 7.178200001362711,
-        "lookup_ms": 5.4647999932058156,
-        "rerank_ms": 106.55690002022311,
-        "retrieval_ms": 119.20019995886832,
-        "validated_ms": 1141.8673999723978
+        "embedding_ms": 8.427900029346347,
+        "lookup_ms": 5.6924999807961285,
+        "rerank_ms": 109.5991000183858,
+        "retrieval_ms": 123.71969997184351,
+        "validated_ms": 1517.124200006947
       },
       "sources": [
         {
@@ -7858,6 +8189,11 @@
       "id": "garden-gate-01",
       "category": "direct",
       "question": "When does registration close for the Garden Gate plant fair?",
+      "expected_answer": "Registration for the Garden Gate plant fair closes on September 5.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "garden-gate-entry.md"
+      ],
       "query": "When does registration close for the Garden Gate plant fair?",
       "ranks": [
         1
@@ -7874,11 +8210,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 7.526299974415451,
-        "lookup_ms": 6.78130000596866,
-        "rerank_ms": 127.28489999426529,
-        "retrieval_ms": 141.59279997693375,
-        "validated_ms": 2245.4710000311024
+        "embedding_ms": 8.00359999993816,
+        "lookup_ms": 6.058799976017326,
+        "rerank_ms": 108.20539999986067,
+        "retrieval_ms": 122.26809997810051,
+        "validated_ms": 1031.3064999645576
       },
       "sources": [
         {
@@ -7977,6 +8313,11 @@
       "id": "garden-gate-02",
       "category": "direct",
       "question": "What is the Garden Gate meal reimbursement limit?",
+      "expected_answer": "The Garden Gate meal reimbursement limit is 39 credits per person.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "garden-gate-expenses.md"
+      ],
       "query": "What is the Garden Gate meal reimbursement limit?",
       "ranks": [
         1
@@ -7993,11 +8334,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 7.989900012034923,
-        "lookup_ms": 7.256299955770373,
-        "rerank_ms": 106.48539999965578,
-        "retrieval_ms": 121.73189996974543,
-        "validated_ms": 2275.1211000140756
+        "embedding_ms": 7.6911000069230795,
+        "lookup_ms": 8.351999975275248,
+        "rerank_ms": 96.53879998950288,
+        "retrieval_ms": 112.58219997398555,
+        "validated_ms": 808.6794000118971
       },
       "sources": [
         {
@@ -8096,6 +8437,12 @@
       "id": "garden-gate-03",
       "category": "multi",
       "question": "For Garden Gate, give the registration deadline and the item I can borrow.",
+      "expected_answer": "Registration for the Garden Gate plant fair closes on September 5. The Garden Gate equipment desk lends each participant one trowel.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "garden-gate-entry.md",
+        "garden-gate-equipment.md"
+      ],
       "query": "For Garden Gate, give the registration deadline and the item I can borrow.",
       "ranks": [
         2,
@@ -8113,11 +8460,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.90580000123009,
-        "lookup_ms": 7.914499961771071,
-        "rerank_ms": 105.55069998372346,
-        "retrieval_ms": 122.37119994824752,
-        "validated_ms": 4642.722100019455
+        "embedding_ms": 7.651099993381649,
+        "lookup_ms": 9.174600010737777,
+        "rerank_ms": 84.09139997093007,
+        "retrieval_ms": 100.9172999765724,
+        "validated_ms": 1386.615300027188
       },
       "sources": [
         {
@@ -8222,6 +8569,15 @@
       "id": "garden-gate-04",
       "category": "multi",
       "question": "List the five Garden Gate help desk extensions for entry, equipment, access, transport and expenses.",
+      "expected_answer": "The Garden Gate entry help desk extension is 400. The Garden Gate equipment help desk extension is 401. The Garden Gate access help desk extension is 402. The Garden Gate transport help desk extension is 403. The Garden Gate expenses help desk extension is 404.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "garden-gate-entry.md",
+        "garden-gate-equipment.md",
+        "garden-gate-access.md",
+        "garden-gate-transport.md",
+        "garden-gate-expenses.md"
+      ],
       "query": "List the five Garden Gate help desk extensions for entry, equipment, access, transport and expenses.",
       "ranks": [
         5,
@@ -8242,11 +8598,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 9.951399988494813,
-        "lookup_ms": 11.889400018844754,
-        "rerank_ms": 120.1588999829255,
-        "retrieval_ms": 141.99999999254942,
-        "validated_ms": 2912.2031000442803
+        "embedding_ms": 10.421299957670271,
+        "lookup_ms": 11.019100027624518,
+        "rerank_ms": 99.64239998953417,
+        "retrieval_ms": 121.0830999771133,
+        "validated_ms": 983.0060999956913
       },
       "sources": [
         {
@@ -8369,6 +8725,11 @@
       "id": "garden-gate-05",
       "category": "paraphrase",
       "question": "Which way in at Garden Gate is suitable for a wheelchair?",
+      "expected_answer": "The accessible entrance to the Garden Gate greenhouse is beside Fern Court.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "garden-gate-access.md"
+      ],
       "query": "Which way in at Garden Gate is suitable for a wheelchair?",
       "ranks": [
         1
@@ -8385,11 +8746,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.96980002289638,
-        "lookup_ms": 6.024900008924305,
-        "rerank_ms": 123.6166000016965,
-        "retrieval_ms": 138.61150003504008,
-        "validated_ms": 4552.90219996823
+        "embedding_ms": 7.894199981819838,
+        "lookup_ms": 5.655899993143976,
+        "rerank_ms": 87.41790003841743,
+        "retrieval_ms": 100.96830001566559,
+        "validated_ms": 1483.76020003343
       },
       "sources": [
         {
@@ -8488,6 +8849,9 @@
       "id": "garden-gate-06",
       "category": "unanswerable",
       "question": "What is the home address of the Garden Gate director?",
+      "expected_answer": null,
+      "expected_refusal": true,
+      "expected_sources": [],
       "query": "What is the home address of the Garden Gate director?",
       "ranks": [],
       "scores": {
@@ -8502,11 +8866,11 @@
         "answered": null
       },
       "timings": {
-        "embedding_ms": 9.332099987659603,
-        "lookup_ms": 5.664800002705306,
-        "rerank_ms": 105.40840000612661,
-        "retrieval_ms": 120.40569999953732,
-        "validated_ms": 1248.510700010229
+        "embedding_ms": 7.181300024967641,
+        "lookup_ms": 30.05559998564422,
+        "rerank_ms": 83.48600001772866,
+        "retrieval_ms": 120.72310002986342,
+        "validated_ms": 485.05029996158555
       },
       "sources": [
         {
@@ -8598,6 +8962,11 @@
       "id": "garden-gate-07",
       "category": "follow_up",
       "question": "What day does it leave?",
+      "expected_answer": "The free Garden Gate shuttle leaves from Fern Court every Sunday.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "garden-gate-transport.md"
+      ],
       "query": "What day does it leave?",
       "ranks": [
         0
@@ -8614,11 +8983,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 6.0143000446259975,
-        "lookup_ms": 5.605899961665273,
-        "rerank_ms": 89.64760001981631,
-        "retrieval_ms": 101.26800002763048,
-        "validated_ms": 1134.7181999590248
+        "embedding_ms": 5.6798000005073845,
+        "lookup_ms": 5.729499971494079,
+        "rerank_ms": 73.41150002321228,
+        "retrieval_ms": 84.8208999959752,
+        "validated_ms": 1115.08469999535
       },
       "sources": [
         {
@@ -8717,9 +9086,15 @@
       "id": "garden-gate-08",
       "category": "conflict",
       "question": "Do the Garden Gate expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
+      "expected_answer": "Submit meal receipts to Pia Lee within 4 days. The Garden Gate finance notice sets the meal receipt deadline at 10 days.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "garden-gate-expenses.md",
+        "garden-gate-finance.md"
+      ],
       "query": "Do the Garden Gate expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
       "ranks": [
-        3,
+        2,
         1
       ],
       "scores": {
@@ -8734,11 +9109,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 11.46910001989454,
-        "lookup_ms": 8.750899985898286,
-        "rerank_ms": 139.54990002093837,
-        "retrieval_ms": 159.7701000282541,
-        "validated_ms": 1996.617199969478
+        "embedding_ms": 10.3135000099428,
+        "lookup_ms": 7.9283000086434186,
+        "rerank_ms": 105.0804000115022,
+        "retrieval_ms": 123.32250003237277,
+        "validated_ms": 736.9882999919355
       },
       "sources": [
         {
@@ -8747,14 +9122,19 @@
           "rerank": 6.353096008300781
         },
         {
-          "name": "cottonwood-finance.md",
-          "similarity": 0.7671072344247852,
-          "rerank": 2.0741395950317383
-        },
-        {
           "name": "garden-gate-expenses.md",
           "similarity": 0.7112194935577658,
           "rerank": 1.7881176471710205
+        },
+        {
+          "name": "garden-gate-transport.md",
+          "similarity": 0.5966140627861065,
+          "rerank": -7.299474239349365
+        },
+        {
+          "name": "cottonwood-finance.md",
+          "similarity": 0.7671072344247852,
+          "rerank": 2.0741395950317383
         },
         {
           "name": "beacon-hill-finance.md",
@@ -8810,11 +9190,6 @@
           "name": "tidal-marsh-expenses.md",
           "similarity": 0.638207614421849,
           "rerank": -6.8189473152160645
-        },
-        {
-          "name": "garden-gate-transport.md",
-          "similarity": 0.5966140627861065,
-          "rerank": -7.299474239349365
         }
       ],
       "answer": "The sources give different figures.\n\nThe Garden Gate finance notice sets the meal receipt deadline at 10 days. [1]\n\nSubmit meal receipts to Pia Lee within 4 days. [2]",
@@ -8843,6 +9218,11 @@
       "id": "garden-gate-09",
       "category": "direct",
       "question": "What color are the signs at Garden Gate reception?",
+      "expected_answer": "Follow the sage signs from reception.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "garden-gate-access.md"
+      ],
       "query": "What color are the signs at Garden Gate reception?",
       "ranks": [
         1
@@ -8859,11 +9239,11 @@
         "answered": 0
       },
       "timings": {
-        "embedding_ms": 7.694499974604696,
-        "lookup_ms": 6.710000045131892,
-        "rerank_ms": 103.46249997382984,
-        "retrieval_ms": 117.86729999585077,
-        "validated_ms": 4016.5783999837004
+        "embedding_ms": 6.645800021942705,
+        "lookup_ms": 5.402699986007065,
+        "rerank_ms": 86.52910002274439,
+        "retrieval_ms": 98.57780003221706,
+        "validated_ms": 1318.0152000277303
       },
       "sources": [
         {
@@ -8955,6 +9335,11 @@
       "id": "garden-gate-10",
       "category": "paraphrase",
       "question": "Who takes back the gear at Garden Gate?",
+      "expected_answer": "Return borrowed equipment to Pia Lee before leaving the greenhouse.",
+      "expected_refusal": false,
+      "expected_sources": [
+        "garden-gate-equipment.md"
+      ],
       "query": "Who takes back the gear at Garden Gate?",
       "ranks": [
         1
@@ -8971,11 +9356,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 7.077899994328618,
-        "lookup_ms": 5.523999978322536,
-        "rerank_ms": 102.06860001198947,
-        "retrieval_ms": 114.67069998616353,
-        "validated_ms": 3201.723200036213
+        "embedding_ms": 6.032100005540997,
+        "lookup_ms": 5.030899948906153,
+        "rerank_ms": 86.0435000504367,
+        "retrieval_ms": 97.10690000792965,
+        "validated_ms": 1484.5691999653354
       },
       "sources": [
         {
@@ -9071,13 +9456,14 @@
       ]
     }
   ],
+  "ollama_digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
   "index": {
     "documents": 60,
     "chunks": 60,
-    "embedding_ms": 1107.7280000317842,
-    "index_ms": 1275.6657999707386,
+    "embedding_ms": 1140.3810000047088,
+    "index_ms": 1314.351600012742,
     "dataset_sha256": "eebfab715b00c75d76dc4e613de2f8cb78e1abd693d44c08cb085e5aa693a3b3"
   },
-  "created_at": "2026-12-28T07:49:49.893555+00:00",
+  "created_at": "2026-12-28T08:22:08.203756+00:00",
   "threshold": 0.58
 }

@@ -1,7 +1,7 @@
 {
   "pipeline": 4,
   "configuration": {
-    "pipeline_sha256": "65706fcf617e21f7bfcd2b5d7fe97dd68a213e7c001272f73a225d328224403a",
+    "pipeline_sha256": "a38e5e2b77bb73b104914401a9c673adc12d3f1f6a3f1fee6785aced4c92647c",
     "chunk_tokens": 384,
     "chunk_overlap": 64,
     "semantic_limit": 20,
@@ -17,19 +17,19 @@
   "count": 70,
   "metrics": {
     "answer_completeness": {
-      "value": 0.875,
+      "value": 0.9,
       "n": 60,
-      "sum": 52.5
+      "sum": 54.0
     },
     "answered": {
-      "value": 0.8833333333333333,
+      "value": 0.9,
       "n": 60,
-      "sum": 53.0
+      "sum": 54.0
     },
     "citation_accuracy": {
-      "value": 0.9905660377358491,
-      "n": 53,
-      "sum": 52.5
+      "value": 1.0,
+      "n": 54,
+      "sum": 54.0
     },
     "correct_refusal": {
       "value": 1.0,
@@ -38,8 +38,8 @@
     },
     "faithfulness": {
       "value": 1.0,
-      "n": 53,
-      "sum": 53.0
+      "n": 54,
+      "sum": 54.0
     },
     "mrr": {
       "value": 0.9416666666666667,
@@ -52,9 +52,9 @@
       "sum": 7.0
     },
     "recall": {
-      "value": 0.9916666666666667,
+      "value": 1.0,
       "n": 60,
-      "sum": 59.5
+      "sum": 60.0
     },
     "retrieval_refusal": {
       "value": 0.0,
@@ -64,24 +64,24 @@
   },
   "latency": {
     "embedding_ms": {
-      "p50": 9.010750014567748,
-      "p95": 13.457639986881983
+      "p50": 8.08294999296777,
+      "p95": 11.219495022669433
     },
     "lookup_ms": {
-      "p50": 7.569749985123053,
-      "p95": 18.21666500181891
+      "p50": 6.710149988066405,
+      "p95": 12.114570019184612
     },
     "rerank_ms": {
-      "p50": 137.5273000157904,
-      "p95": 195.9836299938615
+      "p50": 103.53500000201166,
+      "p95": 128.9840899873525
     },
     "retrieval_ms": {
-      "p50": 156.53114998713136,
-      "p95": 230.36240997898855
+      "p50": 119.21710000024177,
+      "p95": 147.77245999430306
     },
     "validated_ms": {
-      "p50": 1977.679800009355,
-      "p95": 4721.032025007298
+      "p50": 1245.3703499922995,
+      "p95": 1538.0033350142185
     }
   },
   "categories": {
@@ -89,19 +89,19 @@
       "count": 7,
       "metrics": {
         "answer_completeness": {
-          "value": 0.8571428571428571,
+          "value": 1.0,
           "n": 7,
-          "sum": 6.0
+          "sum": 7.0
         },
         "answered": {
-          "value": 0.8571428571428571,
+          "value": 1.0,
           "n": 7,
-          "sum": 6.0
+          "sum": 7.0
         },
         "citation_accuracy": {
           "value": 1.0,
-          "n": 6,
-          "sum": 6.0
+          "n": 7,
+          "sum": 7.0
         },
         "correct_refusal": {
           "value": null,
@@ -110,8 +110,8 @@
         },
         "faithfulness": {
           "value": 1.0,
-          "n": 6,
-          "sum": 6.0
+          "n": 7,
+          "sum": 7.0
         },
         "mrr": {
           "value": 1.0,
@@ -124,9 +124,9 @@
           "sum": 0
         },
         "recall": {
-          "value": 0.9285714285714286,
+          "value": 1.0,
           "n": 7,
-          "sum": 6.5
+          "sum": 7.0
         },
         "retrieval_refusal": {
           "value": null,
@@ -136,24 +136,24 @@
       },
       "latency": {
         "embedding_ms": {
-          "p50": 12.016799999400973,
-          "p95": 14.34025999624282
+          "p50": 9.529999981168658,
+          "p95": 11.273330030962825
         },
         "lookup_ms": {
-          "p50": 9.768399992026389,
-          "p95": 32.50305002438834
+          "p50": 9.255299984943122,
+          "p95": 10.567809973144904
         },
         "rerank_ms": {
-          "p50": 159.22370000043884,
-          "p95": 177.36616997863166
+          "p50": 118.63300000550225,
+          "p95": 129.15385998785496
         },
         "retrieval_ms": {
-          "p50": 181.88659998122603,
-          "p95": 218.2249599951319
+          "p50": 137.01669999863952,
+          "p95": 148.6383900162764
         },
         "validated_ms": {
-          "p50": 2087.9901999724098,
-          "p95": 2402.117220015498
+          "p50": 738.9872000203468,
+          "p95": 751.3457500026561
         }
       }
     },
@@ -208,24 +208,24 @@
       },
       "latency": {
         "embedding_ms": {
-          "p50": 8.68595001520589,
-          "p95": 10.189844999695195
+          "p50": 7.859450037358329,
+          "p95": 9.338969984673895
         },
         "lookup_ms": {
-          "p50": 6.970699963858351,
-          "p95": 11.982935003470628
+          "p50": 6.424699997296557,
+          "p95": 11.805824987823133
         },
         "rerank_ms": {
-          "p50": 138.829950010404,
-          "p95": 241.07028001453716
+          "p50": 103.25139999622479,
+          "p95": 146.54099001490957
         },
         "retrieval_ms": {
-          "p50": 153.63684998010285,
-          "p95": 258.39391996269103
+          "p50": 119.21710000024177,
+          "p95": 163.4547299996482
         },
         "validated_ms": {
-          "p50": 2117.8968500171322,
-          "p95": 3507.7441300003547
+          "p50": 1033.3044999861158,
+          "p95": 1446.3901349605285
         }
       }
     },
@@ -280,24 +280,24 @@
       },
       "latency": {
         "embedding_ms": {
-          "p50": 8.740300021599978,
-          "p95": 9.932640026090667
+          "p50": 6.990899972151965,
+          "p95": 8.442140003899112
         },
         "lookup_ms": {
-          "p50": 8.681399980559945,
-          "p95": 9.686469996813685
+          "p50": 7.184399990364909,
+          "p95": 8.228579978458583
         },
         "rerank_ms": {
-          "p50": 132.66429997747764,
-          "p95": 151.83609000523575
+          "p50": 95.61080002458766,
+          "p95": 116.52763999300076
         },
         "retrieval_ms": {
-          "p50": 150.08619998116046,
-          "p95": 170.65375000820495
+          "p50": 109.59780000848696,
+          "p95": 132.4359499849379
         },
         "validated_ms": {
-          "p50": 4509.953600005247,
-          "p95": 4952.862439997261
+          "p50": 1352.8541999985464,
+          "p95": 1378.6093799921218
         }
       }
     },
@@ -352,24 +352,24 @@
       },
       "latency": {
         "embedding_ms": {
-          "p50": 8.825599972624332,
-          "p95": 10.167769977124408
+          "p50": 10.045100003480911,
+          "p95": 18.062929972074926
         },
         "lookup_ms": {
-          "p50": 6.759800016880035,
-          "p95": 7.265780045418069
+          "p50": 6.744399957824498,
+          "p95": 7.9405900032725185
         },
         "rerank_ms": {
-          "p50": 148.77059997525066,
-          "p95": 160.5051600083243
+          "p50": 133.26239999150857,
+          "p95": 177.56337000173517
         },
         "retrieval_ms": {
-          "p50": 164.9189000017941,
-          "p95": 177.48929000808857
+          "p50": 149.91139998892322,
+          "p95": 203.55319998343475
         },
         "validated_ms": {
-          "p50": 1284.9950999952853,
-          "p95": 4317.233610007679
+          "p50": 1526.7363999737427,
+          "p95": 1579.103980009677
         }
       }
     },
@@ -377,9 +377,9 @@
       "count": 14,
       "metrics": {
         "answer_completeness": {
-          "value": 0.9642857142857143,
+          "value": 1.0,
           "n": 14,
-          "sum": 13.5
+          "sum": 14.0
         },
         "answered": {
           "value": 1.0,
@@ -387,9 +387,9 @@
           "sum": 14.0
         },
         "citation_accuracy": {
-          "value": 0.9642857142857143,
+          "value": 1.0,
           "n": 14,
-          "sum": 13.5
+          "sum": 14.0
         },
         "correct_refusal": {
           "value": null,
@@ -424,24 +424,24 @@
       },
       "latency": {
         "embedding_ms": {
-          "p50": 11.8609499768354,
-          "p95": 17.26957997889258
+          "p50": 8.589349978137761,
+          "p95": 10.02337001846172
         },
         "lookup_ms": {
-          "p50": 14.851899992208928,
-          "p95": 23.177240026416253
+          "p50": 10.120750026544556,
+          "p95": 12.054690017248504
         },
         "rerank_ms": {
-          "p50": 148.8007000007201,
-          "p95": 204.61633501108736
+          "p50": 103.95759998937137,
+          "p95": 113.27539000485558
         },
         "retrieval_ms": {
-          "p50": 173.85935003403574,
-          "p95": 234.94409497652669
+          "p50": 124.79169998550788,
+          "p95": 134.27372498845216
         },
         "validated_ms": {
-          "p50": 3043.8498000148684,
-          "p95": 3947.482435032725
+          "p50": 1190.1323999918532,
+          "p95": 1406.5818750241306
         }
       }
     },
@@ -496,24 +496,24 @@
       },
       "latency": {
         "embedding_ms": {
-          "p50": 8.123799983877689,
-          "p95": 11.040100012905896
+          "p50": 7.6351999887265265,
+          "p95": 10.033049969933927
         },
         "lookup_ms": {
-          "p50": 5.5294000194408,
-          "p95": 7.57464999333024
+          "p50": 5.357899994123727,
+          "p95": 26.714200008427724
         },
         "rerank_ms": {
-          "p50": 129.03860001824796,
-          "p95": 151.89639996970072
+          "p50": 97.82439999980852,
+          "p95": 111.96534999180585
         },
         "retrieval_ms": {
-          "p50": 142.00829999754205,
-          "p95": 169.31164998095483
+          "p50": 112.21809999551624,
+          "p95": 135.8691000204999
         },
         "validated_ms": {
-          "p50": 1334.93939996697,
-          "p95": 4410.86499998346
+          "p50": 1498.210999998264,
+          "p95": 1540.736700000707
         }
       }
     },
@@ -568,24 +568,24 @@
       },
       "latency": {
         "embedding_ms": {
-          "p50": 8.969150017946959,
-          "p95": 11.522635002620518
+          "p50": 7.8586500021629035,
+          "p95": 10.760495014255863
         },
         "lookup_ms": {
-          "p50": 6.659700011368841,
-          "p95": 11.185734992614009
+          "p50": 5.485350004164502,
+          "p95": 6.228019972331822
         },
         "rerank_ms": {
-          "p50": 130.77920002979226,
-          "p95": 166.15247001172975
+          "p50": 104.13434999645688,
+          "p95": 119.42291999584994
         },
         "retrieval_ms": {
-          "p50": 148.31439999397844,
-          "p95": 183.42564499762375
+          "p50": 119.15005001355894,
+          "p95": 133.6176049837377
         },
         "validated_ms": {
-          "p50": 1334.3133000016678,
-          "p95": 3899.0737799729686
+          "p50": 1137.5815499923192,
+          "p95": 1366.2997550069122
         }
       }
     }
@@ -616,11 +616,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 6.939100043382496,
-        "lookup_ms": 12.566799996420741,
-        "rerank_ms": 313.2158999796957,
-        "retrieval_ms": 332.7220000210218,
-        "validated_ms": 4179.78150001727
+        "embedding_ms": 8.263099996838719,
+        "lookup_ms": 10.724099993240088,
+        "rerank_ms": 263.18190002348274,
+        "retrieval_ms": 282.16930001508445,
+        "validated_ms": 1936.0062000341713
       },
       "sources": [
         {
@@ -740,11 +740,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 9.937499999068677,
-        "lookup_ms": 11.879900004714727,
-        "rerank_ms": 160.62400001101196,
-        "retrieval_ms": 182.44180001784116,
-        "validated_ms": 1633.3541999920271
+        "embedding_ms": 9.680499962996691,
+        "lookup_ms": 6.867100019007921,
+        "rerank_ms": 125.95730001339689,
+        "retrieval_ms": 142.5050999969244,
+        "validated_ms": 821.7869999934919
       },
       "sources": [
         {
@@ -866,11 +866,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 10.277800029143691,
-        "lookup_ms": 11.583999963477254,
-        "rerank_ms": 130.4255000432022,
-        "retrieval_ms": 152.28770003886893,
-        "validated_ms": 1417.5940999994054
+        "embedding_ms": 8.898200001567602,
+        "lookup_ms": 6.79610000224784,
+        "rerank_ms": 99.9597999616526,
+        "retrieval_ms": 115.6543999677524,
+        "validated_ms": 1393.119900021702
       },
       "sources": [
         {
@@ -1004,11 +1004,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 12.185100000351667,
-        "lookup_ms": 15.3448999626562,
-        "rerank_ms": 159.07080000033602,
-        "retrieval_ms": 186.60109996562824,
-        "validated_ms": 3289.4699000171386
+        "embedding_ms": 9.774800040759146,
+        "lookup_ms": 11.92829996580258,
+        "rerank_ms": 110.8405000413768,
+        "retrieval_ms": 132.54379999125376,
+        "validated_ms": 992.2004999825731
       },
       "sources": [
         {
@@ -1152,11 +1152,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 9.996199980378151,
-        "lookup_ms": 7.6283999951556325,
-        "rerank_ms": 143.0767999845557,
-        "retrieval_ms": 160.70189996389672,
-        "validated_ms": 1721.3230000343174
+        "embedding_ms": 7.97249999595806,
+        "lookup_ms": 5.46430004760623,
+        "rerank_ms": 120.06669997936115,
+        "retrieval_ms": 133.50370002444834,
+        "validated_ms": 1489.639499981422
       },
       "sources": [
         {
@@ -1272,11 +1272,11 @@
         "answered": null
       },
       "timings": {
-        "embedding_ms": 9.298299963120371,
-        "lookup_ms": 7.0183000061661005,
-        "rerank_ms": 164.37080001924187,
-        "retrieval_ms": 180.68779999157414,
-        "validated_ms": 1708.1009999965318
+        "embedding_ms": 8.410400012508035,
+        "lookup_ms": 5.515199969522655,
+        "rerank_ms": 123.51810000836849,
+        "retrieval_ms": 137.44399999268353,
+        "validated_ms": 495.7570999977179
       },
       "sources": [
         {
@@ -1389,11 +1389,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 10.04100003046915,
-        "lookup_ms": 8.95629997830838,
-        "rerank_ms": 154.5056999893859,
-        "retrieval_ms": 173.50330000044778,
-        "validated_ms": 4976.924000016879
+        "embedding_ms": 8.231999992858618,
+        "lookup_ms": 7.06730003003031,
+        "rerank_ms": 102.07839997019619,
+        "retrieval_ms": 117.37779999384657,
+        "validated_ms": 1361.3577999640256
       },
       "sources": [
         {
@@ -1515,11 +1515,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 12.576400011312217,
-        "lookup_ms": 6.767400016542524,
-        "rerank_ms": 180.94759999075904,
-        "retrieval_ms": 200.29180002165958,
-        "validated_ms": 2274.011100002099
+        "embedding_ms": 11.022099992260337,
+        "lookup_ms": 5.774300021585077,
+        "rerank_ms": 128.3615999855101,
+        "retrieval_ms": 145.15820000087842,
+        "validated_ms": 749.0487000322901
       },
       "sources": [
         {
@@ -1531,6 +1531,21 @@
           "name": "copper-finch-expenses.md",
           "similarity": 0.7287401395285226,
           "rerank": 2.286585569381714
+        },
+        {
+          "name": "copper-finch-transport.md",
+          "similarity": 0.6500963360128614,
+          "rerank": -5.7511091232299805
+        },
+        {
+          "name": "copper-finch-entry.md",
+          "similarity": 0.6418975164768119,
+          "rerank": -6.432967185974121
+        },
+        {
+          "name": "copper-finch-equipment.md",
+          "similarity": 0.6392919206197226,
+          "rerank": -6.791447639465332
         },
         {
           "name": "beacon-hill-finance.md",
@@ -1578,24 +1593,9 @@
           "rerank": 0.5981348156929016
         },
         {
-          "name": "copper-finch-transport.md",
-          "similarity": 0.6500963360128614,
-          "rerank": -5.7511091232299805
-        },
-        {
-          "name": "copper-finch-entry.md",
-          "similarity": 0.6418975164768119,
-          "rerank": -6.432967185974121
-        },
-        {
           "name": "garden-gate-expenses.md",
           "similarity": 0.6314514843927164,
           "rerank": -6.507075309753418
-        },
-        {
-          "name": "copper-finch-equipment.md",
-          "similarity": 0.6392919206197226,
-          "rerank": -6.791447639465332
         }
       ],
       "answer": "The sources give different figures.\n\nThe Copper Finch finance notice sets the meal receipt deadline at 5 days. [1]\n\nSubmit meal receipts to Ada Mills within 3 days. [2]",
@@ -1645,11 +1645,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 10.316899977624416,
-        "lookup_ms": 6.759800016880035,
-        "rerank_ms": 161.80900001199916,
-        "retrieval_ms": 178.88600000878796,
-        "validated_ms": 4654.149000009056
+        "embedding_ms": 18.953799968585372,
+        "lookup_ms": 8.073500008322299,
+        "rerank_ms": 182.48570000287145,
+        "retrieval_ms": 209.51339998282492,
+        "validated_ms": 1584.9226000136696
       },
       "sources": [
         {
@@ -1765,11 +1765,11 @@
         "answered": null
       },
       "timings": {
-        "embedding_ms": 6.981799961067736,
-        "lookup_ms": 14.104300003964454,
-        "rerank_ms": 128.07630002498627,
-        "retrieval_ms": 149.16259999154136,
-        "validated_ms": 3964.3442999804392
+        "embedding_ms": 8.86589998845011,
+        "lookup_ms": 5.657000001519918,
+        "rerank_ms": 114.41769998054951,
+        "retrieval_ms": 128.9408999728039,
+        "validated_ms": 1367.0045000035316
       },
       "sources": [
         {
@@ -1882,11 +1882,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.366199966985732,
-        "lookup_ms": 8.572100021410733,
-        "rerank_ms": 228.3387000206858,
-        "retrieval_ms": 245.2771999523975,
-        "validated_ms": 1246.7123999958858
+        "embedding_ms": 8.203099947422743,
+        "lookup_ms": 8.207700040657073,
+        "rerank_ms": 115.88999995728955,
+        "retrieval_ms": 132.3010999476537,
+        "validated_ms": 1263.252399978228
       },
       "sources": [
         {
@@ -2006,11 +2006,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.130900037940592,
-        "lookup_ms": 7.801299972925335,
-        "rerank_ms": 112.92340001091361,
-        "retrieval_ms": 128.85590002406389,
-        "validated_ms": 2210.10780002689
+        "embedding_ms": 9.278699988499284,
+        "lookup_ms": 17.935599957127124,
+        "rerank_ms": 98.99910003878176,
+        "retrieval_ms": 126.21369998669252,
+        "validated_ms": 792.5421000109054
       },
       "sources": [
         {
@@ -2132,11 +2132,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.466999977827072,
-        "lookup_ms": 11.051800043787807,
-        "rerank_ms": 118.78459999570623,
-        "retrieval_ms": 138.303600018844,
-        "validated_ms": 1269.8403000249527
+        "embedding_ms": 8.04059999063611,
+        "lookup_ms": 9.028100001160055,
+        "rerank_ms": 108.00589999416843,
+        "retrieval_ms": 125.0749999890104,
+        "validated_ms": 1396.6365000233054
       },
       "sources": [
         {
@@ -2270,11 +2270,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 12.041500012855977,
-        "lookup_ms": 14.358900021761656,
-        "rerank_ms": 131.5632999758236,
-        "retrieval_ms": 157.9640000127256,
-        "validated_ms": 3019.655200012494
+        "embedding_ms": 9.337299969047308,
+        "lookup_ms": 11.949900013860315,
+        "rerank_ms": 112.82199999550357,
+        "retrieval_ms": 134.1093999799341,
+        "validated_ms": 992.6114999689162
       },
       "sources": [
         {
@@ -2418,11 +2418,11 @@
         "answered": 0
       },
       "timings": {
-        "embedding_ms": 8.545099990442395,
-        "lookup_ms": 4.8948999610729516,
-        "rerank_ms": 120.1050000381656,
-        "retrieval_ms": 133.5452999919653,
-        "validated_ms": 1154.7133999993093
+        "embedding_ms": 8.543699979782104,
+        "lookup_ms": 5.168100004084408,
+        "rerank_ms": 103.86400000425056,
+        "retrieval_ms": 117.57599998963997,
+        "validated_ms": 1543.0435999878682
       },
       "sources": [
         {
@@ -2531,11 +2531,11 @@
         "answered": null
       },
       "timings": {
-        "embedding_ms": 8.886400028131902,
-        "lookup_ms": 6.036999984644353,
-        "rerank_ms": 119.18750003678724,
-        "retrieval_ms": 134.1111000510864,
-        "validated_ms": 1111.4999999990687
+        "embedding_ms": 9.127600002102554,
+        "lookup_ms": 6.24349998543039,
+        "rerank_ms": 109.58749998826534,
+        "retrieval_ms": 124.95889997808263,
+        "validated_ms": 1147.3890999914147
       },
       "sources": [
         {
@@ -2648,11 +2648,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 6.879700056742877,
-        "lookup_ms": 7.860299956519157,
-        "rerank_ms": 123.8078000023961,
-        "retrieval_ms": 138.5481000179425,
-        "validated_ms": 4196.21109997388
+        "embedding_ms": 7.105400029104203,
+        "lookup_ms": 7.055800000671297,
+        "rerank_ms": 92.04569994471967,
+        "retrieval_ms": 106.20719997677952,
+        "validated_ms": 1341.308199975174
       },
       "sources": [
         {
@@ -2774,11 +2774,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 12.016799999400973,
-        "lookup_ms": 9.737999993376434,
-        "rerank_ms": 147.68809999804944,
-        "retrieval_ms": 169.4431999931112,
-        "validated_ms": 2087.9901999724098
+        "embedding_ms": 11.381000047549605,
+        "lookup_ms": 9.255299984943122,
+        "rerank_ms": 129.4933999888599,
+        "retrieval_ms": 150.12990002287552,
+        "validated_ms": 752.3301999899559
       },
       "sources": [
         {
@@ -2790,6 +2790,16 @@
           "name": "tidal-marsh-expenses.md",
           "similarity": 0.7254129811875248,
           "rerank": 2.052934169769287
+        },
+        {
+          "name": "tidal-marsh-transport.md",
+          "similarity": 0.6199711191671431,
+          "rerank": -5.927581787109375
+        },
+        {
+          "name": "tidal-marsh-entry.md",
+          "similarity": 0.6345495581626892,
+          "rerank": -6.644361972808838
         },
         {
           "name": "lime-quay-finance.md",
@@ -2837,11 +2847,6 @@
           "rerank": -0.3880084753036499
         },
         {
-          "name": "tidal-marsh-transport.md",
-          "similarity": 0.6199711191671431,
-          "rerank": -5.927581787109375
-        },
-        {
           "name": "lime-quay-expenses.md",
           "similarity": 0.6272147297859192,
           "rerank": -6.227450370788574
@@ -2850,11 +2855,6 @@
           "name": "beacon-hill-expenses.md",
           "similarity": 0.6343768239021301,
           "rerank": -6.558938980102539
-        },
-        {
-          "name": "tidal-marsh-entry.md",
-          "similarity": 0.6345495581626892,
-          "rerank": -6.644361972808838
         }
       ],
       "answer": "The sources give different figures.\n\nThe Tidal Marsh finance notice sets the meal receipt deadline at 9 days. [1]\n\nSubmit meal receipts to Dev Patel within 6 days. [2]",
@@ -2904,11 +2904,11 @@
         "answered": 0
       },
       "timings": {
-        "embedding_ms": 8.710099966265261,
-        "lookup_ms": 6.63170003099367,
-        "rerank_ms": 128.68359999265522,
-        "retrieval_ms": 144.02559999143705,
-        "validated_ms": 1169.6962999994867
+        "embedding_ms": 7.473500038031489,
+        "lookup_ms": 5.701799993403256,
+        "rerank_ms": 116.6353999869898,
+        "retrieval_ms": 129.8110000207089,
+        "validated_ms": 1351.7599999904633
       },
       "sources": [
         {
@@ -3021,11 +3021,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.123799983877689,
-        "lookup_ms": 5.183600005693734,
-        "rerank_ms": 115.89389998698607,
-        "retrieval_ms": 129.20159997884184,
-        "validated_ms": 1327.16679997975
+        "embedding_ms": 7.069099985528737,
+        "lookup_ms": 4.910499963443726,
+        "rerank_ms": 92.9811000241898,
+        "retrieval_ms": 104.96119997696951,
+        "validated_ms": 1537.4821000150405
       },
       "sources": [
         {
@@ -3145,11 +3145,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.705699990969151,
-        "lookup_ms": 6.080200022552162,
-        "rerank_ms": 145.58180002495646,
-        "retrieval_ms": 160.36789998179302,
-        "validated_ms": 2348.4216000069864
+        "embedding_ms": 8.212899963837117,
+        "lookup_ms": 6.399700010661036,
+        "rerank_ms": 100.2147999824956,
+        "retrieval_ms": 114.82749995775521,
+        "validated_ms": 805.5718999821693
       },
       "sources": [
         {
@@ -3269,11 +3269,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.060799969825894,
-        "lookup_ms": 5.398400011472404,
-        "rerank_ms": 110.06380000617355,
-        "retrieval_ms": 123.5232999897562,
-        "validated_ms": 2067.661900015082
+        "embedding_ms": 7.68360000802204,
+        "lookup_ms": 5.030600004829466,
+        "rerank_ms": 86.94279997143894,
+        "retrieval_ms": 99.65719998581335,
+        "validated_ms": 679.3110999860801
       },
       "sources": [
         {
@@ -3395,11 +3395,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 10.311799996998161,
-        "lookup_ms": 8.847299963235855,
-        "rerank_ms": 120.78610004391521,
-        "retrieval_ms": 139.94550000643358,
-        "validated_ms": 1426.2080999906175
+        "embedding_ms": 8.51200002944097,
+        "lookup_ms": 7.589299988467246,
+        "rerank_ms": 90.59709997382015,
+        "retrieval_ms": 106.69859999325126,
+        "validated_ms": 1400.1631999853998
       },
       "sources": [
         {
@@ -3533,11 +3533,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 12.729000009130687,
-        "lookup_ms": 15.416400041431189,
-        "rerank_ms": 152.28179999394342,
-        "retrieval_ms": 180.4274000460282,
-        "validated_ms": 3420.8194999955595
+        "embedding_ms": 8.55189998401329,
+        "lookup_ms": 11.213400051929057,
+        "rerank_ms": 105.5699999560602,
+        "retrieval_ms": 125.3357999958098,
+        "validated_ms": 983.6637999978848
       },
       "sources": [
         {
@@ -3681,11 +3681,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.75769997946918,
-        "lookup_ms": 6.016400002408773,
-        "rerank_ms": 137.8629000391811,
-        "retrieval_ms": 152.63760002562776,
-        "validated_ms": 4910.018700000364
+        "embedding_ms": 7.239899947308004,
+        "lookup_ms": 4.905100038740784,
+        "rerank_ms": 97.57429995806888,
+        "retrieval_ms": 109.71939994487911,
+        "validated_ms": 1497.1342000062577
       },
       "sources": [
         {
@@ -3801,11 +3801,11 @@
         "answered": null
       },
       "timings": {
-        "embedding_ms": 9.051900007762015,
-        "lookup_ms": 6.301100016571581,
-        "rerank_ms": 127.85729998722672,
-        "retrieval_ms": 143.21060001384467,
-        "validated_ms": 1190.3597000055015
+        "embedding_ms": 7.9412999912165105,
+        "lookup_ms": 4.588700016029179,
+        "rerank_ms": 90.29480000026524,
+        "retrieval_ms": 102.82510000979528,
+        "validated_ms": 1122.6476000156254
       },
       "sources": [
         {
@@ -3918,11 +3918,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 7.889800006523728,
-        "lookup_ms": 7.205299974884838,
-        "rerank_ms": 124.50480001280084,
-        "retrieval_ms": 139.6002999972552,
-        "validated_ms": 3563.744699989911
+        "embedding_ms": 6.990899972151965,
+        "lookup_ms": 5.844800034537911,
+        "rerank_ms": 93.68669998366386,
+        "retrieval_ms": 106.52259999187663,
+        "validated_ms": 1126.334799977485
       },
       "sources": [
         {
@@ -4029,32 +4029,37 @@
       ],
       "query": "Do the Cottonwood expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
       "ranks": [
-        0,
+        2,
         1
       ],
       "scores": {
-        "recall": 0.5,
+        "recall": 1.0,
         "precision": null,
         "mrr": 1.0,
         "retrieval_refusal": null,
-        "faithfulness": null,
-        "citation_accuracy": null,
-        "answer_completeness": 0,
+        "faithfulness": 1,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
         "correct_refusal": null,
-        "answered": 0
+        "answered": 1
       },
       "timings": {
-        "embedding_ms": 10.97569998819381,
-        "lookup_ms": 9.768399992026389,
-        "rerank_ms": 136.2819000496529,
-        "retrieval_ms": 157.0264000329189,
-        "validated_ms": 1631.8184999981895
+        "embedding_ms": 8.658199978526682,
+        "lookup_ms": 9.725100011564791,
+        "rerank_ms": 118.63300000550225,
+        "retrieval_ms": 137.01669999863952,
+        "validated_ms": 725.0414000009187
       },
       "sources": [
         {
           "name": "cottonwood-finance.md",
           "similarity": 0.8486166596412659,
           "rerank": 6.435175895690918
+        },
+        {
+          "name": "cottonwood-expenses.md",
+          "similarity": 0.7188334465026855,
+          "rerank": 1.1740379333496094
         },
         {
           "name": "beacon-hill-finance.md",
@@ -4102,11 +4107,6 @@
           "rerank": 1.8373770713806152
         },
         {
-          "name": "cottonwood-expenses.md",
-          "similarity": 0.7188334465026855,
-          "rerank": 1.1740379333496094
-        },
-        {
           "name": "willow-studio-expenses.md",
           "similarity": 0.6091239815428257,
           "rerank": -4.981645107269287
@@ -4127,14 +4127,27 @@
           "rerank": -6.311415672302246
         }
       ],
-      "answer": "I couldn't find enough evidence in the selected documents to answer that.",
+      "answer": "The sources give different figures.\n\nThe Cottonwood finance notice sets the meal receipt deadline at 12 days. [1]\n\nSubmit meal receipts to Cam Hill within 8 days. [2]",
       "usage": {
         "model": "qwen2.5:3b",
-        "input_tokens": 278,
-        "output_tokens": 16,
+        "input_tokens": 293,
+        "output_tokens": 19,
         "attempts": 1
       },
-      "references": []
+      "references": [
+        {
+          "source": "cottonwood-finance.md",
+          "start": 29,
+          "end": 101,
+          "quote": "The Cottonwood finance notice sets the meal receipt deadline at 12 days."
+        },
+        {
+          "source": "cottonwood-expenses.md",
+          "start": 91,
+          "end": 138,
+          "quote": "Submit meal receipts to Cam Hill within 8 days."
+        }
+      ]
     },
     {
       "id": "cottonwood-09",
@@ -4161,11 +4174,11 @@
         "answered": 0
       },
       "timings": {
-        "embedding_ms": 7.061699987389147,
-        "lookup_ms": 5.229400005191565,
-        "rerank_ms": 116.22889997670427,
-        "retrieval_ms": 128.52019997080788,
-        "validated_ms": 3302.4538999889046
+        "embedding_ms": 8.601700013969094,
+        "lookup_ms": 5.783100030384958,
+        "rerank_ms": 94.02429999317974,
+        "retrieval_ms": 108.40930003905669,
+        "validated_ms": 1118.3370999642648
       },
       "sources": [
         {
@@ -4278,11 +4291,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 6.880899949464947,
-        "lookup_ms": 4.950900038238615,
-        "rerank_ms": 109.86019996926188,
-        "retrieval_ms": 121.69219995848835,
-        "validated_ms": 3911.711299966555
+        "embedding_ms": 6.287100026383996,
+        "lookup_ms": 4.88040002528578,
+        "rerank_ms": 83.66839995142072,
+        "retrieval_ms": 94.83600000385195,
+        "validated_ms": 1332.4511999962851
       },
       "sources": [
         {
@@ -4402,11 +4415,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.666200039442629,
-        "lookup_ms": 6.65379996644333,
-        "rerank_ms": 121.54939997708425,
-        "retrieval_ms": 136.8695999844931,
-        "validated_ms": 1272.1225999994203
+        "embedding_ms": 7.419399975333363,
+        "lookup_ms": 6.554500025231391,
+        "rerank_ms": 109.22179999761283,
+        "retrieval_ms": 123.19600000046194,
+        "validated_ms": 1030.2235999843106
       },
       "sources": [
         {
@@ -4526,11 +4539,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 9.29270003689453,
-        "lookup_ms": 9.29689995246008,
-        "rerank_ms": 154.3210000381805,
-        "retrieval_ms": 172.9110000305809,
-        "validated_ms": 2407.9715000116266
+        "embedding_ms": 7.742600049823523,
+        "lookup_ms": 6.071899959351867,
+        "rerank_ms": 101.24430002178997,
+        "retrieval_ms": 115.05920003401116,
+        "validated_ms": 796.1149999755435
       },
       "sources": [
         {
@@ -4652,11 +4665,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.795599977020174,
-        "lookup_ms": 30.88130004471168,
-        "rerank_ms": 116.59649998182431,
-        "retrieval_ms": 156.27360000507906,
-        "validated_ms": 4542.93710005004
+        "embedding_ms": 8.125299995299429,
+        "lookup_ms": 8.061599975917488,
+        "rerank_ms": 112.08540003281087,
+        "retrieval_ms": 128.27280000783503,
+        "validated_ms": 1403.1048000324517
       },
       "sources": [
         {
@@ -4790,11 +4803,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 14.053799968678504,
-        "lookup_ms": 18.422900000587106,
-        "rerank_ms": 185.06060005165637,
-        "retrieval_ms": 217.5374999642372,
-        "validated_ms": 3459.425500012003
+        "embedding_ms": 8.401599945500493,
+        "lookup_ms": 11.728800018317997,
+        "rerank_ms": 108.59309998340905,
+        "retrieval_ms": 128.72369994875044,
+        "validated_ms": 1008.7397999595851
       },
       "sources": [
         {
@@ -4938,11 +4951,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 11.203100031707436,
-        "lookup_ms": 6.002100009936839,
-        "rerank_ms": 160.71599995484576,
-        "retrieval_ms": 177.92139999801293,
-        "validated_ms": 1389.005700009875
+        "embedding_ms": 7.680499984417111,
+        "lookup_ms": 26.786800008267164,
+        "rerank_ms": 103.76700002234429,
+        "retrieval_ms": 138.23450001655146,
+        "validated_ms": 1525.545599986799
       },
       "sources": [
         {
@@ -5058,11 +5071,11 @@
         "answered": null
       },
       "timings": {
-        "embedding_ms": 11.745699972379953,
-        "lookup_ms": 7.034300011582673,
-        "rerank_ms": 161.30400000838563,
-        "retrieval_ms": 180.08419999387115,
-        "validated_ms": 1349.849499994889
+        "embedding_ms": 7.236900040879846,
+        "lookup_ms": 5.35589997889474,
+        "rerank_ms": 96.92849998828024,
+        "retrieval_ms": 109.52150000957772,
+        "validated_ms": 1227.488300006371
       },
       "sources": [
         {
@@ -5175,11 +5188,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 9.679800015874207,
-        "lookup_ms": 8.7177999666892,
-        "rerank_ms": 145.60700004221871,
-        "retrieval_ms": 164.00480002630502,
-        "validated_ms": 4509.953600005247
+        "embedding_ms": 5.893699999433011,
+        "lookup_ms": 7.254099997226149,
+        "rerank_ms": 105.05870002089068,
+        "retrieval_ms": 118.20670001907274,
+        "validated_ms": 1366.6832000017166
       },
       "sources": [
         {
@@ -5301,11 +5314,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 12.425099965184927,
-        "lookup_ms": 10.292000020854175,
-        "rerank_ms": 162.90840000147,
-        "retrieval_ms": 185.62559998827055,
-        "validated_ms": 1948.8345999852754
+        "embedding_ms": 8.709800022188574,
+        "lookup_ms": 9.83469997299835,
+        "rerank_ms": 99.49370002141222,
+        "retrieval_ms": 118.03840001812205,
+        "validated_ms": 724.8556999838911
       },
       "sources": [
         {
@@ -5317,6 +5330,16 @@
           "name": "willow-studio-expenses.md",
           "similarity": 0.7332837263683947,
           "rerank": 2.553402900695801
+        },
+        {
+          "name": "willow-studio-transport.md",
+          "similarity": 0.6206313145536979,
+          "rerank": -6.028376579284668
+        },
+        {
+          "name": "willow-studio-equipment.md",
+          "similarity": 0.624310433864598,
+          "rerank": -7.088177680969238
         },
         {
           "name": "cottonwood-finance.md",
@@ -5369,19 +5392,9 @@
           "rerank": -5.479199409484863
         },
         {
-          "name": "willow-studio-transport.md",
-          "similarity": 0.6206313145536979,
-          "rerank": -6.028376579284668
-        },
-        {
           "name": "tidal-marsh-expenses.md",
           "similarity": 0.6534425020217942,
           "rerank": -6.757131576538086
-        },
-        {
-          "name": "willow-studio-equipment.md",
-          "similarity": 0.624310433864598,
-          "rerank": -7.088177680969238
         }
       ],
       "answer": "The sources give different figures.\n\nThe Willow Studio finance notice sets the meal receipt deadline at 7 days. [1]\n\nSubmit meal receipts to Lin Banks within 4 days. [2]",
@@ -5431,11 +5444,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.825599972624332,
-        "lookup_ms": 7.322000048588961,
-        "rerank_ms": 148.77059997525066,
-        "retrieval_ms": 164.9189000017941,
-        "validated_ms": 1284.9950999952853
+        "embedding_ms": 8.819000038783997,
+        "lookup_ms": 6.744399957824498,
+        "rerank_ms": 120.85410003783181,
+        "retrieval_ms": 136.41760003520176,
+        "validated_ms": 1522.8124999557622
       },
       "sources": [
         {
@@ -5551,11 +5564,11 @@
         "answered": null
       },
       "timings": {
-        "embedding_ms": 11.25000003958121,
-        "lookup_ms": 7.257399964146316,
-        "rerank_ms": 157.74180000880733,
-        "retrieval_ms": 176.2495000148192,
-        "validated_ms": 1318.7771000084467
+        "embedding_ms": 7.776000013109297,
+        "lookup_ms": 6.209099956322461,
+        "rerank_ms": 108.70770004112273,
+        "retrieval_ms": 122.69300001207739,
+        "validated_ms": 1365.438400011044
       },
       "sources": [
         {
@@ -5668,11 +5681,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 11.619800003245473,
-        "lookup_ms": 9.289100009482354,
-        "rerank_ms": 182.62189999222755,
-        "retrieval_ms": 203.53130000876263,
-        "validated_ms": 1418.221400002949
+        "embedding_ms": 7.616600021719933,
+        "lookup_ms": 6.137699994724244,
+        "rerank_ms": 105.25849997065961,
+        "retrieval_ms": 119.01309998938814,
+        "validated_ms": 1038.52130001178
       },
       "sources": [
         {
@@ -5792,11 +5805,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 9.166000003460795,
-        "lookup_ms": 7.368699996732175,
-        "rerank_ms": 153.72750000096858,
-        "retrieval_ms": 170.2625000034459,
-        "validated_ms": 1728.905499971006
+        "embedding_ms": 6.829699967056513,
+        "lookup_ms": 6.462100020144135,
+        "rerank_ms": 99.64289999334142,
+        "retrieval_ms": 112.93489998206496,
+        "validated_ms": 803.1301000155509
       },
       "sources": [
         {
@@ -5918,11 +5931,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 11.77280000410974,
-        "lookup_ms": 10.198300005868077,
-        "rerank_ms": 145.31960000749677,
-        "retrieval_ms": 167.2913000220433,
-        "validated_ms": 1575.6912999786437
+        "embedding_ms": 8.626799972262233,
+        "lookup_ms": 7.8993000206537545,
+        "rerank_ms": 98.07890001684427,
+        "retrieval_ms": 114.60520001128316,
+        "validated_ms": 1413.039300008677
       },
       "sources": [
         {
@@ -6056,11 +6069,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 17.517099971883,
-        "lookup_ms": 17.96460000332445,
-        "rerank_ms": 201.2066000024788,
-        "retrieval_ms": 236.68849997920915,
-        "validated_ms": 3164.7624999750406
+        "embedding_ms": 8.873099985066801,
+        "lookup_ms": 11.588199995458126,
+        "rerank_ms": 114.11740002222359,
+        "retrieval_ms": 134.57890000427142,
+        "validated_ms": 1007.9716999898665
       },
       "sources": [
         {
@@ -6139,7 +6152,7 @@
           "rerank": -5.111412525177002
         }
       ],
-      "answer": "The Alpine Loop access help desk extension is 372. [1]\n\nThe Alpine Loop entry help desk extension is 370. [2]\n\nThe Alpine Loop equipment help desk extension is 371. [3]\n\nThe Alpine Loop transport help desk extension is 373. [4]\n\nThe Alpine Loop expenses help desk extension is 374. [5]",
+      "answer": "The Alpine Loop access help desk extension is 372. [1]\n\nThe Alpine Loop entry help desk extension is 370. [2]\n\nThe Alpine Loop expenses help desk extension is 374. [3]\n\nThe Alpine Loop transport help desk extension is 373. [4]\n\nThe Alpine Loop equipment help desk extension is 371. [5]",
       "usage": {
         "model": "qwen2.5:3b",
         "input_tokens": 342,
@@ -6160,10 +6173,10 @@
           "quote": "The Alpine Loop entry help desk extension is 370."
         },
         {
-          "source": "alpine-loop-equipment.md",
-          "start": 164,
-          "end": 217,
-          "quote": "The Alpine Loop equipment help desk extension is 371."
+          "source": "alpine-loop-expenses.md",
+          "start": 144,
+          "end": 196,
+          "quote": "The Alpine Loop expenses help desk extension is 374."
         },
         {
           "source": "alpine-loop-transport.md",
@@ -6172,10 +6185,10 @@
           "quote": "The Alpine Loop transport help desk extension is 373."
         },
         {
-          "source": "alpine-loop-expenses.md",
-          "start": 144,
-          "end": 196,
-          "quote": "The Alpine Loop expenses help desk extension is 374."
+          "source": "alpine-loop-equipment.md",
+          "start": 164,
+          "end": 217,
+          "quote": "The Alpine Loop equipment help desk extension is 371."
         }
       ]
     },
@@ -6204,11 +6217,11 @@
         "answered": 0
       },
       "timings": {
-        "embedding_ms": 7.905000005848706,
-        "lookup_ms": 4.983599996194243,
-        "rerank_ms": 119.62440004572272,
-        "retrieval_ms": 132.51330005005002,
-        "validated_ms": 1334.93939996697
+        "embedding_ms": 7.6351999887265265,
+        "lookup_ms": 5.357899994123727,
+        "rerank_ms": 99.22470001038164,
+        "retrieval_ms": 112.21809999551624,
+        "validated_ms": 1460.2126000099815
       },
       "sources": [
         {
@@ -6317,11 +6330,11 @@
         "answered": null
       },
       "timings": {
-        "embedding_ms": 7.610400032717735,
-        "lookup_ms": 5.09369996143505,
-        "rerank_ms": 115.76240003341809,
-        "retrieval_ms": 128.46670002909377,
-        "validated_ms": 1244.6560999960639
+        "embedding_ms": 12.096500024199486,
+        "lookup_ms": 5.375000007916242,
+        "rerank_ms": 103.30299998167902,
+        "retrieval_ms": 120.77470001531765,
+        "validated_ms": 503.4896000288427
       },
       "sources": [
         {
@@ -6434,11 +6447,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 7.008999993558973,
-        "lookup_ms": 7.877600030042231,
-        "rerank_ms": 111.44979996606708,
-        "retrieval_ms": 126.33679999271408,
-        "validated_ms": 3963.297499984037
+        "embedding_ms": 6.802299991250038,
+        "lookup_ms": 7.184399990364909,
+        "rerank_ms": 95.61080002458766,
+        "retrieval_ms": 109.59780000848696,
+        "validated_ms": 1343.136699986644
       },
       "sources": [
         {
@@ -6545,7 +6558,7 @@
       ],
       "query": "Do the Alpine Loop expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
       "ranks": [
-        3,
+        2,
         1
       ],
       "scores": {
@@ -6560,11 +6573,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 10.725100000854582,
-        "lookup_ms": 8.874999999534339,
-        "rerank_ms": 135.58890001149848,
-        "retrieval_ms": 155.1894000149332,
-        "validated_ms": 2006.5250000334345
+        "embedding_ms": 9.698999987449497,
+        "lookup_ms": 8.805499994195998,
+        "rerank_ms": 110.19909998867661,
+        "retrieval_ms": 128.703799971845,
+        "validated_ms": 738.9872000203468
       },
       "sources": [
         {
@@ -6573,14 +6586,24 @@
           "rerank": 6.476982116699219
         },
         {
-          "name": "polar-ridge-finance.md",
-          "similarity": 0.7817533715146817,
-          "rerank": 2.4592909812927246
-        },
-        {
           "name": "alpine-loop-expenses.md",
           "similarity": 0.7479148206609274,
           "rerank": 2.066887855529785
+        },
+        {
+          "name": "alpine-loop-transport.md",
+          "similarity": 0.6457846164703415,
+          "rerank": -5.632134437561035
+        },
+        {
+          "name": "alpine-loop-equipment.md",
+          "similarity": 0.6158097615355493,
+          "rerank": -6.8111467361450195
+        },
+        {
+          "name": "polar-ridge-finance.md",
+          "similarity": 0.7817533715146817,
+          "rerank": 2.4592909812927246
         },
         {
           "name": "beacon-hill-finance.md",
@@ -6628,19 +6651,9 @@
           "rerank": -4.6322479248046875
         },
         {
-          "name": "alpine-loop-transport.md",
-          "similarity": 0.6457846164703415,
-          "rerank": -5.632134437561035
-        },
-        {
           "name": "beacon-hill-expenses.md",
           "similarity": 0.655569056008403,
           "rerank": -5.944023132324219
-        },
-        {
-          "name": "alpine-loop-equipment.md",
-          "similarity": 0.6158097615355493,
-          "rerank": -6.8111467361450195
         }
       ],
       "answer": "The sources give different figures.\n\nThe Alpine Loop finance notice sets the meal receipt deadline at 8 days. [1]\n\nSubmit meal receipts to Sasha Kerr within 5 days. [2]",
@@ -6690,11 +6703,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.41099995886907,
-        "lookup_ms": 6.335000041872263,
-        "rerank_ms": 134.0734999976121,
-        "retrieval_ms": 148.81969999987632,
-        "validated_ms": 1194.21039998997
+        "embedding_ms": 10.045100003480911,
+        "lookup_ms": 6.603799993172288,
+        "rerank_ms": 133.26239999150857,
+        "retrieval_ms": 149.91139998892322,
+        "validated_ms": 1526.7363999737427
       },
       "sources": [
         {
@@ -6810,11 +6823,11 @@
         "answered": null
       },
       "timings": {
-        "embedding_ms": 7.858299999497831,
-        "lookup_ms": 6.125299958512187,
-        "rerank_ms": 133.48210003459826,
-        "retrieval_ms": 147.46619999641553,
-        "validated_ms": 3819.298699963838
+        "embedding_ms": 5.984899995382875,
+        "lookup_ms": 4.939600010402501,
+        "rerank_ms": 103.0888999812305,
+        "retrieval_ms": 114.01349998777732,
+        "validated_ms": 1330.2414999925531
       },
       "sources": [
         {
@@ -6927,11 +6940,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 7.930900028441101,
-        "lookup_ms": 6.896499951835722,
-        "rerank_ms": 132.07809999585152,
-        "retrieval_ms": 146.9057999784127,
-        "validated_ms": 2736.983400012832
+        "embedding_ms": 8.012900012545288,
+        "lookup_ms": 6.675900018308312,
+        "rerank_ms": 107.82599996309727,
+        "retrieval_ms": 122.51499999547377,
+        "validated_ms": 1043.8579000183381
       },
       "sources": [
         {
@@ -7051,11 +7064,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 7.885300030466169,
-        "lookup_ms": 6.333199969958514,
-        "rerank_ms": 121.8294000136666,
-        "retrieval_ms": 136.04820001637563,
-        "validated_ms": 2168.1318000191823
+        "embedding_ms": 7.976300024893135,
+        "lookup_ms": 6.855099985841662,
+        "rerank_ms": 91.8824999826029,
+        "retrieval_ms": 106.71419999562204,
+        "validated_ms": 781.1890000011772
       },
       "sources": [
         {
@@ -7171,17 +7184,17 @@
         "mrr": 0.5,
         "retrieval_refusal": null,
         "faithfulness": 1,
-        "citation_accuracy": 0.5,
-        "answer_completeness": 0.5,
+        "citation_accuracy": 1,
+        "answer_completeness": 1,
         "correct_refusal": null,
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 9.232399985194206,
-        "lookup_ms": 7.51770002534613,
-        "rerank_ms": 105.10290000820532,
-        "retrieval_ms": 121.85320002026856,
-        "validated_ms": 1427.5114000192843
+        "embedding_ms": 7.4619000079110265,
+        "lookup_ms": 8.212800021283329,
+        "rerank_ms": 85.36949998233467,
+        "retrieval_ms": 101.04440001305193,
+        "validated_ms": 1392.6968000014313
       },
       "sources": [
         {
@@ -7260,7 +7273,7 @@
           "rerank": -10.777318954467773
         }
       ],
-      "answer": "The Ruby Theater equipment help desk extension is 381. [1]\n\nThe Ruby Theater equipment desk lends each participant one needle kit. [2]",
+      "answer": "Registration for the Ruby Theater costume workshop closes on February 15. [1]\n\nThe Ruby Theater equipment desk lends each participant one needle kit. [2]",
       "usage": {
         "model": "qwen2.5:3b",
         "input_tokens": 473,
@@ -7269,10 +7282,10 @@
       },
       "references": [
         {
-          "source": "ruby-theater-equipment.md",
-          "start": 169,
-          "end": 223,
-          "quote": "The Ruby Theater equipment help desk extension is 381."
+          "source": "ruby-theater-entry.md",
+          "start": 24,
+          "end": 97,
+          "quote": "Registration for the Ruby Theater costume workshop closes on February 15."
         },
         {
           "source": "ruby-theater-equipment.md",
@@ -7315,11 +7328,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 11.09869999345392,
-        "lookup_ms": 17.337199999019504,
-        "rerank_ms": 153.92529999371618,
-        "retrieval_ms": 182.36209999304265,
-        "validated_ms": 3068.044400017243
+        "embedding_ms": 10.484999977052212,
+        "lookup_ms": 11.67789997998625,
+        "rerank_ms": 102.34520002268255,
+        "retrieval_ms": 124.50839998200536,
+        "validated_ms": 994.1637999727391
       },
       "sources": [
         {
@@ -7398,7 +7411,7 @@
           "rerank": -4.771437168121338
         }
       ],
-      "answer": "The Ruby Theater access help desk extension is 382. [1]\n\nThe Ruby Theater entry help desk extension is 380. [2]\n\nThe Ruby Theater equipment help desk extension is 381. [3]\n\nThe Ruby Theater transport help desk extension is 383. [4]\n\nThe Ruby Theater expenses help desk extension is 384. [5]",
+      "answer": "The Ruby Theater access help desk extension is 382. [1]\n\nThe Ruby Theater equipment help desk extension is 381. [2]\n\nThe Ruby Theater transport help desk extension is 383. [3]\n\nThe Ruby Theater entry help desk extension is 380. [4]\n\nThe Ruby Theater expenses help desk extension is 384. [5]",
       "usage": {
         "model": "qwen2.5:3b",
         "input_tokens": 342,
@@ -7413,12 +7426,6 @@
           "quote": "The Ruby Theater access help desk extension is 382."
         },
         {
-          "source": "ruby-theater-entry.md",
-          "start": 150,
-          "end": 200,
-          "quote": "The Ruby Theater entry help desk extension is 380."
-        },
-        {
           "source": "ruby-theater-equipment.md",
           "start": 169,
           "end": 223,
@@ -7429,6 +7436,12 @@
           "start": 173,
           "end": 227,
           "quote": "The Ruby Theater transport help desk extension is 383."
+        },
+        {
+          "source": "ruby-theater-entry.md",
+          "start": 150,
+          "end": 200,
+          "quote": "The Ruby Theater entry help desk extension is 380."
         },
         {
           "source": "ruby-theater-expenses.md",
@@ -7463,11 +7476,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 7.829899957869202,
-        "lookup_ms": 5.5294000194408,
-        "rerank_ms": 118.72829997446388,
-        "retrieval_ms": 132.08789995405823,
-        "validated_ms": 1168.1612000102177
+        "embedding_ms": 8.034300000872463,
+        "lookup_ms": 6.6584000014699996,
+        "rerank_ms": 100.25459999451414,
+        "retrieval_ms": 114.9474999983795,
+        "validated_ms": 1516.879600007087
       },
       "sources": [
         {
@@ -7583,11 +7596,11 @@
         "answered": null
       },
       "timings": {
-        "embedding_ms": 7.546299952082336,
-        "lookup_ms": 5.196700047235936,
-        "rerank_ms": 109.60829997202381,
-        "retrieval_ms": 122.35149997286499,
-        "validated_ms": 1185.063100012485
+        "embedding_ms": 6.827600009273738,
+        "lookup_ms": 5.731499986723065,
+        "rerank_ms": 104.96570001123473,
+        "retrieval_ms": 117.52540001180023,
+        "validated_ms": 1127.7739999932237
       },
       "sources": [
         {
@@ -7700,11 +7713,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.96960002137348,
-        "lookup_ms": 9.99940000474453,
-        "rerank_ms": 137.19169999239966,
-        "retrieval_ms": 156.16090002004057,
-        "validated_ms": 4775.75450000586
+        "embedding_ms": 8.532200008630753,
+        "lookup_ms": 8.558699977584183,
+        "rerank_ms": 121.44289998104796,
+        "retrieval_ms": 138.5341999703087,
+        "validated_ms": 1383.7205999880098
       },
       "sources": [
         {
@@ -7826,11 +7839,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 15.096199989784509,
-        "lookup_ms": 41.80470004212111,
-        "rerank_ms": 169.00949995033443,
-        "retrieval_ms": 225.91059998376295,
-        "validated_ms": 2407.1457000100054
+        "embedding_ms": 9.529999981168658,
+        "lookup_ms": 10.881999973207712,
+        "rerank_ms": 119.39970002276823,
+        "retrieval_ms": 139.8120999801904,
+        "validated_ms": 746.190799982287
       },
       "sources": [
         {
@@ -7842,6 +7855,16 @@
           "name": "ruby-theater-expenses.md",
           "similarity": 0.7330679734389779,
           "rerank": 2.2506377696990967
+        },
+        {
+          "name": "ruby-theater-transport.md",
+          "similarity": 0.6463538233812112,
+          "rerank": -5.998151779174805
+        },
+        {
+          "name": "ruby-theater-entry.md",
+          "similarity": 0.6201523912043816,
+          "rerank": -6.600203514099121
         },
         {
           "name": "beacon-hill-finance.md",
@@ -7889,11 +7912,6 @@
           "rerank": 0.4470093846321106
         },
         {
-          "name": "ruby-theater-transport.md",
-          "similarity": 0.6463538233812112,
-          "rerank": -5.998151779174805
-        },
-        {
           "name": "beacon-hill-expenses.md",
           "similarity": 0.6278805732727051,
           "rerank": -6.020404815673828
@@ -7902,11 +7920,6 @@
           "name": "cottonwood-expenses.md",
           "similarity": 0.6359775066375732,
           "rerank": -6.211690902709961
-        },
-        {
-          "name": "ruby-theater-entry.md",
-          "similarity": 0.6201523912043816,
-          "rerank": -6.600203514099121
         }
       ],
       "answer": "The sources give different figures.\n\nThe Ruby Theater finance notice sets the meal receipt deadline at 6 days. [1]\n\nSubmit meal receipts to Kai Ellis within 3 days. [2]",
@@ -7956,11 +7969,11 @@
         "answered": 0
       },
       "timings": {
-        "embedding_ms": 8.834299980662763,
-        "lookup_ms": 7.0448999758809805,
-        "rerank_ms": 154.15120002580807,
-        "retrieval_ms": 170.03109998768196,
-        "validated_ms": 1307.6992999995127
+        "embedding_ms": 6.632099975831807,
+        "lookup_ms": 5.638600036036223,
+        "rerank_ms": 98.80659996997565,
+        "retrieval_ms": 111.07749998336658,
+        "validated_ms": 1345.0745000154711
       },
       "sources": [
         {
@@ -8073,11 +8086,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 7.878499978687614,
-        "lookup_ms": 5.801699997391552,
-        "rerank_ms": 140.58120001573116,
-        "retrieval_ms": 154.26169999409467,
-        "validated_ms": 1265.657400013879
+        "embedding_ms": 5.872399953659624,
+        "lookup_ms": 26.641600008588284,
+        "rerank_ms": 97.82439999980852,
+        "retrieval_ms": 130.33849996281788,
+        "validated_ms": 1538.429800013546
       },
       "sources": [
         {
@@ -8197,11 +8210,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.777600014582276,
-        "lookup_ms": 6.29240000853315,
-        "rerank_ms": 147.13090000441298,
-        "retrieval_ms": 162.20120002981275,
-        "validated_ms": 3389.1492999973707
+        "embedding_ms": 6.787499994970858,
+        "lookup_ms": 5.972500017378479,
+        "rerank_ms": 108.85610000696033,
+        "retrieval_ms": 121.61620002007112,
+        "validated_ms": 1036.3853999879211
       },
       "sources": [
         {
@@ -8321,11 +8334,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 9.235100005753338,
-        "lookup_ms": 7.6923000160604715,
-        "rerank_ms": 128.17009998252615,
-        "retrieval_ms": 145.0978000066243,
-        "validated_ms": 2560.7449000235647
+        "embedding_ms": 7.1428000228479505,
+        "lookup_ms": 6.449699983932078,
+        "rerank_ms": 88.62759999465197,
+        "retrieval_ms": 102.2203000029549,
+        "validated_ms": 788.3729999884963
       },
       "sources": [
         {
@@ -8447,11 +8460,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 11.94909994956106,
-        "lookup_ms": 11.106799996923655,
-        "rerank_ms": 210.94870002707466,
-        "retrieval_ms": 234.00479997508228,
-        "validated_ms": 1873.18170000799
+        "embedding_ms": 7.88220000686124,
+        "lookup_ms": 8.59929999569431,
+        "rerank_ms": 83.22380000026897,
+        "retrieval_ms": 99.70560000510886,
+        "validated_ms": 1371.5250000241213
       },
       "sources": [
         {
@@ -8585,11 +8598,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 17.13629998266697,
-        "lookup_ms": 19.028900016564876,
-        "rerank_ms": 189.59999998332933,
-        "retrieval_ms": 225.76559998560697,
-        "validated_ms": 3626.8530000234023
+        "embedding_ms": 8.718299970496446,
+        "lookup_ms": 12.249300023540854,
+        "rerank_ms": 97.21739997621626,
+        "retrieval_ms": 118.18519997177646,
+        "validated_ms": 977.8966999729164
       },
       "sources": [
         {
@@ -8733,11 +8746,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 10.877099994104356,
-        "lookup_ms": 7.520899991504848,
-        "rerank_ms": 138.3903999812901,
-        "retrieval_ms": 156.78869996918365,
-        "validated_ms": 1734.7590000135824
+        "embedding_ms": 11.52239996008575,
+        "lookup_ms": 5.826400010846555,
+        "rerank_ms": 93.73690001666546,
+        "retrieval_ms": 111.08589998912066,
+        "validated_ms": 1498.210999998264
       },
       "sources": [
         {
@@ -8853,11 +8866,11 @@
         "answered": null
       },
       "timings": {
-        "embedding_ms": 10.43650001520291,
-        "lookup_ms": 7.618599978741258,
-        "rerank_ms": 167.61020000558347,
-        "retrieval_ms": 185.66570000257343,
-        "validated_ms": 1527.505400008522
+        "embedding_ms": 6.996899959631264,
+        "lookup_ms": 5.455500038806349,
+        "rerank_ms": 92.04909997060895,
+        "retrieval_ms": 104.50169997056946,
+        "validated_ms": 484.9557999987155
       },
       "sources": [
         {
@@ -8970,11 +8983,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.740300021599978,
-        "lookup_ms": 8.681399980559945,
-        "rerank_ms": 132.66429997747764,
-        "retrieval_ms": 150.08619998116046,
-        "validated_ms": 4896.718799951486
+        "embedding_ms": 6.3513999921269715,
+        "lookup_ms": 7.45829998049885,
+        "rerank_ms": 90.09320003679022,
+        "retrieval_ms": 103.90310001093894,
+        "validated_ms": 1352.8541999985464
       },
       "sources": [
         {
@@ -9081,7 +9094,7 @@
       ],
       "query": "Do the Garden Gate expense guide and finance notice agree on the meal receipt deadline? Give both deadlines.",
       "ranks": [
-        3,
+        2,
         1
       ],
       "scores": {
@@ -9096,11 +9109,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 11.86329999472946,
-        "lookup_ms": 10.799199983011931,
-        "rerank_ms": 159.22370000043884,
-        "retrieval_ms": 181.88659998122603,
-        "validated_ms": 2390.3841000283137
+        "embedding_ms": 8.925100031774491,
+        "lookup_ms": 8.05249996483326,
+        "rerank_ms": 113.96119999699295,
+        "retrieval_ms": 130.93909999588504,
+        "validated_ms": 734.3019000254571
       },
       "sources": [
         {
@@ -9109,14 +9122,19 @@
           "rerank": 6.353096008300781
         },
         {
-          "name": "cottonwood-finance.md",
-          "similarity": 0.7671072344247852,
-          "rerank": 2.0741395950317383
-        },
-        {
           "name": "garden-gate-expenses.md",
           "similarity": 0.7112194935577658,
           "rerank": 1.7881176471710205
+        },
+        {
+          "name": "garden-gate-transport.md",
+          "similarity": 0.5966140627861065,
+          "rerank": -7.299474239349365
+        },
+        {
+          "name": "cottonwood-finance.md",
+          "similarity": 0.7671072344247852,
+          "rerank": 2.0741395950317383
         },
         {
           "name": "beacon-hill-finance.md",
@@ -9172,11 +9190,6 @@
           "name": "tidal-marsh-expenses.md",
           "similarity": 0.638207614421849,
           "rerank": -6.8189473152160645
-        },
-        {
-          "name": "garden-gate-transport.md",
-          "similarity": 0.5966140627861065,
-          "rerank": -7.299474239349365
         }
       ],
       "answer": "The sources give different figures.\n\nThe Garden Gate finance notice sets the meal receipt deadline at 10 days. [1]\n\nSubmit meal receipts to Pia Lee within 4 days. [2]",
@@ -9226,11 +9239,11 @@
         "answered": 0
       },
       "timings": {
-        "embedding_ms": 8.22439999319613,
-        "lookup_ms": 6.86730002053082,
-        "rerank_ms": 123.41909995302558,
-        "retrieval_ms": 138.51109996903688,
-        "validated_ms": 1151.1063000070862
+        "embedding_ms": 8.026900002732873,
+        "lookup_ms": 5.745200032833964,
+        "rerank_ms": 105.64879997400567,
+        "retrieval_ms": 119.4211000110954,
+        "validated_ms": 1359.9872999475338
       },
       "sources": [
         {
@@ -9343,11 +9356,11 @@
         "answered": 1
       },
       "timings": {
-        "embedding_ms": 8.040999993681908,
-        "lookup_ms": 4.9282999825663865,
-        "rerank_ms": 129.03860001824796,
-        "retrieval_ms": 142.00829999754205,
-        "validated_ms": 1305.7295000180602
+        "embedding_ms": 7.4406000203453,
+        "lookup_ms": 5.125399969983846,
+        "rerank_ms": 90.48620000248775,
+        "retrieval_ms": 103.05229999357834,
+        "validated_ms": 1471.2016000412405
       },
       "sources": [
         {
@@ -9447,10 +9460,10 @@
   "index": {
     "documents": 60,
     "chunks": 60,
-    "embedding_ms": 994.5831999648362,
-    "index_ms": 1180.7886000024155,
+    "embedding_ms": 1140.3810000047088,
+    "index_ms": 1314.351600012742,
     "dataset_sha256": "eebfab715b00c75d76dc4e613de2f8cb78e1abd693d44c08cb085e5aa693a3b3"
   },
-  "created_at": "2026-12-28T07:53:54.687941+00:00",
+  "created_at": "2026-12-28T08:18:23.016207+00:00",
   "threshold": 0.58
 }
