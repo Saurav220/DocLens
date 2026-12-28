@@ -86,6 +86,41 @@ def originals(db: Conn) -> list[tuple[Path, str]]:
     ]
 
 
+def ledger_entries(ledger: Path) -> dict[str, str]:
+    """Detect incomplete transfers and uncertain commits before restoring any data."""
+    if not ledger.is_dir() or ledger.is_symlink() or ledger.is_junction():
+        raise ValueError("Missing or incorrect live deletion ledger")
+    entries = {}
+    for item in ledger.iterdir():
+        if item.suffix == ".pending":
+            raise ValueError("Reconcile pending deletion ledger records before restoring")
+        if (
+            not item.is_file()
+            or item.is_symlink()
+            or (item.name != "identity" and not re.fullmatch(r"\d+-[a-f0-9]{32}\.json", item.name))
+        ):
+            raise ValueError("Unexpected deletion ledger entry")
+        entries[item.name] = checksum(item)
+    if "identity" not in entries:
+        raise ValueError("Missing deletion ledger identity")
+    return entries
+
+
+def check_ledger(ledger: Path, meta: Metadata) -> dict[str, str]:
+    entries = ledger_entries(ledger)
+    if (ledger / "identity").read_text(encoding="ascii") != meta["ledger"]:
+        raise ValueError("Missing or incorrect live deletion ledger")
+    required = dict(meta.get("ledger_at_creation", {}))
+    live = settings.storage_dir / "_deletions"
+    if live.exists() and live.resolve() != ledger.resolve():
+        current = ledger_entries(live)
+        if current["identity"] == entries["identity"]:
+            required.update(current)
+    if not required.items() <= entries.items():
+        raise ValueError("Incomplete or stale deletion ledger")
+    return entries
+
+
 def snapshot(root: Path = ROOT) -> Path:
     root = root.resolve()
     if root.is_relative_to(settings.storage_dir.resolve()):
@@ -145,6 +180,7 @@ def snapshot(root: Path = ROOT) -> Path:
             "revision": schema,
             "configuration": safe_config,
             "ledger": identity.read_text(encoding="ascii"),
+            "ledger_at_creation": ledger_entries(ledger),
             "files": files,
         }
         (folder / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf8")
@@ -201,9 +237,7 @@ def restore(path: Path, target: str, storage: Path, ledger: Path) -> None:
     if storage.exists() or storage.resolve().is_relative_to(path.resolve()):
         raise ValueError("Cannot use an existing path or the backup directory")
     meta = verify(path)
-    identity = ledger / "identity"
-    if not identity.is_file() or identity.read_text(encoding="ascii") != meta["ledger"]:
-        raise ValueError("Missing or incorrect live deletion ledger")
+    baseline = check_ledger(ledger, meta)
     with connect(autocommit=True) as admin:
         admin.execute(sql.SQL("CREATE DATABASE {}").format(sql.Identifier(target)))
     cfg = Config("alembic.ini")
@@ -250,7 +284,12 @@ def restore(path: Path, target: str, storage: Path, ledger: Path) -> None:
                 shutil.copyfile(original, dest)
                 if checksum(dest) != digest:
                     raise ValueError("Restored file checksum mismatch")
-            shutil.copytree(ledger, folder / "_deletions")
+            copied = folder / "_deletions"
+            shutil.copytree(ledger, copied, symlinks=True)
+            if ledger_entries(copied) != baseline or check_ledger(ledger, meta) != baseline:
+                raise ValueError(
+                    "The deletion ledger changed during restore. Stop writes and retry."
+                )
             db.execute("SET CONSTRAINTS ALL IMMEDIATE")
         folder.rename(storage)
 

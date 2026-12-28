@@ -1,5 +1,6 @@
 import asyncio
 import json
+import shutil
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from uuid import UUID, uuid4
@@ -31,6 +32,9 @@ def test_backup_roundtrip_and_post_snapshot_deletions(tmp_path: Path) -> None:
                 not in (dump / "manifest.json").read_text()
             )
             assert "argon2" not in (dump / "users.copy").read_text()
+            ledger = settings.storage_dir / "_deletions"
+            stale = tmp_path / "old-ledger"
+            shutil.copytree(ledger, stale)
             assert (await a.delete("documents/" + first["document_id"])).status_code == 204
             assert (await a.delete("conversations/" + chat)).status_code == 204
             assert (
@@ -40,9 +44,17 @@ def test_backup_roundtrip_and_post_snapshot_deletions(tmp_path: Path) -> None:
             ).status_code == 204
             target = "doclens_restore_" + uuid4().hex
             storage = tmp_path / "restored"
-            ledger = settings.storage_dir / "_deletions"
             with pytest.raises(ValueError, match="ledger"):
                 backups.restore(dump, target, storage, tmp_path / "absent")
+            with pytest.raises(ValueError, match="ledger"):
+                backups.restore(dump, target, storage, stale)
+            uncertain = ledger / "incomplete.pending"
+            uncertain.touch()
+            try:
+                with pytest.raises(ValueError, match="pending"):
+                    backups.restore(dump, target, storage, ledger)
+            finally:
+                uncertain.unlink()
             try:
                 backups.restore(dump, target, storage, ledger)
                 with backups.connect(target) as conn:
