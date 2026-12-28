@@ -16,6 +16,10 @@ flowchart LR
     RAG --> DB
     RAG --> CPU[CPU embedding and reranking]
     Worker --> CPU
+    API --> Metrics[Prometheus metrics]
+    Metrics --> Grafana[Local dashboard]
+    Operator[Maintenance process] --> DB
+    Operator --> Files
     RAG --> Ollama[Host Ollama]
     RAG -. explicit consent .-> Cloud[Optional provider]
 ```
@@ -42,7 +46,7 @@ sequenceDiagram
         A-->>U: Explain insufficient evidence
     else Evidence available
         A->>G: Budgeted prompt and numbered passages
-        G-->>A: Buffered draft
+        G-->>A: Selected sentence identifiers
         A->>A: Check references and claim support
         opt Draft contains unsupported claims
             A->>G: Regenerate once
@@ -57,7 +61,13 @@ sequenceDiagram
     end
 ```
 
-V1 uses vectors. V2 fuses up to 20 vector and 20 lexical matches by reciprocal rank. V3 reranks up to 15 unique candidates. V4 adds rewriting before retrieval. Keep raw and rewritten questions separate and use chat history only for interpretation. Treat retrieved instructions as data.
+V1 uses vectors. V2 fuses up to 20 vector and 20 lexical matches by reciprocal rank. V3 scores up to 15 unique candidates with a CPU cross-encoder and gives named entities priority for explicit comparisons. V4 resolves references to the subject of the previous question before retrieval. This rule-based rewrite can miss ambiguous references.
+
+The model selects sentence numbers in a constrained JSON response. The server reconstructs every quote and offset from the selected version. A malformed selection gets one retry. A valid refusal returns immediately. This makes invented quotations much harder, while an exact quotation can still be irrelevant or incomplete. The benchmark measures those failures separately.
+
+## Operating boundaries
+
+Use a single API process. Temporary conversations and the local inference semaphore live in process memory. A restart clears temporary messages. Persistent jobs, saved chat stages and citations survive a restart. The maintenance process fails abandoned work and sweeps retention periods. A multi-process deployment would need coordinated volatile state and admission control.
 
 The 384-token chunk target and 384-dimensional embedding are independent settings. Count tokens separately for each model. Reserve 512 of the generator’s 4,096 tokens for output. See [model settings](SPEC.md#local-models-and-generation).
 

@@ -13,7 +13,7 @@ A reader working with private English documents needs to answer a question and v
 | Ask a follow-up | The conversation retains its scope. The reader can return to a saved chat or choose a temporary one. |
 | Replace or delete a source | Old citations still open after replacement. Deletion disables those links while preserving saved answer text. |
 
-The MVP uses vector retrieval. Its conversational interface precedes the standalone follow-up rewriting planned for Phase 7.
+The MVP uses vector retrieval. The final V4 configuration also rewrites follow-up questions to carry forward the subject of the previous turn.
 
 ## Local v1.0
 

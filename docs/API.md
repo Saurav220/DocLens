@@ -1,10 +1,10 @@
-# REST API design
+# REST API
 
-Proposed contracts under `/api/v1`. Publish the implementation as OpenAPI. Use a browser session with CSRF protection for mutations or a scoped bearer token. Enforce ownership for both. Paths below are relative to the API prefix.
+Use the [versioned OpenAPI document](openapi.json) or the [interactive API](http://127.0.0.1:8000/docs). The routes below are relative to `/api/v1`. Both cookie sessions and scoped bearer tokens are bound to an account. Use a CSRF token for mutations made with a session.
 
 ## Routes
 
-Phase 2 implements the account, recovery and token routes plus the document list. Uploads, document details and subsequent resource families remain planned. The running API publishes its exact schema at `/openapi.json`.
+Call `GET /health/live`, `GET /health/ready` and `GET /health/ollama` without the API prefix. The generated schema is served at `/openapi.json`. Run `uv run python -m scripts.openapi --check` to verify the checked-in copy.
 
 | Method and path | Input and outcome |
 | --- | --- |
@@ -18,7 +18,7 @@ Phase 2 implements the account, recovery and token routes plus the document list
 | GET, POST /documents | Paginate library or upload multipart files. Return one result per file |
 | GET, DELETE /documents/{id} | Read metadata or revoke access and queue cleanup |
 | GET, POST /documents/{id}/versions | List revisions or submit replacement |
-| GET /documents/{id}/versions/{version}/content | Read authorized original or structured preview |
+| GET /documents/{id}/versions/{version}/content | Read the authorized original or pass `?preview=true` for its structured text |
 | GET /ingestion-jobs/{id} | Read stage, progress and sanitized error |
 | POST /ingestion-jobs/{id}/retry, /ingestion-jobs/{id}/cancel | Retry failed work or request cancellation |
 | POST /search | Query and scope. Return ranked passages with source locations |
@@ -26,6 +26,8 @@ Phase 2 implements the account, recovery and token routes plus the document list
 | GET, PATCH, DELETE /conversations/{id} | Read, update selection or remove conversation |
 | GET /conversations/{id}/messages | Paginate history |
 | POST /messages | Submit question and conversation handle. Return accepted operation |
+| POST /messages/cloud-preview | Optional session-only disclosure. Returns the exact prompt and a short-lived consent token when configured and enabled |
+| DELETE /messages/{id} | Discard the caller's in-memory temporary message |
 | GET /messages/{id} | Read answer, state and citations |
 | POST /messages/{id}/regenerate, /messages/{id}/cancel | Start another attempt or cancel current generation |
 | GET /messages/{id}/citations/{number} | Resolve cited version and passage, or indicate unavailable |
@@ -34,6 +36,8 @@ Phase 2 implements the account, recovery and token routes plus the document list
 | GET, POST /evaluations/datasets | List or register labeled datasets |
 | GET, POST /evaluations/runs | List or start runs by dataset and configuration |
 | GET /evaluations/runs/{id} | Read aggregate metrics and case outcomes |
+| POST /evaluations/runs/{id}/cancel | Cancel a pending or active private run |
+| GET /evaluations/reports | Inspect packaged synthetic benchmarks separately from private runs |
 
 ## Account walkthrough
 
@@ -58,10 +62,10 @@ A saved conversation already holds the selected documents. The client sends `POS
 {"conversation_id":"e207cecd-7bfa-488c-a2ae-6bb33a1bba37","question":"How many days carry over?"}
 ```
 
-Proposed HTTP 202 response
+The server acknowledges the job with HTTP 202.
 
 ```json
-{"id":"af8b7dc3-6a34-4796-8b67-5f4d19932065","status":"queued","events":"/api/v1/messages/af8b7dc3-6a34-4796-8b67-5f4d19932065/events"}
+{"id":"af8b7dc3-6a34-4796-8b67-5f4d19932065","status":"pending","events":"/api/v1/messages/af8b7dc3-6a34-4796-8b67-5f4d19932065/events"}
 ```
 
 ## Delivery and failures
@@ -69,5 +73,6 @@ Proposed HTTP 202 response
 - GET `/messages/{id}/events` and `/ingestion-jobs/{id}/events` deliver SSE. Send ordered event IDs and resume with `Last-Event-ID`. Check authorization on reconnect. Emit progress first, then validated answer text and citation metadata. Finish with completed, cancelled or failed. Never replay a temporary chat from persistent storage.
 - Scope idempotency keys by owner and operation. Identical retries return the original operation. Reusing a key with different content returns 409. Per-file upload results distinguish queued, duplicate and rejected files.
 - Accept `cursor` and `limit`. Return `items` and nullable `next_cursor`. Return a request ID on success and failure.
-- Proposed errors include 401 for missing credentials, 403 for missing permission, 404 for inaccessible resources, 409 for conflicting operations, 413 for oversize files, 422 for invalid inputs, 429 for rate limits and 503 for unavailable local inference. Insufficient evidence is a completed refusal.
-- Use a stable error shape such as `{"error":{"code":"replacement_pending","message":"A replacement is already processing."},"request_id":"req_demo"}`. See [access rules](../SECURITY.md).
+- Responses include 401 for missing credentials, 403 for missing permission, 404 for inaccessible resources, 409 for conflicting operations, 413 for oversized requests, 422 for invalid inputs and 429 for rate limits. A deleted source on an existing chat returns 410 when resolved.
+- A failed generation after HTTP 202 emits a terminal failure such as `inference_unavailable`. A refusal for insufficient evidence is a completed result with no citations.
+- HTTP errors carry a request identifier and a safe message, for example `{"error":{"code":"http_409","message":"This key was already used with different content"},"request_id":"…"}`. See [access rules](../SECURITY.md).

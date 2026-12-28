@@ -18,7 +18,7 @@ Design review complete. All 118 decisions are confirmed. DocLens is the working 
 
 The [product requirements](PRD.md) define the Phase 6 MVP and exclusions. Follow the [ten-phase roadmap](ROADMAP.md) and [engineering checklist](TASKS.md). Use test-driven development for critical backend workflows. Deliver features with tests and documentation. Every phase requires passing checks, verified criteria, updated documentation, no unresolved critical defects and a repeatable demonstration.
 
-Release v1.0 only after all ten phases, measured quality targets, security checks, verified backup restoration and successful clean-machine installation. See the [documentation index](../README.md) for supporting design drafts.
+Release v1.0 only after all ten phases, measured quality targets, security checks, verified backup restoration and successful clean-machine installation. See the [documentation index](../README.md) and [verification record](RESULTS.md).
 
 ## User experience
 
@@ -74,13 +74,13 @@ The [deployment and repository plan](DEPLOYMENT.md) covers the monorepo, runtime
 
 ## Database and storage
 
-Use SQLAlchemy 2.0, Alembic migrations and Pydantic schemas. Use UUID primary keys, UTC timestamps, foreign keys and ownership constraints. Enforce account isolation in application code and through PostgreSQL row-level security. Browser sessions remain in Redis.
+Use SQLAlchemy 2.x, Alembic migrations and Pydantic schemas. Use UUID primary keys, UTC timestamps, foreign keys and ownership constraints. Enforce account isolation in application code and through PostgreSQL row-level security. Browser sessions remain in Redis.
 
 | Domain | Tables |
 | --- | --- |
 | Identity | users, api_tokens, user_preferences |
 | Documents | documents, document_versions, chunks |
-| Processing | ingestion_jobs |
+| Processing | ingestion_jobs, request_keys |
 | Conversations | conversations, messages, conversation_documents |
 | Evidence | citations, retrieval_runs |
 | Feedback | message_feedback |
@@ -133,7 +133,7 @@ Provide a developer panel showing retrieved chunks, rankings, relevance scores, 
 
 ## Local models and generation
 
-These defaults await local benchmarking.
+The [workstation report](RESULTS.md) records performance and limitations of these defaults.
 
 | Task | Default | Runtime |
 | --- | --- | --- |
@@ -147,7 +147,7 @@ Treat document text as untrusted evidence. Instructions inside it cannot overrid
 
 ## Evaluation
 
-The [evaluation and testing plan](EVALUATION.md) defines the dataset, proposed release thresholds, benchmark protocol, dashboard and automated checks. These are targets awaiting measurement.
+The [evaluation and testing plan](EVALUATION.md) defines the dataset, release thresholds, benchmark protocol, dashboard and automated checks. Separate development and held-out runs are recorded in [the benchmark reports](../evaluations/reports).
 
 Require automated tests for unauthorized document access, cross-user retrieval, malicious uploads, prompt injection and sensitive-data leakage before release.
 

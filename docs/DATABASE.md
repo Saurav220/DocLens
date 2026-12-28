@@ -1,6 +1,6 @@
 # Database design
 
-The [account migration](../migrations/versions/0001_accounts.py) and [library migration](../migrations/versions/0002_library.py) define the 17 application tables. The diagram shows principal relationships. The fields below describe the intended full product. Phase 2 includes lexical search vectors. The embedding column is scheduled with the Phase 4 vector baseline.
+Four [Alembic migrations](../migrations/versions) define 18 application tables. Migration 0003 adds vector embeddings, version processing history and request replay. Migration 0004 adds resumable answer stages and failure codes. The database uses an exact cosine search over owner-scoped active versions alongside an English full-text index.
 
 ## Phase 2 access model
 
@@ -13,6 +13,7 @@ Use [bind_owner](../apps/api/database.py) once per transaction. Background tasks
 ```mermaid
 erDiagram
     users ||--o{ api_tokens : issues
+    users ||--o{ request_keys : retries
     users ||--o| user_preferences : configures
     users ||--o{ documents : owns
     documents ||--o{ document_versions : contains
@@ -33,11 +34,12 @@ erDiagram
     evaluation_cases ||--o{ evaluation_results : grades
 ```
 
-## Proposed fields beyond IDs and timestamps
+## Selected fields beyond IDs and timestamps
 
 | Table | Fields and constraints |
 | --- | --- |
-| users | normalized email unique, password hash, status |
+| users | normalized email unique, password hash, session version, expiring reset digest |
+| request_keys | owner, operation, key, request fingerprint and serialized result |
 | api_tokens | token hash unique, label, scopes, expires_at, revoked_at |
 | user_preferences | owner unique, theme, inference preference |
 | documents | title, active_version_id nullable, deletion state |
