@@ -1,6 +1,6 @@
 # Engineering checklist
 
-The ten phases are implemented on the [1.0.0 pull request](https://github.com/Saurav220/DocLens/pull/1). The [completion rules](ROADMAP.md#completion-rules) cover code, tests, documentation and a repeatable demonstration. Merging and publishing a GitHub release remain owner decisions.
+The ten phases shipped in [v1.0.0](https://github.com/Saurav220/DocLens/releases/tag/v1.0.0) after [PR #1](https://github.com/Saurav220/DocLens/pull/1) merged into main. The [completion rules](ROADMAP.md#completion-rules) cover code, tests, documentation and a repeatable demonstration. See the [changelog](../CHANGELOG.md) for subsequent work.
 
 ## Verification record
 

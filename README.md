@@ -119,6 +119,7 @@ The [CI workflow](.github/workflows/ci.yml) also starts the stack and checks pgv
 
 | Question | Guide |
 | --- | --- |
+| How was DocLens built? | [Follow a question through the code](docs/LEARNING_GUIDE.md) |
 | What should users be able to do? | [Product requirements](docs/PRD.md) · [Glossary](GLOSSARY.md) |
 | Which decisions were accepted? | [Specification](docs/SPEC.md) |
 | How does a question become a cited answer? | [Architecture](docs/ARCHITECTURE.md) · [Schema](docs/DATABASE.md) · [API](docs/API.md) |

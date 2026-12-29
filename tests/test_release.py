@@ -1,10 +1,23 @@
 import json
+import sys
 from copy import deepcopy
 from pathlib import Path
 
 import pytest
 
 from scripts import release
+
+
+def test_release_rejects_stale_api_version(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(sys, "argv", ["release", "--candidate"])
+    Path("pyproject.toml").write_text('[project]\nversion = "1.0.1"')
+    Path("apps/web").mkdir(parents=True)
+    Path("apps/web/package.json").write_text('{"version": "1.0.1"}')
+    Path("docs").mkdir()
+    Path("docs/openapi.json").write_text('{"info":{"version":"1.0.0"}}')
+    with pytest.raises(SystemExit, match="OpenAPI version mismatch"):
+        release.main()
 
 
 def test_targets_require_real_denominators_and_use_unrounded_values() -> None:

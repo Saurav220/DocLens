@@ -1,8 +1,14 @@
 # Changelog
 
+## 1.0.1 · Unreleased
+
+- Added an [offline exercise](docs/demo.html), a [screenshot tour](README.md) and a [guide to the implementation](docs/LEARNING_GUIDE.md).
+- Check that the API contract, Python package and web app all use the same version before accepting release evidence.
+- Updated the release history and engineering checklist. The model, benchmark results and accepted limitations are unchanged from 1.0.0.
+
 ## 1.0.0 · 2026-12-28
 
-First local release candidate for the DocLens document assistant.
+[First published release](https://github.com/Saurav220/DocLens/releases/tag/v1.0.0) of the local DocLens document assistant.
 
 - Added private accounts, password resets, scoped API tokens and PostgreSQL row-level policies for multi-user isolation.
 - Added PDF, DOCX, Markdown and TXT ingestion, duplicate detection, background processing, retry, cancellation and atomic version replacement.
