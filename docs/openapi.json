@@ -596,7 +596,7 @@
   "info": {
     "description": "Private document libraries, local retrieval, answers with versioned citations and evaluation.",
     "title": "DocLens",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "openapi": "3.1.0",
   "paths": {

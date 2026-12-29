@@ -213,6 +213,10 @@ def main() -> None:
     try:
         version = tomllib.loads(Path("pyproject.toml").read_text())["project"]["version"]
         require(version == read(Path("apps/web/package.json"))["version"], "Version mismatch")
+        require(
+            version == read(Path("docs/openapi.json"))["info"]["version"],
+            "OpenAPI version mismatch",
+        )
         final = check_reports(args.reports)
         check_operations(args.reports, final)
         if not args.candidate:

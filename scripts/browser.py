@@ -27,6 +27,27 @@ def audit(page: Page, name: str) -> list[str]:
     return [name + " " + str(f) for f in failures]
 
 
+def offline_demo(page: Page) -> None:
+    external: list[str] = []
+    page.on("request", lambda r: external.append(r.url) if r.url.startswith("http") else None)
+    page.goto(Path("docs/demo.html").resolve().as_uri())
+    expect(page.locator("#back")).to_be_disabled()
+    for number, choice in enumerate(("Complete", "Irrelevant", "Incomplete"), 1):
+        expect(page.locator("#count")).to_have_text(f"{number} / 3")
+        expect(page.locator("#excerpt")).to_be_hidden()
+        button(page, "Irrelevant" if number == 1 else "Complete").click()
+        expect(page.locator("#feedback")).to_contain_text("try again")
+        expect(page.locator("mark")).to_be_visible()
+        button(page, choice).click()
+        expect(page.locator("#feedback")).to_contain_text("Correct.")
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        assert not audit(page, f"demo-{number}")
+        page.locator("#next").click()
+    expect(page.locator("#count")).to_have_text("1 / 3")
+    assert not external, external
+    page.close()
+
+
 def workflow(
     url: str, out: Path, *, mobile: bool = False, setup_only: bool = False, generate: bool = True
 ) -> None:
@@ -43,6 +64,7 @@ def workflow(
             locale="en-US",
             reduced_motion="reduce",
         )
+        offline_demo(context.new_page())
         page = context.new_page()
         page.set_default_timeout(15000)
         errors: list[str] = []
