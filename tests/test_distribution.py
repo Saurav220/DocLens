@@ -16,6 +16,7 @@ from scripts.distribution import validate_archive, verify_member
         "apps/db.dump",
         ".tools/x.exe",
         "model.onnx",
+        "docs/other.html",
         "apps/web/node_modules/pkg/index.js",
         "../outside",
         "C:/absolute",
@@ -41,3 +42,7 @@ def test_distribution_checks_document_links_in_the_zip() -> None:
         archive.writestr("doclens-1/docs/start.md", "# Section\n\n[Source](../missing.py)")
     with pytest.raises(ValueError, match="missing.py"):
         validate_archive(output.getvalue(), "doclens-1/", set())
+
+
+def test_distribution_includes_offline_demo() -> None:
+    verify_member("docs/demo.html", b"<!doctype html>", set())

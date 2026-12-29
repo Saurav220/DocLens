@@ -1,5 +1,9 @@
 # Try DocLens
 
+**No installation needed for the practice round.** Open [demo.html](demo.html) locally, or use **Download raw file** on its GitHub page and open the saved file. Compare a supported answer, an irrelevant quote and a partial list. These examples are fixed. The steps below use the running app.
+
+## Live walkthrough
+
 Use [the local workspace](http://127.0.0.1:3000) after [installation](DEPLOYMENT.md). This walkthrough uses only fictional material and the local model.
 
 ## Follow a citation

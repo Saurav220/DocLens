@@ -20,6 +20,7 @@ ROOT_FILES = {
     ".python-version",
     ".env.example",
     "evaluations/v1/SHA256",
+    "docs/demo.html",
 }
 TYPES = {
     ".py",

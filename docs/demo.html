@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>DocLens · Can you trust the answer?</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+main{max-width:940px;margin:auto;padding:4vh 5%}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding-bottom:18px}
+strong{font-size:22px;letter-spacing:-1px}
+small,code,label{font:600 14px/1.6 Consolas,monospace}
+small,label{color:var(--accent);letter-spacing:1px}
+h1{font-size:clamp(29px,5vw,49px);line-height:1.1;letter-spacing:-.045em;margin:32px 0 12px}
+p{margin:10px 0 20px}
+article{padding:clamp(15px,3vw,30px);background:var(--paper);border:1px solid var(--line);border-radius:16px;margin:18px 0}
+button{border:1px solid var(--line);background:var(--paper);font:600 16px system-ui;color:inherit;cursor:pointer;padding:12px 17px;border-radius:9px}
+button:hover,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button:disabled{opacity:.5;cursor:default}
+.primary,button[aria-pressed=true]{background:var(--action);color:var(--on);border-color:var(--action)}
+div{display:flex;flex-wrap:wrap;gap:9px}
+aside{padding:16px;border-left:3px solid var(--accent);background:var(--bg);margin:18px 0}
+footer{font-size:14px;margin-top:24px;border-top:1px solid var(--line);padding-top:18px}
+
+:root{--bg:#f1f5fb;--ink:#142447;--paper:white;--line:#ccd6e6;--accent:#234dc4;--action:#234dc4;--on:white}
+mark{background:#ffec9e;color:inherit}
+aside{font:19px/1.6 Georgia,serif}
+h2{font-size:22px;line-height:1.35}
+
+</style>
+<main>
+<header><strong>DocLens</strong><small>OFFLINE DEMO</small></header>
+<h1>Can you trust the answer?</h1>
+<p>Inspect the evidence behind three answers. Decide whether each one answers the entire question.</p>
+<noscript>Enable JavaScript to try this exercise.</noscript>
+<section id="stage" aria-live="polite"></section>
+<nav><button id="back">← Back</button><small id="count"></small><button id="next" class="primary">Next →</button></nav>
+<footer>Curated examples · No live model or file uploads<button id="reset">Restart</button></footer>
+</main>
+<script>
+const el=id=>document.getElementById(id)
+let step=0
+const total=3
+const cases=[
+  ['Alpine field guide · Ridge trail','How long is the Ridge Trail?',
+   'The round trip is 8.4 kilometers and takes about four hours.',
+   'The Ridge Trail starts at Pine Creek and climbs through a forest of mountain hemlock. <mark>The round trip is 8.4 kilometers and takes about four hours.</mark> The best time to visit is between June and September.',
+   'The quoted sentence gives both the distance and duration. The surrounding sentences tell you which trail it describes.'],
+  ['Practice notices · Northside','Who is the office director?',
+   'The Northside office requires meal receipts within 5 days.',
+   '<mark>The Northside office requires meal receipts within 5 days.</mark> A second notice gives a deadline of 8 days.',
+   'The quote appears in the notice, but neither notice names a director. The appropriate response is to decline. This is an intentionally mismatched example.'],
+  ['Held-out review · Case 04','List all five Beacon Hill extensions for entry, equipment, access, transport and expenses.',
+   'Equipment 331 · Transport 333 · Expenses 334 · Access 332',
+   '<mark>Entry 330</mark> · Equipment 331 · Access 332 · Transport 333 · Expenses 334',
+   'The four returned numbers are accurate. Entry 330 is missing. This is a condensed version of an actual miss in the held-out evaluation.']
+]
+function screenFor(i){
+  const [source,question,answer]=cases[i]
+  return `<article><small>${source}</small><h2>${question}</h2><p>${answer}</p>
+    <button id="source" aria-expanded="false">Inspect evidence ↓</button>
+    <section id="excerpt" hidden></section></article>
+    <p>How would you assess this answer?</p>
+    <div>${['Complete','Irrelevant','Incomplete'].map((s,j)=>`<button data-choice="${j}">${s}</button>`).join('')}</div>
+    <p id="feedback"></p>`
+}
+function choose(b){
+  const box=el('excerpt')
+  if(b.id==='source'){
+    box.hidden=!box.hidden
+    b.setAttribute('aria-expanded',String(!box.hidden))
+    b.textContent=box.hidden?'Inspect evidence ↓':'Hide evidence ↑'
+    box.innerHTML='<aside>'+cases[step][3]+'</aside>'
+    return
+  }
+  document.querySelectorAll('[data-choice]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)))
+  if(box.hidden)el('source').click()
+  el('feedback').textContent=Number(b.dataset.choice)===step?'Correct. '+cases[step][4]:'Check the question against the highlighted text and try again.'
+}
+
+function render(){
+  el('stage').innerHTML=screenFor(step)
+  el('count').textContent=(step+1)+' / '+total
+  el('back').disabled=step===0
+  el('next').textContent=step===total-1?'Start again':'Next →'
+  el('stage').querySelectorAll('button').forEach(b=>b.onclick=()=>choose(b))
+}
+el('next').onclick=()=>{step=(step+1)%total;render()}
+el('back').onclick=()=>{if(step>0)step--;render()}
+el('reset').onclick=()=>{step=0;render()}
+render()
+</script>
+</html>

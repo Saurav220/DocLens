@@ -1,16 +1,45 @@
 # DocLens
 
-*Ask your documents. Verify every answer.*
+Ask questions about PDFs, Word documents, Markdown and text files on your computer. Select a citation to see the exact sentence in the version you searched, even after you replace the file.
 
-DocLens is a local-first document assistant. Upload PDF, DOCX, Markdown or text files, select a collection of sources and ask a question. Each quoted sentence links back to its location in the original version. When the evidence is insufficient, the assistant can decline to answer.
+[Try the evidence challenge](#can-you-trust-the-answer) · [Run locally](#local-setup) · [Architecture](docs/ARCHITECTURE.md) · [Benchmarks](docs/RESULTS.md) · [Changelog](CHANGELOG.md)
 
-**1.0.0** includes private libraries, background indexing, hybrid retrieval, reranking, local generation, saved or temporary chats, feedback, export and a benchmark dashboard. No paid API, cloud account or GPU is required. The default setup uses your own computer.
+![DocLens answers a question about the Ridge Trail and highlights the quoted distance in the Alpine field guide](docs/screenshots/citation.png)
 
-![DocLens showing a cited answer and its highlighted original passage](docs/screenshots/citation.png)
+## Can you trust the answer?
 
-In the [30-case held-out review](docs/REVIEW.md), the default pipeline answered 23 of 25 answerable questions and declined all five unsupported questions. One list was incomplete. See [measurements and limitations](docs/RESULTS.md), the [walkthrough](docs/DEMO.md) and [changelog](CHANGELOG.md).
+**Try it here.** You asked for five help desk extensions. DocLens returned equipment 331, transport 333, expenses 334 and access 332. Every number has a matching citation. Would you send this list?
+
+<details>
+<summary>Check the original evidence</summary>
+
+**One number is missing.** The source also lists entry at **330**. This happened in [held-out case 04](docs/REVIEW.md#beacon-hill). Checking that each quote is accurate catches invented numbers. Checking that every requested desk is present catches omissions.
+
+</details>
+
+**[Open the three-question demo](docs/demo.html)**, select **Download raw file** on GitHub and open the saved HTML file in a browser. It uses fixed examples, runs offline and needs no model. For a live model, follow the [guided walkthrough](docs/DEMO.md) to inspect citations, replace a source and test a refusal.
+
+| Choose which files to search | Inspect retrieval and latency |
+| --- | --- |
+| [![Library showing two indexed documents ready to search](docs/screenshots/library.png)](docs/screenshots/library.png) | [![Evaluation dashboard comparing four pipelines on the development split](docs/screenshots/dashboard.png)](docs/screenshots/dashboard.png) |
+
+## How the answer reaches the page
+
+1. **Index in the background.** A Celery worker processes the upload. Wait for **Ready** in Library before asking about it.
+2. **Find evidence.** Keyword search helps with exact names and numbers. Vector search finds related wording. DocLens combines their rankings, then a cross-encoder scores the strongest candidates against the question.
+3. **Check the quotation.** The model selects sentence numbers. The server reconstructs the text and offsets from the source version. The model can decline when the passages do not support an answer.
+
+### What changed in the benchmark?
+
+On the same [30 held-out questions](docs/RESULTS.md#four-pipeline-comparison), adding keyword search raised Recall@5 from **77.2% to 82.0%**. Reranking raised it to **91.2%** and increased median retrieval time from **14 to 128 ms**. Rewriting follow-ups brought recall to **99.2%**. Recall measures how much of the expected evidence appeared in the top five results.
+
+The default pipeline returned answers for **23 of 25** supported questions. **22** contained all labeled evidence. It declined the other two supported questions and all five unsupported questions. Five negative examples leave considerable uncertainty about refusal behavior on new documents.
+
+[Inspect the raw report](evaluations/reports/heldout-v4.json) · [Review all 30 cases](docs/REVIEW.md) · [Reproduce the evaluation](docs/EVALUATION.md)
 
 ## Local setup
+
+Clone the repository with `git clone https://github.com/Saurav220/DocLens.git` and run `cd DocLens`.
 
 Use Docker Engine with Compose v2 or newer and Python 3.13 (or uv). Run from the repository root. The first command creates a private local password and preserves an existing `.env`. With uv, use `uv run --no-project --python 3.13 scripts/bootstrap.py` instead of the first command.
 
